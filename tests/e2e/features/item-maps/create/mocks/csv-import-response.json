@@ -1,0 +1,35 @@
+[
+  {
+    "custShopCode": "SHOP-001",
+    "itemNo": "SKU-001",
+    "itemName": "Existing Item A",
+    "ecItemNo": "EC-001",
+    "ecItemSKUNo": "SKU-001-A",
+    "ecColorCode": "RED",
+    "ecSizeCode": "M",
+    "syncStockFlag": true,
+    "mappingStatus": "unmapped"
+  },
+  {
+    "custShopCode": "SHOP-001",
+    "itemNo": "SKU-002",
+    "itemName": "This item is not registered",
+    "ecItemNo": "EC-002",
+    "ecItemSKUNo": "SKU-002-A",
+    "ecColorCode": "BLUE",
+    "ecSizeCode": "L",
+    "syncStockFlag": false,
+    "mappingStatus": "not-exist-in-item-master"
+  },
+  {
+    "custShopCode": "SHOP-001",
+    "itemNo": "SKU-003",
+    "itemName": "Existing Item C",
+    "ecItemNo": "EC-003",
+    "ecItemSKUNo": "SKU-003-A",
+    "ecColorCode": "GREEN",
+    "ecSizeCode": "S",
+    "syncStockFlag": true,
+    "mappingStatus": "mapped"
+  }
+]

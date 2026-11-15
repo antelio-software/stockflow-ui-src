@@ -1,0 +1,57 @@
+{
+  "title": "Delivery Data Import",
+  "breadcrumb": "Delivery Data Import",
+  "tabs": {
+    "create": "Add New"
+  },
+  "notice": {
+    "title": "Notice of CSV Format Changes",
+    "description": "The CSV format changed on April 30, 2024. Please download and use the new template."
+  },
+  "form": {
+    "shop": {
+      "label": "Shop",
+      "placeholder": "Please select a shop"
+    },
+    "encoding": {
+      "label": "Character Encoding"
+    },
+    "file": {
+      "label": "CSV File",
+      "placeholder": "Select file",
+      "browse": "Browse",
+      "selected": "Selected: {{fileName}}"
+    },
+    "template": "Template",
+    "submitButton": "Upload",
+    "uploading": "Uploading..."
+  },
+  "toast": {
+    "shopRequired": "Please select shop.",
+    "fileRequired": "Please select a CSV file.",
+    "uploadSuccess": "Upload completed. Please review the import results in the delivery instruction list.",
+    "uploadFailed": "Upload failed. Please wait a moment and try again."
+  },
+  "result": {
+    "title": "Import Results",
+    "success": {
+      "title": "Import completed",
+      "description": "Imported {{count}} records.",
+      "button": "Go to Delivery Instruction List"
+    },
+    "error": {
+      "title": "An error occurred",
+      "description": "Errors were found in the following rows. Correct them and upload the file again.",
+      "header": {
+        "rowNumber": "Row Number",
+        "message": "Error Details"
+      },
+      "rowLabel": "Row {{rowNumber}}",
+      "empty": "No detailed information is available. Please wait a moment and try again.",
+      "fallbackMessage": "An unknown error occurred."
+    }
+  },
+  "footer": {
+    "backToList": "Delivery Instruction List"
+  }
+}

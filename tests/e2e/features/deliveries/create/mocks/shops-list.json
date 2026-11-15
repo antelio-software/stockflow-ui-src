@@ -1,0 +1,16 @@
+{
+  "shops": [
+    {
+      "custShopCode": "SHOP-001",
+      "custShopName": "Playlight Store",
+      "custShopStoreName": "Playwright Shop",
+      "ecSiteCode": "AMAZON",
+      "ecSiteName": "Amazon",
+      "autoOrderBundleFlag": false,
+      "receiptFlag": true,
+      "delivSlipIssueMethodCode": "11",
+      "apiAvailable": true
+    }
+  ],
+  "totalCount": 1
+}

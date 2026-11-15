@@ -1,0 +1,365 @@
+[
+  {
+    "SystemName": "OrderNo",
+    "RealName": "Order Number",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "PaymentMethod",
+    "RealName": "Payment Method",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderFamilyName",
+    "RealName": "Buyer Family Name",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderGivenName",
+    "RealName": "Buyer Given Name",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderCompanyName",
+    "RealName": "Buyer Company Name",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderEMail",
+    "RealName": "Buyer Email Address",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderPhone",
+    "RealName": "Buyer Phone Number",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderZipCode",
+    "RealName": "Buyer Postal Code",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderPrefName",
+    "RealName": "Buyer Prefecture",
+    "Required": false,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderAddress1",
+    "RealName": "Buyer Address 1",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderAddress2",
+    "RealName": "Buyer Address 2",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderAddress3",
+    "RealName": "Buyer Address 3",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "OrderCountryName",
+    "RealName": "Buyer Country",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingFamilyName",
+    "RealName": "Delivery Family Name",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingGivenName",
+    "RealName": "Delivery Given Name",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingCompanyName",
+    "RealName": "Delivery Company Name",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingPhone",
+    "RealName": "Delivery Phone Number",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingZipCode",
+    "RealName": "Delivery Postal Code",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingPrefName",
+    "RealName": "Delivery Prefecture",
+    "Required": false,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingAddress1",
+    "RealName": "Delivery Address 1",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingAddress2",
+    "RealName": "Delivery Address 2",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingAddress3",
+    "RealName": "Delivery Address 3",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingCountryName",
+    "RealName": "Delivery Country",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "AmtPurchaseTotal",
+    "RealName": "Purchase Total Amount",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtDiscount",
+    "RealName": "Discount",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtDiscount_Etc1",
+    "RealName": "Other Discount 1",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtDiscount_Etc2",
+    "RealName": "Other Discount 2",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "TaxCost",
+    "RealName": "Consumption Tax",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtShippingCharge",
+    "RealName": "Shipping Fee",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtCodCharge",
+    "RealName": "Cash on Delivery Fee",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtTotal",
+    "RealName": "Total Amount",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtPointUsing",
+    "RealName": "Points Used",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtCouponUsing",
+    "RealName": "Coupon Used",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtPaymentTotal",
+    "RealName": "Total Payment Amount",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtWrappingCharge",
+    "RealName": "Wrapping Fee",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtSundryCharge",
+    "RealName": "Other Fee 1",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtSundryCharge_Etc1",
+    "RealName": "Other Fee 2",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "AmtSundryCharge_Etc2",
+    "RealName": "Other Fee 3",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "DesiredDeliveryName",
+    "RealName": "Preferred Carrier Name (Shipping Method Name)",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "DesiredDeliveryTime",
+    "RealName": "Preferred Delivery Time Name",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "DateOrder",
+    "RealName": "Order Date",
+    "Standard": true,
+    "TypeCode": 4
+  },
+  {
+    "SystemName": "DatePayment",
+    "RealName": "Payment Date",
+    "Standard": true,
+    "TypeCode": 4
+  },
+  {
+    "SystemName": "DateDesiredDelivery",
+    "RealName": "Preferred Delivery Date",
+    "Standard": true,
+    "TypeCode": 31
+  },
+  {
+    "SystemName": "OrderMemo",
+    "RealName": "Buyer Notes",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ShippingTagDescription",
+    "RealName": "Shipping Label Notes",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "CntPurchased",
+    "RealName": "Purchase Count",
+    "Standard": true,
+    "TypeCode": 8
+  },
+  {
+    "SystemName": "CntSubscription",
+    "RealName": "Subscription Count",
+    "Standard": true,
+    "TypeCode": 8
+  },
+  {
+    "SystemName": "OrderShopMemo",
+    "RealName": "Shop Notes",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "HeadText10",
+    "RealName": "Order Free Field 1",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "HeadText11",
+    "RealName": "Order Free Field 2",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "HeadText12",
+    "RealName": "Order Free Field 3",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "HeadText13",
+    "RealName": "Order Free Field 4",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "HeadText14",
+    "RealName": "Order Free Field 5",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ECItemNo",
+    "RealName": "Item Code",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "ECItemName",
+    "RealName": "Item Name",
+    "Standard": true,
+    "TypeCode": 12
+  },
+  {
+    "SystemName": "UnitPrice",
+    "RealName": "Unit Price",
+    "Standard": true,
+    "TypeCode": 9
+  },
+  {
+    "SystemName": "QtyOrder",
+    "RealName": "Quantity",
+    "Required": true,
+    "Standard": true,
+    "TypeCode": 8
+  },
+  {
+    "SystemName": "AmtLineTotal",
+    "RealName": "Line Item Subtotal",
+    "Standard": true,
+    "TypeCode": 9
+  }
+]

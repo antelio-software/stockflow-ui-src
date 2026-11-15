@@ -1,0 +1,16 @@
+{
+  "message": null,
+  "results": [
+    {
+      "zipcode": "1500001",
+      "prefcode": "13",
+      "address1": "Tokyo",
+      "address2": "Shibuya-ku",
+      "address3": "Jingumae",
+      "phonetic1": "Tokyoto",
+      "phonetic2": "Shibuyaku",
+      "phonetic3": "Jingumae"
+    }
+  ],
+  "status": 200
+}

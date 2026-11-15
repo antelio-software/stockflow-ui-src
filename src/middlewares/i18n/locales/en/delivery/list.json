@@ -1,0 +1,141 @@
+{
+  "title": "Delivery Instruction List",
+  "breadcrumb": "Delivery Instruction List",
+  "searchForm": {
+    "title": "Filter",
+    "orderNo": {
+      "label": "Order Number",
+      "placeholder": "Enter code"
+    },
+    "deliveryStatus": {
+      "label": "Delivery Status",
+      "placeholder": "Please select"
+    },
+    "custShopCode": {
+      "label": "Shop (EC)",
+      "placeholder": "Please select"
+    },
+    "shippingName": {
+      "label": "Delivery Destination",
+      "placeholder": "Please enter"
+    },
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Please enter"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Please enter"
+    },
+    "transporterCode": {
+      "label": "Shipping Method",
+      "placeholder": "Select the shipping method"
+    },
+    "dateShipFrom": {
+      "label": "Ship Date (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateShipTo": {
+      "label": "Ship Date (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "isOrderError": {
+      "label": "Address Errors Only",
+      "hint": "Show only records with errors in the delivery address"
+    },
+    "submit": "Search"
+  },
+  "deliveryStatus": {
+    "100": "Waiting for Confirmation",
+    "120": "Waiting for Payment",
+    "150": "Shipping On Hold",
+    "300": "Waiting to Ship",
+    "400": "Shipping In Progress",
+    "999": "On Hold"
+  },
+  "table": {
+    "selectAll": "Select All",
+    "selectRow": "Select rows",
+    "header": {
+      "deliveryStatus": "Status",
+      "dateOrder": "Order Date",
+      "dateUpdateForShipping": "Updated On",
+      "orderNo": "Order Number",
+      "dateScheShip": "Scheduled Ship Date",
+      "shipId": "Shipping Control Number",
+      "destination": "Delivery Destination",
+      "dateDesiredDelivery": "Preferred Delivery Date",
+      "products": "Items",
+      "qtyTotal": "Total Quantity",
+      "siteName": "Shipping Origin",
+      "transporter": "Shipping Method",
+      "waitForConfirmReason": "Shipping Hold Reason",
+      "actions": "Actions"
+    },
+    "cell": {
+      "empty": "-",
+      "quantityUnit": "pcs",
+      "products": {
+        "empty": "-",
+        "alt": "Item Image {{index}}"
+      }
+    },
+    "action": {
+      "delete": "Delete"
+    },
+    "toolbar": {
+      "bulkClearWaitForConfirm": "Release Hold",
+      "bulkWaitForConfirm": "Hold Setting",
+      "bulkDelete": "Bulk Delete",
+      "selected": "{{count}} selected",
+      "totalCount": "All {{total}} records",
+      "create": "Create New",
+      "export": {
+        "exporting": "Exporting...",
+        "export": "Export",
+        "fileName": "Delivery Instruction List",
+        "defaultFormat": "Default Format",
+        "success": "Delivery instruction CSV downloaded",
+        "error": "Failed to download the delivery instruction CSV",
+        "menuTitle": "Export",
+        "formatLabel": "Format",
+        "empty": "No export formats are available"
+      }
+    }
+  },
+  "deleteConfirmDialog": {
+    "title": "Delete delivery instruction?",
+    "single": {
+      "message": "Delete delivery instruction {{orderNo}}?"
+    },
+    "bulk": {
+      "message": "Delete {{count}} delivery instructions?"
+    },
+    "confirmButton": "Delete",
+    "cancelButton": "Cancel"
+  },
+  "updatePendingDialog": {
+    "resolvePending": {
+      "title": "Are you sure you want to release the hold?",
+      "message": "Release the hold for all selected delivery instructions?",
+      "confirmButton": "Release Hold",
+      "cancelButton": "Cancel"
+    },
+    "waiteForConfirm": {
+      "title": "Are you sure you want to set this on hold?",
+      "message": "Put all selected delivery instructions on hold?",
+      "confirmButton": "Set Shipping Hold",
+      "cancelButton": "Cancel"
+    }
+  },
+  "notifications": {
+    "delete": {
+      "success": "Deleted delivery instruction {{orderNo}}",
+      "error": "Failed to delete the delivery instruction"
+    },
+    "bulkDelete": {
+      "success": "Deleted {{count}} delivery instructions",
+      "error": "Failed to delete the selected delivery instructions"
+    }
+  }
+}

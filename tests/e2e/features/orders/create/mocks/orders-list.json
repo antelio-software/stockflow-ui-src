@@ -1,0 +1,33 @@
+{
+  "ecOrders": [
+    {
+      "orderStateCode": "WAIT_FOR_CONFIRM",
+      "dateOrder": "2024-07-01",
+      "dateUpdateForShipping": "2024-07-02",
+      "orderNo": "E2E-ORDER-001",
+      "mallOrderNo": "AMZ-001",
+      "shipId": "SHIP-001",
+      "ecSiteCode": "AMAZON",
+      "ecSiteName": "Amazon",
+      "custShopCode": "SHOP-001",
+      "custShopName": "Playlight Store",
+      "shippingName": "Taro Yamada",
+      "shippingZipCode": "1500001",
+      "shippingPrefName": "Tokyo",
+      "shippingAddress1": "Shibuya-ku Jingumae 1-1-1",
+      "shippingAddress2": null,
+      "dateDesiredDelivery": "2024-07-05",
+      "itemNo": "SKU-001",
+      "itemTypeCode": "ITEM",
+      "salesPageURL": "https://placehold.co/100x100",
+      "qtyTotal": 1,
+      "amtPurchaseTotal": 1000,
+      "bundleNo": null,
+      "siteName": "First Warehouse",
+      "transporterCode": "SAGAWA",
+      "transporterName": "Sagawa Express",
+      "waitForConfirmReason": null
+    }
+  ],
+  "totalCount": 1
+}

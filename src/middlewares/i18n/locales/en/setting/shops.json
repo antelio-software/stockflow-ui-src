@@ -1,0 +1,847 @@
+{
+  "title": "Shop Settings",
+  "breadcrumb": "Shop Settings",
+  "editTitle": "Edit Shop",
+  "editBreadcrumb": "Edit Shop",
+  "apiSettings": {
+    "title": "API Integration Settings",
+    "sections": {
+      "authentication": "API Authentication Information",
+      "integrationSettings": "Integration Settings",
+      "integrationSettingsHint": "If integration items have been disabled for a while, API re-authentication may be required. After enabling them again, we recommend checking the error log.",
+      "warehouse": "Inventory Sync Location",
+      "manualOperation": "Manual Operation",
+      "manualOperationHint": "Roll back the inventory sync timestamp to the specified date and rerun inventory API sync manually."
+    },
+    "status": {
+      "notRegistered": "Not Registered",
+      "authenticated": "Enabled",
+      "invalid": "Disabled",
+      "expired": "Expired",
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "fields": {
+      "shop": {
+        "label": "Shop"
+      },
+      "shopDomain": {
+        "label": "Shop Domain",
+        "placeholder": "e.g. your-store-name",
+        "hint": "Displayed automatically after entering the authentication endpoint"
+      },
+      "authenticationToken": {
+        "label": "API Authentication Token",
+        "placeholder": "Please enter"
+      },
+      "accessToken": {
+        "label": "Admin API Access Token",
+        "placeholder": "Please enter"
+      },
+      "apiKey": {
+        "label": "API Key",
+        "placeholder": "Please enter"
+      },
+      "apiGetOrderFlag": {
+        "label": "Import Orders"
+      },
+      "apiUpdateOrderFlag": {
+        "label": "Update Orders"
+      },
+      "apiUpdateStockFlag": {
+        "label": "Update Inventory"
+      },
+      "warehouse": {
+        "label": "Inventory Sync Location",
+        "placeholder": "Please select"
+      },
+      "refreshTokenEndDate": {
+        "label": "Authentication Expiration Date"
+      },
+      "ecCubeClientId": {
+        "label": "Client ID",
+        "placeholder": "Please enter"
+      },
+      "ecCubeClientSecret": {
+        "label": "Client secret",
+        "placeholder": "Please enter"
+      },
+      "ecCubeAuthorizationEndpoint": {
+        "label": "Authentication Endpoint",
+        "placeholder": "Please enter",
+        "hint": "e.g. https://******.com/admin/auth"
+      },
+      "sellerId": {
+        "label": "Store Account",
+        "placeholder": "Please enter"
+      },
+      "publicKey": {
+        "label": "Public Key",
+        "placeholder": "Please enter"
+      },
+      "publicKeyVersion": {
+        "label": "Public Key Version",
+        "placeholder": "Please enter"
+      },
+      "rakutenSkuProject": {
+        "label": "Rakuten SKU Project",
+        "toggleLabel": "SKU-enabled Shop"
+      },
+      "serviceSecret": {
+        "label": "serviceSecret",
+        "placeholder": "Please enter"
+      },
+      "licenseKey": {
+        "label": "licenseKey",
+        "placeholder": "Please enter"
+      },
+      "shopUrl": {
+        "label": "Shop URL",
+        "placeholder": "Please enter"
+      },
+      "qoo10": {
+        "sellerAccountId": "Seller Account ID",
+        "sellerAccountPassword": "Seller Account Password",
+        "apiKey": "API Key",
+        "sellerAuthorizationKey": "Seller Authorization Key",
+        "placeholder": "Please enter"
+      },
+      "ecforce": {
+        "isEcforceAccounts": "ecforce accounts enabled",
+        "registeredValue": "********",
+        "shopDomain": {
+          "label": "Shop Domain",
+          "placeholder": "Please enter",
+          "hint": "e.g. ******.ec-force.com",
+          "hint2": "Enter only the domain portion, not the full URL."
+        },
+        "email": {
+          "label": "ID (Email Address)",
+          "placeholder": "Please enter"
+        },
+        "password": {
+          "label": "Password",
+          "placeholder": "Please enter"
+        },
+        "locationCode": {
+          "label": "Inventory Location Code"
+        }
+      }
+    },
+    "authenticate": {
+      "button": "Authenticate",
+      "authenticating": "Authenticating...",
+      "success": "API authentication succeeded",
+      "successDialog": {
+        "title": "API authentication succeeded",
+        "backToList": "Back to List"
+      },
+      "error": "Authentication failed",
+      "loginButton": "Log In"
+    },
+    "validation": {
+      "accessToken": {
+        "required": "Please enter the access token"
+      },
+      "shopDomain": {
+        "required": "Please enter shop domain"
+      },
+      "authenticationToken": {
+        "required": "Please enter API authentication token"
+      },
+      "apiKey": {
+        "required": "Please enter the authentication key"
+      },
+      "account": {
+        "required": "Please enter the company code"
+      },
+      "ecCubeClientId": {
+        "required": "Please enter Client ID"
+      },
+      "ecCubeClientSecret": {
+        "required": "Please enter Client secret"
+      },
+      "ecCubeAuthorizationEndpoint": {
+        "required": "Please enter authentication endpoint"
+      },
+      "sellerId": {
+        "required": "Please enter store account"
+      },
+      "publicKey": {
+        "required": "Please enter public key"
+      },
+      "publicKeyVersion": {
+        "required": "Please enter public key version"
+      },
+      "serviceSecret": {
+        "required": "Please enter serviceSecret"
+      },
+      "licenseKey": {
+        "required": "Please enter licenseKey"
+      },
+      "shopUrl": {
+        "required": "Please enter shop URL"
+      },
+      "qoo10": {
+        "userId": "Please enter the seller account ID",
+        "password": "Please enter the seller account password",
+        "apiKey": "Please enter API key"
+      },
+      "ecforce": {
+        "shopDomain": {
+          "invalid": "Enter the shop domain using only alphanumeric characters and hyphens"
+        },
+        "email": {
+          "required": "Please enter ID (Email Address)"
+        },
+        "password": {
+          "required": "Please enter password"
+        },
+        "apiKey": {
+          "required": "Please enter API key"
+        }
+      }
+    },
+    "disconnect": {
+      "button": "Disconnect",
+      "confirm": {
+        "title": "Are you sure you want to disconnect?",
+        "message": "This action disables the API integration. To reconnect, you must reconfigure the API connection information.",
+        "cancel": "Cancel",
+        "delete": "Delete"
+      },
+      "success": "Disconnected",
+      "error": "Failed to disconnect"
+    },
+    "manualStockSync": {
+      "calendar": {
+        "nav": "Calendar navigation",
+        "nextMonth": "Go to next month",
+        "previousMonth": "Go to previous month"
+      },
+      "fields": {
+        "targetDate": {
+          "label": "Target Date",
+          "placeholder": "(e.g.) 2026/4/1",
+          "openCalendar": "Open calendar"
+        }
+      },
+      "button": "Manual Inventory Sync",
+      "submitting": "Submitting...",
+      "success": "Manual inventory sync has been requested",
+      "error": "Failed to request manual inventory sync",
+      "validation": {
+        "invalidDate": "Enter the date in YYYY/MM/DD format (e.g. 2026/4/1). Future dates are not allowed"
+      }
+    },
+    "callback": {
+      "title": "API Authentication",
+      "backToSettings": "Back to Settings",
+      "error": {
+        "missingParams": "Authentication information is incomplete"
+      }
+    },
+    "partnerCallback": {
+      "title": "[Shopify] STOCKFLOW App Screen",
+      "description": "You opened the STOCKFLOW app from the Shopify App Store. Configure Shopify V2 integration and check its status from STOCKFLOW Shop Settings. Use the API integration settings screen for the relevant shop to proceed.",
+      "shop": "Target shop: {{shop}}",
+      "note": "Shopify V2 sync is available only for shops that have completed authentication setup on the STOCKFLOW side.",
+      "checkingSession": "Checking your login status...",
+      "loginRequired": "The Shopify store has been identified. To continue, log in to STOCKFLOW. After logging in, you will be taken automatically to the corresponding shop settings.",
+      "toLogin": "Log in to continue",
+      "checkingShop": "Checking the target shop...",
+      "redirectingAuth": "Redirecting to Shopify OAuth authentication...",
+      "redirectingBilling": "Redirecting to billing approval...",
+      "redirectingSettings": "Redirecting to shop settings...",
+      "resolveError": "Failed to identify the target shop. Please try again.",
+      "retry": "Reload",
+      "unmapped": "This Shopify store is not yet linked to a Shopify V2 shop setting in STOCKFLOW. Select the shop to continue.",
+      "selectShop": "Select the STOCKFLOW Shopify V2 shop to link to this Shopify store, then continue directly to authentication.",
+      "loadingShopList": "Loading shops available for linking...",
+      "shopListError": "Failed to load the list of shops available for linking. Please try again.",
+      "noShopifyV2Shops": "No Shopify V2 shops have been registered for this company yet. Create a Shopify V2 shop in STOCKFLOW first.",
+      "noAvailableShopifyV2Shops": "All Shopify V2 shops for this company are already linked to other Shopify stores. Check the existing shop settings.",
+      "companyContextMissing": "Could not verify the company information. Please log in again.",
+      "shopCode": "Shop code: {{custShopCode}}",
+      "storeName": "Shop name printed on documents: {{shop}}",
+      "selected": "Selected",
+      "beginSelectedShopAuth": "Authenticate with the selected shop",
+      "duplicate": "The same Shopify store may be linked to multiple STOCKFLOW shops. Automatic start is unavailable, so check it from Shop Settings.",
+      "forbidden": "You do not have permission to access the STOCKFLOW shop linked to this Shopify store. Log in with an authorized account.",
+      "toCreateShop": "Create Shop",
+      "toSettings": "Go to Shop Settings",
+      "toDashboard": "Go to Dashboard"
+    },
+    "billing": {
+      "title": "Billing Information",
+      "begin": "Enable Billing",
+      "refresh": "Check Billing Status Again",
+      "success": "Billing status updated",
+      "refreshSuccess": "Billing status rechecked",
+      "refreshError": "Failed to recheck billing status",
+      "requiresAuth": "Complete Shopify OAuth authentication first.",
+      "notActive": "Sync will not start because billing is not active. Please enable billing.",
+      "status": {
+        "active": "Billing Active",
+        "pending": "Pending Approval",
+        "inactive": "Not Approved",
+        "notStarted": "Not Started"
+      },
+      "fields": {
+        "name": "Purchase Name",
+        "purchasedAt": "Purchase Date/Time",
+        "price": "Amount"
+      },
+      "testChargeSuffix": "(Test Billing)",
+      "environment": {
+        "test": "Test",
+        "live": "Production"
+      }
+    },
+    "settings": {
+      "success": "Settings updated",
+      "error": "Failed to update settings"
+    },
+    "warehouse": {
+      "disconnect": "Disconnect",
+      "authenticate": "Authenticate",
+      "success": {
+        "title": "API authentication succeeded",
+        "back": "Back to List"
+      },
+      "error": {
+        "noWarehouseSelected": "Please select the inventory sync location",
+        "invalidWarehouse": "The inventory sync location is invalid"
+      }
+    },
+    "notAvailable": "API integration settings are not available for this platform",
+    "malls": {
+      "shopify": {
+        "fields": {
+          "adminUrl": {
+            "label": "Admin Screen URL",
+            "placeholder": "e.g. ******.myshopify.com",
+            "hint": "Enter the Shopify admin URL (https://******.myshopify.com)."
+          }
+        },
+        "warning": {
+          "shouldAuthenticate": "API authentication has not been configured. Refer to the help page and complete API authentication.",
+          "cannotModify": "Changing shopify authentication information may cause issues, so it cannot be changed. Please contact customer support."
+        }
+      },
+      "shopifyV2": {
+        "fields": {
+          "adminUrl": {
+            "label": "Admin Screen URL",
+            "placeholder": "e.g. ******.myshopify.com",
+            "hint": "Enter the Shopify admin URL (https://******.myshopify.com)."
+          }
+        }
+      },
+      "temu": {
+        "fields": {
+          "accessToken": {
+            "label": "Access Token",
+            "placeholder": "Access token issued in Temu Seller Center",
+            "description": "The access token expires after one year. Before it expires, reacquire the access token in Temu Seller Center and update the value here."
+          }
+        }
+      },
+      "crossMall": {
+        "fields": {
+          "apiKey": {
+            "label": "Authentication Key",
+            "placeholder": "Please enter"
+          },
+          "account": {
+            "label": "Company Code",
+            "placeholder": "Please enter"
+          }
+        },
+        "warning": {
+          "apiRequired": "API settings are required in CROSS MALL."
+        },
+        "validation": {
+          "apiKey": {
+            "required": "Please enter the authentication key"
+          },
+          "account": {
+            "required": "Please enter the company code"
+          }
+        }
+      },
+      "rakuten": {
+        "fields": {
+          "serviceSecret": {
+            "label": "serviceSecret",
+            "placeholder": "Please enter"
+          },
+          "licenseKey": {
+            "label": "licenseKey",
+            "placeholder": "Please enter"
+          },
+          "shopUrl": {
+            "label": "Shop URL",
+            "placeholder": "Please enter"
+          },
+          "skuProject": {
+            "label": "Rakuten SKU Project",
+            "toggleLabel": "SKU-enabled Shop"
+          }
+        },
+        "warning": {
+          "apiRequired": "You need to apply for the WEB API service and configure API settings in Rakuten RMS."
+        },
+        "validation": {
+          "serviceSecret": {
+            "required": "Please enter serviceSecret"
+          },
+          "licenseKey": {
+            "required": "Please enter licenseKey"
+          },
+          "shopUrl": {
+            "required": "Please enter shop URL"
+          }
+        }
+      },
+      "shopserve": {
+        "fields": {
+          "shopId": {
+            "label": "Shop ID",
+            "placeholder": "Please enter"
+          },
+          "managerAuthKey": {
+            "label": "Manager Authentication Key",
+            "placeholder": "Please enter"
+          }
+        },
+        "warning": {
+          "apiRequired": "You need to apply for the Shopserve API in Shopserve."
+        },
+        "validation": {
+          "shopId": {
+            "required": "Please enter the shop ID"
+          },
+          "managerAuthKey": {
+            "required": "Please enter the manager authentication key"
+          }
+        }
+      },
+      "ecCube": {
+        "fields": {
+          "clientId": {
+            "label": "Client ID",
+            "placeholder": "Please enter"
+          },
+          "clientSecret": {
+            "label": "Client secret",
+            "placeholder": "Please enter"
+          },
+          "authorizationEndpoint": {
+            "label": "Authentication Endpoint",
+            "placeholder": "Please enter",
+            "hint": "e.g. https://******.com/admin/auth"
+          },
+          "adminUrl": {
+            "label": "Admin Screen URL",
+            "placeholder": "Please enter"
+          }
+        },
+        "warning": {
+          "redirectUrlRequired": "Enter {{redirectUrl}} as the redirect URI in EC-CUBE OAuth settings."
+        },
+        "validation": {
+          "clientId": {
+            "required": "Please enter Client ID"
+          },
+          "clientSecret": {
+            "required": "Please enter Client secret"
+          },
+          "authorizationEndpoint": {
+            "required": "Please enter authentication endpoint"
+          }
+        }
+      },
+      "qoo10": {
+        "fields": {
+          "sellerAccountId": "Seller Account ID",
+          "sellerAccountPassword": "Seller Account Password",
+          "apiKey": "API Key",
+          "sellerAuthorizationKey": "Seller Authorization Key",
+          "placeholder": "Please enter"
+        },
+        "warning": {
+          "apiRequired": "Apply in Qoo10 and issue an API key."
+        },
+        "validation": {
+          "userId": "Please enter the seller account ID",
+          "password": "Please enter the seller account password",
+          "apiKey": "Please enter API key"
+        }
+      },
+      "ecforce": {
+        "fields": {
+          "isEcforceAccounts": "ecforce accounts enabled",
+          "registeredValue": "********",
+          "shopDomain": {
+            "label": "Shop Domain",
+            "placeholder": "Please enter",
+            "hint": "e.g. ******.ec-force.com",
+            "hint2": "Enter only the domain portion, not the full URL."
+          },
+          "email": {
+            "label": "ID (Email Address)",
+            "placeholder": "Please enter"
+          },
+          "password": {
+            "label": "Password",
+            "placeholder": "Please enter"
+          },
+          "locationCode": {
+            "label": "Inventory Location Code"
+          }
+        },
+        "warning": {
+          "hint": "You need to apply for the external service API integration option in ecforce. We also recommend creating a dedicated API connection user in ecforce in advance."
+        },
+        "validation": {
+          "shopDomain": {
+            "invalid": "Enter the shop domain using only alphanumeric characters and hyphens"
+          },
+          "email": {
+            "required": "Please enter ID (Email Address)"
+          },
+          "password": {
+            "required": "Please enter password"
+          }
+        }
+      },
+      "base": {
+        "warning": {
+          "cannotModify": "Changing BASE authentication information may cause issues, so it cannot be changed. Please contact customer support."
+        },
+        "authenticate": {
+          "errors": {
+            "clientIdNotSet": "BASE Client ID is not configured. Check the environment variables."
+          }
+        }
+      },
+      "nextEngine": {
+        "authenticate": {
+          "errors": {
+            "clientIdNotSet": "Next Engine Client ID is not configured. Check the environment variables."
+          },
+          "accountSuccess": "Account authentication succeeded."
+        }
+      },
+      "yahoo": {
+        "fields": {
+          "sellerId": {
+            "label": "Store Account",
+            "placeholder": "Please enter"
+          },
+          "publicKey": {
+            "label": "Public Key",
+            "placeholder": "Please enter"
+          },
+          "publicKeyVersion": {
+            "label": "Public Key Version",
+            "placeholder": "Please enter"
+          }
+        },
+        "warning": {
+          "reauthRequired": "If more than 28 days have passed since configuring API integration settings, Yahoo! ID must be linked again."
+        },
+        "authenticate": {
+          "errors": {
+            "clientIdNotSet": "Yahoo Client ID is not configured. Check the environment variables."
+          },
+          "accountSuccess": "Account authentication succeeded"
+        },
+        "validation": {
+          "sellerId": {
+            "required": "Please enter store account"
+          },
+          "publicKey": {
+            "required": "Please enter public key"
+          },
+          "publicKeyVersion": {
+            "required": "Please enter public key version"
+          }
+        }
+      },
+      "makeshop": {
+        "fields": {
+          "shopId": {
+            "label": "Shop ID",
+            "placeholder": "Please enter"
+          }
+        },
+        "warning": {
+          "apiRequired": "Register the shop ID and install the STOCKFLOW app from the Makeshop admin page."
+        },
+        "validation": {
+          "shopId": {
+            "required": "Please enter the shop ID"
+          }
+        },
+        "info": {
+          "apiLinked": "API integration settings are complete."
+        }
+      },
+      "futureShop": {
+        "apply": {
+          "button": "Apply"
+        },
+        "warning": {
+          "message": "After applying for API use in futureshop, contact customer support with the shop key, API key, and API password."
+        }
+      },
+      "colorMe": {
+        "authenticate": {
+          "errors": {
+            "clientIdNotSet": "Colorme Client ID is not set. Check the environment variables."
+          }
+        }
+      }
+    }
+  },
+  "tabs": {
+    "list": "Shop List",
+    "create": "Create Shop"
+  },
+  "itemsCount": "{{count}} items",
+  "button": {
+    "create": "Create New"
+  },
+  "error": {
+    "loadFailed": "Failed to load shop data"
+  },
+  "table": {
+    "header": {
+      "shopId": "Shop ID",
+      "shopPlatform": "Shop / Platform",
+      "shopNameOnDeliveryNote": "Shop Name Printed on Documents",
+      "optionSettings": "Option Settings",
+      "apiIntegration": "API Integration"
+    },
+    "optionSettings": {
+      "delivSlipElectronic": "Electronic Delivery Slip",
+      "delivSlipPaper": "Paper Delivery Slip",
+      "delivSlipNone": "No Delivery Slip",
+      "autoBundling": "Auto Bundle",
+      "hideAmount": "Hide Amount",
+      "optimalTransporter": "Automatic Omakase-bin Conversion"
+    },
+    "apiIntegration": {
+      "enabled": "Enabled",
+      "disabled": "Disabled",
+      "notRegistered": "Not Registered"
+    },
+    "action": {
+      "edit": "Edit",
+      "apiSettings": "API Settings",
+      "delete": "Delete"
+    },
+    "actions": {
+      "more": "Details"
+    }
+  },
+  "shopForm": {
+    "fields": {
+      "ecSiteCode": {
+        "label": "Platform",
+        "placeholder": "Please select"
+      },
+      "ecSiteManagePageURL": {
+        "label": "Platform Admin Shortcut URL",
+        "labelMobile": "Platform Admin URL",
+        "placeholder": "Please enter"
+      },
+      "custShopName": {
+        "label": "Shop Name",
+        "placeholder": "Please enter"
+      },
+      "phonetic": {
+        "label": "Shop Name (Phonetic)",
+        "placeholder": "Please enter"
+      },
+      "custShopNameS": {
+        "label": "Shop Name (Short)",
+        "placeholder": "Please enter"
+      },
+      "zipCode": {
+        "label": "Postal Code",
+        "placeholder": "Please enter"
+      },
+      "prefName": {
+        "label": "Prefecture",
+        "placeholder": "Please select"
+      },
+      "address1": {
+        "label": "Address 1",
+        "placeholder": "Please enter"
+      },
+      "address2": {
+        "label": "Address 2",
+        "placeholder": "Please enter"
+      },
+      "address3": {
+        "label": "Address 3",
+        "placeholder": "Please enter"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Please enter"
+      },
+      "eMail": {
+        "label": "Email Address",
+        "placeholder": "Please enter"
+      },
+      "shipperSettingTypeCode": {
+        "label": "Shipper When Buyer and Recipient Differ",
+        "placeholder": "Please select",
+        "options": {
+          "storeOnly": "Use Shop Information",
+          "storeAndBuyer": "Use Shop Information and Buyer Name"
+        }
+      },
+      "autoOrderBundleFlag": {
+        "label": "Auto Bundle Settings"
+      },
+      "giftFlagHideMoneyFlag": {
+        "label": "Hide Amount Settings (Separate Shipment)",
+        "description": "Enable this when the buyer and recipient differ and you do not want to print the amount on the delivery slip."
+      },
+      "optimalTransporterExchangeFlag": {
+        "label": "Automatically Convert to Omakase-bin"
+      },
+      "custShopStoreName": {
+        "label": "Shop Name Printed on Documents",
+        "placeholder": "Please enter",
+        "description": "The shop name is printed by default. Change it as needed to a company name or another shop name.\nThis field is not used when delivery slips are not printed."
+      },
+      "delivSlipIssueMethodCode": {
+        "label": "Delivery Slip Issuance Method",
+        "placeholder": "Please select",
+        "description": "Contact customer support separately to change the delivery slip design.",
+        "masterDataUnavailable": "Could not retrieve the delivery slip issuance method master, so the data could not be saved. Please try again later.",
+        "options": {
+          "electronic": "Electronic Delivery Slip",
+          "paper": "Paper Delivery Slip",
+          "none": "No Delivery Slip"
+        }
+      }
+    },
+    "validation": {
+      "ecSiteCode": {
+        "required": "Please select a platform"
+      },
+      "custShopName": {
+        "required": "Please enter the shop name",
+        "maxLength": "Enter the shop name within 100 characters"
+      },
+      "phonetic": {
+        "maxLength": "Enter the shop name (phonetic) within 100 characters",
+        "phonetic": "Enter the shop name (phonetic) using letters, numbers, spaces, hyphens and apostrophes only",
+        "notBlank": "The shop name (phonetic) cannot consist of only spaces"
+      },
+      "custShopNameS": {
+        "required": "Please enter the short shop name",
+        "maxLength": "Enter the short shop name within 20 characters"
+      },
+      "custShopStoreName": {
+        "maxLength": "Enter the shop name printed on documents within 100 characters"
+      },
+      "zipCode": {
+        "required": "Please enter the postal code",
+        "maxLengthNumeric": "Enter up to 7 digits for the postal code, with or without hyphens"
+      },
+      "prefName": {
+        "required": "Please select a prefecture"
+      },
+      "address1": {
+        "required": "Please enter address 1",
+        "maxLength": "Please enter address 1 within 100 characters"
+      },
+      "address2": {
+        "required": "Please enter address 2",
+        "maxLength": "Please enter address 2 within 100 characters"
+      },
+      "address3": {
+        "maxLength": "Please enter address 3 within 100 characters"
+      },
+      "phone": {
+        "required": "Please enter the phone number",
+        "numericHyphen": "Enter the phone number using only numbers and hyphens"
+      },
+      "eMail": {
+        "format": "The email address format is invalid. Enter it in the correct format, for example `example@domain.com`."
+      },
+      "shipperSettingTypeCode": {
+        "required": "Please select the shipper setting",
+        "invalid": "The shipper setting is invalid"
+      },
+      "delivSlipIssueMethodCode": {
+        "required": "Please select a delivery slip issuance method",
+        "invalid": "The delivery slip issuance method is invalid"
+      }
+    },
+    "reflectAddress": {
+      "success": "Applied the basic information address",
+      "error": "Failed to retrieve the basic information"
+    }
+  },
+  "createForm": {
+    "success": "Shop created",
+    "error": "Failed to create the shop",
+    "sections": {
+      "platform": {
+        "title": "Platform Information"
+      },
+      "storeName": {
+        "title": "Shop Name Information"
+      },
+      "address": {
+        "title": "Address Information"
+      },
+      "contact": {
+        "title": "Contact Information"
+      },
+      "shipper": {
+        "title": "Shipper Information"
+      },
+      "settings": {
+        "title": "Settings"
+      }
+    },
+    "fields": {
+      "reflectAddressFromBasicInfo": {
+        "label": "Apply Basic Information Address"
+      }
+    }
+  },
+  "deleteConfirm": {
+    "title": "Are you sure you want to delete this?",
+    "message": "This action cannot be undone.\nDo you want to continue?",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "delete": {
+    "success": "Deleted",
+    "error": "Failed to delete"
+  },
+  "editForm": {
+    "success": "Shop updated",
+    "error": "Failed to update the shop",
+    "delete": "Delete",
+    "fields": {
+      "custShopCode": {
+        "label": "Shop ID"
+      },
+      "reflectAddressFromBasicInfo": {
+        "label": "Apply Account Address"
+      }
+    }
+  }
+}

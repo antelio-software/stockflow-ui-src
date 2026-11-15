@@ -1,0 +1,46 @@
+{
+  "title": "Invoice Details",
+  "breadcrumb": "Invoice Details",
+  "breadcrumbs": {
+    "home": "Home",
+    "billing": "Billing Management",
+    "invoiceList": "Invoice List"
+  },
+  "download": "Download Invoice",
+  "feeAmount": "Invoice Amount",
+  "itemCount": "Count",
+  "itemUnit": "records",
+  "details": "Details",
+  "feeTypes": {
+    "operationFeeToc": "toC Operation Fee",
+    "operationFeeTob": "toB Operation Fee",
+    "storageFee": "Storage Fee",
+    "inboundFee": "Inbound Fee",
+    "optionFee": "Option Fee",
+    "returnFee": "Return Fee",
+    "otherFee": "Other Fee"
+  },
+  "breakdown": {
+    "shippingFee": "Shipping Fee",
+    "additionalFee": "Additional Fee",
+    "bundlingFee": "Bundling Fee",
+    "itemCountDiscount": "Quantity Discount",
+    "deliveryFee": "Delivery Fee",
+    "operationFee": "Operation Fee"
+  },
+  "taxBreakdown": {
+    "taxable": "Taxable",
+    "nonTaxable": "Non-Taxable",
+    "exempt": "Tax-Exempt"
+  },
+  "status": {
+    "scheduled": "Preparing Invoice",
+    "confirmed": "Invoice Finalized",
+    "cancelled": "Canceled"
+  },
+  "backToList": "List",
+  "confirmedAt": "Invoice Finalized At",
+  "error": {
+    "loadFailed": "Failed to load invoice details"
+  }
+}

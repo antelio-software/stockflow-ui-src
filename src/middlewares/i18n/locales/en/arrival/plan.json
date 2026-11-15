@@ -1,0 +1,186 @@
+{
+  "title": "Arrival Schedule List",
+  "breadcrumb": "Arrival Schedule List",
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "itemPONo": {
+      "label": "Arrival ID",
+      "placeholder": "Please enter"
+    },
+    "dateDelivPromiseFrom": {
+      "label": "Scheduled Arrival Date (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateDelivPromiseTo": {
+      "label": "Scheduled Arrival Date (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter code"
+    },
+    "itemName": {
+      "label": "Item Name",
+      "placeholder": "Enter item name"
+    },
+    "packingID": {
+      "label": "Packing ID",
+      "placeholder": "Enter code"
+    },
+    "status": {
+      "label": "Arrival Status",
+      "placeholder": "Please select"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "selectAll": "Select All",
+    "selectRow": "Select rows",
+    "header": {
+      "itemPONo": "Arrival ID",
+      "dateDelivPromise": "Scheduled Arrival Date",
+      "lotNo": "Lot No.",
+      "item": "Items",
+      "itemNoGtinCode": "Item Code / Logistics ID",
+      "itemName": "Item Name",
+      "qtyPOOrigin": "Scheduled Quantity",
+      "packageId": "Packing ID",
+      "whTaskName": "Distribution Processing Instruction",
+      "siteName": "Delivery Destination",
+      "arrivalTransporterTypeName": "Transport Type",
+      "labelPrintCount": "Label Print Count"
+    },
+    "action": {
+      "update": "Edit",
+      "delete": "Delete",
+      "comingSoon": "This feature is under preparation"
+    },
+    "status": {
+      "awaitingArrival": "Awaiting Arrival",
+      "received": "Receiving Inspection In Progress",
+      "awaitingStorage": "Awaiting Storage",
+      "unknown": "Unknown"
+    },
+    "unit": "pcs",
+    "toolbar": {
+      "summary": "{{count}} items, total quantity {{quantity}} pcs",
+      "create": "Create New",
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "success": "Downloaded the arrival schedule CSV",
+        "error": "Failed to download the arrival schedule CSV",
+        "fileName": "Arrival Schedule",
+        "noFormat": "No export format has been configured",
+        "button": "Export",
+        "menuTitle": "Export",
+        "formatLabel": "Format",
+        "defaultFormat": "Default Format",
+        "empty": "No export formats are available",
+        "default": "Default",
+        "planV2": "Arrival Format v2",
+        "namedFormat": "Format Name",
+        "customFormat": "Custom Format",
+        "comingSoon": "The export feature is under preparation"
+      },
+      "bulkDelete": {
+        "button": "Delete Arrival Schedule"
+      },
+      "itemLabel": {
+        "button": "Item Label",
+        "menuTitle": "Sticker Layout",
+        "type24": "24-up Layout (3 columns x 8 rows)",
+        "type40": "40-up Layout (4 columns x 10 rows)",
+        "comingSoon": "The item label feature is under preparation"
+      },
+      "outerLabel": {
+        "button": "Outer Carton Label",
+        "menuTitle": "Action Menu",
+        "create": "Create Label",
+        "cancel": "Cancel Label",
+        "comingSoon": "The outer label feature is under preparation"
+      },
+      "selected": "{{selected}} selected"
+    }
+  },
+  "toast": {
+    "itemLabelDownloading": "Downloading the item label PDF...",
+    "itemLabelDownloadFailed": "Failed to download the item label PDF. Please try again later.",
+    "itemLabelCountRequired": "Enter a label print count of 1 or more.",
+    "outerLabelDownloading": "Downloading the outer label PDF...",
+    "outerLabelDownloadFailed": "Failed to download the outer label PDF. Please try again later.",
+    "outerLabelCancelSuccess": "Cancelling {{count}} outer labels. This may take some time if the number is large.",
+    "outerLabelCancelPartial": "Some outer label cancellations failed. (Success: {{success}} / Failed: {{failed}})",
+    "outerLabelCancelFailed": "Failed to cancel the outer labels. Please try again later."
+  },
+  "outerLabelCreate": {
+    "title": "Information Required to Create Labels",
+    "scheduledQuantity": {
+      "label": "Scheduled Quantity"
+    },
+    "boxCount": {
+      "label": "Number of Boxes"
+    },
+    "boxQuantity": {
+      "label": "Box {{boxNumber}}"
+    },
+    "instruction": "Ensure that the scheduled quantity matches the total quantity assigned to each box.",
+    "distributeEvenly": "Distribute Evenly",
+    "inputHint": "Enter using narrow characters",
+    "validation": {
+      "valid": "The entered quantity is valid",
+      "invalid": "The quantity does not satisfy the conditions"
+    },
+    "cancel": "Cancel",
+    "create": "Create"
+  },
+  "outerLabelConfirm": {
+    "title": "Do you want to create the outer labels?",
+    "message": "Create the selected outer labels. Once created, the arrival data cannot be edited or deleted, and the labels cannot be recreated. Do you want to continue?",
+    "cancel": "Cancel",
+    "create": "Create",
+    "success": "Outer labels have been created",
+    "alreadyCreated": "Some data already has outer labels. If you want to recreate them, cancel the existing outer labels first."
+  },
+  "outerLabelCancelConfirmDialog": {
+    "title": "Do you want to cancel the outer labels?",
+    "messageLine1": "Cancel all selected outer labels.",
+    "messageLine2": "Are you sure?",
+    "cancel": "Cancel",
+    "confirm": "Cancel"
+  },
+  "deleteConfirmDialog": {
+    "title": "Do you want to delete the arrival schedule?",
+    "singleMessage": "Delete arrival ID `{{itemPONo}}`. This action cannot be undone. Do you want to continue?",
+    "bulkMessage": "Delete the selected {{count}} arrival schedules. This action cannot be undone. Do you want to continue?",
+    "cancel": "Cancel",
+    "confirm": "Delete",
+    "success": "Deleted {{count}} arrival schedules",
+    "error": "Failed to delete the arrival schedule",
+    "outerLabelCreated": "Data with created outer labels is included and cannot be deleted.",
+    "receivedCannotDelete": "Data under receiving inspection cannot be deleted."
+  },
+  "constants": {
+    "whTaskName": {
+      "mixedSorting": "Mixed-load Sorting",
+      "barcodeAttachment": "Barcode Attachment",
+      "quantityInspection": "Quantity Check",
+      "bubbleWrap": "Bubble Wrap",
+      "bubbleWrapWithDescription": "Bubble Wrap (Air Cushion Packaging)",
+      "doubleBubbleWrap": "Double Bubble Wrap",
+      "doubleBubbleWrapWithDescription": "Double Bubble Wrap (Air Cushion Packaging)",
+      "putInBag": "Bagging",
+      "flyerPrinting": "Flyer Printing",
+      "advancePayment": "Advance Payment",
+      "btoBReturn": "B2B Return",
+      "specialIncidentalWork": "Special Additional Work",
+      "specialIncidentalWorkTask": "Special Additional Work",
+      "checkExpirationDate": "Expiration Date Registration",
+      "registerItemSize": "Item Size Registration"
+    }
+  }
+}

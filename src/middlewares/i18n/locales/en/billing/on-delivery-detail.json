@@ -1,0 +1,24 @@
+{
+  "title": "Cash on Delivery Details",
+  "breadcrumb": "Cash on Delivery Details",
+  "itemsCount": "items",
+  "export": "Export",
+  "back": "Back",
+  "table": {
+    "header": {
+      "date": "Date",
+      "store": "Shop",
+      "orderNumber": "Order Number",
+      "inquiryNumber": "Tracking Number",
+      "codAmount": "Cash on Delivery Amount",
+      "fee": "Fee",
+      "shippingCompany": "Carrier"
+    },
+    "action": {
+      "detail": "Details"
+    }
+  },
+  "error": {
+    "loadFailed": "Failed to load the details"
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "title": "Create New",
+  "breadcrumb": "Create New",
+  "inquiry": "If you have not yet submitted the application form, please contact us here.",
+  "inquiryPrefix": "If you have not yet submitted the application form,",
+  "inquiryLinkLabel": "here",
+  "inquirySuffix": "please contact us.",
+  "form": {
+    "companyName": {
+      "label": "Company Name",
+      "placeholder": "Please enter",
+      "validation": {
+        "required": "Company Name is required",
+        "minLength": "Company Name must be at least 3 characters long",
+        "maxLength": "Company name must be 50 characters or fewer"
+      }
+    },
+    "companyCode": {
+      "label": "Company Code",
+      "placeholder": "Please enter",
+      "validation": {
+        "required": "Company Code is required",
+        "minLength": "Company Code must be at least 4 characters long"
+      },
+      "example": "e.g. : 234567"
+    },
+    "email": {
+      "label": "Email Address",
+      "placeholder": "Please enter",
+      "validation": {
+        "invalid": "Please enter a valid email address",
+        "required": "Email address is required"
+      }
+    },
+    "password": {
+      "label": "Password",
+      "placeholder": "Please enter",
+      "validation": {
+        "required": "Password is required",
+        "minLength": "Password must be at least 6 characters long",
+        "alphaNumeric": "Password must include both letters and numbers"
+      }
+    },
+    "confirmPassword": {
+      "label": "Password Confirmation",
+      "placeholder": "Please enter",
+      "validation": {
+        "required": "Password confirmation is required",
+        "match": "Passwords do not match"
+      }
+    },
+    "submit": "Register",
+    "successDialog": {
+      "title": "Account registration has been received",
+      "message": "Your account has not been approved yet. Please wait until it is activated and try signing in again later.",
+      "button": "Sign In"
+    },
+    "errorDialog": {
+      "title": "Failed to register the account",
+      "message": "Failed to register the account. Please try again."
+    },
+    "error": {
+      "default": {
+        "message": "Sign-up failed"
+      }
+    }
+  }
+}

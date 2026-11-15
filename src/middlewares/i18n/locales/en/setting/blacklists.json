@@ -1,0 +1,131 @@
+{
+  "title": "Blacklist",
+  "breadcrumb": "Blacklist",
+  "tabs": {
+    "list": "Blacklist",
+    "new": "Create Blacklist Entry",
+    "bulk": "Blacklist Data Import"
+  },
+  "search": {
+    "title": "Filter",
+    "dataName": {
+      "label": "Data Type",
+      "placeholder": "Please select",
+      "hint": "Filter by name, address, phone number, or email address"
+    },
+    "keyword": {
+      "label": "Keyword",
+      "placeholder": "Enter a keyword",
+      "hint": "Partial matches are supported. Wide characters are converted to narrow automatically."
+    },
+    "submit": "Search"
+  },
+  "dataName": {
+    "name": "Name",
+    "address": "Address",
+    "phone": "Phone Number",
+    "email": "Email Address"
+  },
+  "table": {
+    "header": {
+      "dataName": "Data Type",
+      "data": "Blacklisted Value"
+    },
+    "checkbox": {
+      "all": "Select All",
+      "row": "Select rows"
+    },
+    "toolbar": {
+      "bulkDelete": "Bulk Delete",
+      "bulkDeletePlaceholder": "Select the rows to delete",
+      "selected": "{{count}} selected",
+      "totalCount": "{{total}} items",
+      "create": "Create New",
+      "bulkCreate": "Bulk Register",
+      "export": "Export",
+      "exportFileName": "Blacklist",
+      "exportSuccess": "Export completed",
+      "exportError": "Failed to export"
+    },
+    "action": {
+      "delete": "Delete"
+    },
+    "confirmDialog": {
+      "title": "Are you sure you want to delete this?",
+      "singleMessage": "This action cannot be undone.\nDo you want to continue?",
+      "bulkMessage": "Delete {{count}} blacklist entries?",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "success": "Deleted",
+      "partialError": "Some entries could not be deleted",
+      "error": "Failed to delete"
+    }
+  },
+  "newForm": {
+    "placeholder": "Please enter",
+    "back": "List",
+    "submit": "Save",
+    "success": "Saved",
+    "validation": {
+      "name": {
+        "maxLength": "Enter the name within 100 characters"
+      },
+      "address": {
+        "maxLength": "Enter the address within 200 characters"
+      },
+      "phone": {
+        "numeric": "Enter the phone number using narrow numbers and optional hyphens"
+      },
+      "email": {
+        "format": "Enter the email address in a valid narrow format"
+      }
+    },
+    "toast": {
+      "anyRequired": "Enter at least one of the following:\nname, address, phone number, or email address."
+    },
+    "error": {
+      "saveFailed": "Failed to Save"
+    },
+    "name": "Name",
+    "address": {
+      "label": "Address",
+      "description": "If prefecture and address are in separate columns in the order CSV, enter the value starting from the city/town.\nIf prefecture and address are in the same column, enter the value starting from the prefecture."
+    },
+    "phone": "Phone Number",
+    "email": "Email Address"
+  },
+  "bulkForm": {
+    "file": {
+      "charset": "Character Encoding",
+      "label": "CSV File",
+      "placeholder": "Select file",
+      "button": "Browse"
+    },
+    "template": "Template",
+    "submitButton": "Upload",
+    "toast": {
+      "fileRequired": "Please select CSV File",
+      "uploadSuccess": "Upload completed",
+      "uploadFailed": "Failed to upload"
+    },
+    "validation": {
+      "secondRowRequired": "Enter data from the second row onward"
+    },
+    "result": {
+      "title": "Import Result",
+      "header": {
+        "rowNumber": "Row Number",
+        "message": "Error Details"
+      },
+      "success": {
+        "description": "Successfully imported {{count}} records.",
+        "button": "Blacklist"
+      },
+      "error": {
+        "description": "An issue occurred. Some data needs to be corrected.",
+        "rowLabel": "{{rowNumber}}",
+        "fallbackMessage": "Failed to upload"
+      }
+    }
+  }
+}

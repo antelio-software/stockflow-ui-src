@@ -1,0 +1,48 @@
+@import "tailwindcss";
+@config "../tailwind.config.js";
+
+.border-primary {
+  border-color: var(--primary);
+}
+.text-primary {
+  color: var(--primary);
+}
+
+.hide-scrollbar {
+  scrollbar-width: none;
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+[data-sonner-toast] span {
+  white-space: pre-line;
+}
+
+/* Set item delete strip on mobile: line above + centered caption */
+@media (max-width: 767px) {
+  .set-item-delete-strip {
+    width: 100%;
+    flex-shrink: 0;
+    border-top: 1px solid #d1d5db;
+  }
+  .set-item-delete-strip button {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 14px;
+    padding-bottom: 14px;
+    min-height: 44px;
+    border: none;
+    border-radius: 0 0 0.5rem 0.5rem;
+    background: transparent;
+    text-align: center;
+  }
+  .set-item-delete-strip button span {
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #ef4444;
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "ecCustomers": [
+    {
+      "ecCustomerCode": "CUST-001",
+      "name": "Test Delivery Destination A",
+      "zipCode": "1500001",
+      "prefName": "Tokyo",
+      "address1": "Shibuya-ku Jingumae 1-1-1",
+      "address2": "Jingumae Tower 10F",
+      "address3": "",
+      "phone": "0312345678",
+      "eMail": "customer-a@example.com",
+      "memo": ""
+    },
+    {
+      "ecCustomerCode": "CUST-002",
+      "name": "Test Delivery Destination B",
+      "zipCode": "5300001",
+      "prefName": "Osaka",
+      "address1": "Osaka-shi Kita-ku Umeda 1-1-1",
+      "address2": "",
+      "address3": "",
+      "phone": "0660000000",
+      "eMail": "customer-b@example.com",
+      "memo": ""
+    }
+  ],
+  "totalCount": 2
+}

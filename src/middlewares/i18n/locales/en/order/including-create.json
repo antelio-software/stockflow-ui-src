@@ -1,0 +1,56 @@
+{
+  "title": "Bundled Shipment Registration",
+  "breadcrumb": "Bundled Shipment Registration",
+  "search": {
+    "title": "Search Conditions",
+    "description": "Filter bundle candidates by delivery recipient name.",
+    "shippingName": {
+      "label": "Delivery Name",
+      "placeholder": "Enter name"
+    },
+    "actions": {
+      "submit": "Search",
+      "reset": "Clear Filters"
+    }
+  },
+  "toolbar": {
+    "total": "All {{total}} records",
+    "selected": "{{count}} selected",
+    "clearSelection": "Clear Selection",
+    "bundle": "Bundled Shipment Registration",
+    "filter": {
+      "bundle": "Bundle",
+      "exclude": "Do Not Bundle"
+    },
+    "bundleEmptyError": "Select at least one order to bundle.",
+    "bundleSuccess": "Added {{count}} orders to bundle candidates.",
+    "bundlePartial": "{{success}} succeeded / {{failed}} failed: {{message}}",
+    "bundleApiError": "Failed to register bundle candidates.",
+    "excludeEmptyError": "Select at least one order to remove from bundle candidates.",
+    "excludeSuccess": "Removed {{count}} orders from bundle candidates.",
+    "excludePartial": "{{success}} succeeded / {{failed}} failed: {{message}}",
+    "excludeApiError": "Failed to remove bundle candidates."
+  },
+  "loadError": "Failed to load bundle candidates. Please wait a moment and try again.",
+  "table": {
+    "selectAll": "Select all rows",
+    "selectRow": "Select rows",
+    "actions": {
+      "menu": "Bundle Actions",
+      "viewDetail": "View Details",
+      "exclude": "Remove from Bundle Candidates"
+    },
+    "header": {
+      "orderNo": "Order Number",
+      "orderName": "Orderer Name",
+      "shippingName": "Delivery Name",
+      "dateDesiredDelivery": "Preferred Delivery Date",
+      "deliveryTimeCode": "Preferred Delivery Time Slot",
+      "transporterName": "Shipping Method"
+    }
+  },
+  "empty": {
+    "title": "No bundle candidates found",
+    "description": "Change the conditions and search again."
+  }
+}

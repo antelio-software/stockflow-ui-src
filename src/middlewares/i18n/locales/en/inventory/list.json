@@ -1,0 +1,87 @@
+{
+  "title": "Inventory List",
+  "breadcrumb": "Inventory List",
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter ID"
+    },
+    "itemName": {
+      "label": "Item Name",
+      "placeholder": "Enter item name"
+    },
+    "itemTypeCode": {
+      "label": "Item Type",
+      "placeholder": "Please select"
+    },
+    "dateShippingDeadlineFrom": {
+      "label": "Shipping Deadline (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateShippingDeadlineTo": {
+      "label": "Shipping Deadline (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "siteCode": {
+      "label": "Warehouse",
+      "placeholder": "Please select"
+    },
+    "showArrivalFlag": {
+      "label": "With Arrival Schedule"
+    },
+    "showQtyWaitAllocate": {
+      "label": "With Pending Allocation"
+    },
+    "showQtyZeroFlag": {
+      "label": "Show items with 0 inventory, arrivals, and allocations"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "unit": "pcs",
+    "header": {
+      "item": "Items",
+      "itemNo": "Item Code / Logistics ID",
+      "itemName": "Item Name",
+      "qtyStock": "Inventory Quantity",
+      "qtyArrival": "Arrival Schedule",
+      "qtyWaitAllocate": "Waiting for Allocation",
+      "qtyAllocated": "Allocated Quantity",
+      "qtyStockFree": "Available Inventory",
+      "dateShippingDeadline": "Shipping Deadline",
+      "siteName": "Warehouse"
+    },
+    "labels": {
+      "itemNo": "Item Code",
+      "gtinCode": "Logistics ID"
+    },
+    "toolbar": {
+      "summary": "Total {{total}} records / Inventory quantity {{quantity}} pcs",
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "success": "Inventory CSV downloaded",
+        "error": "Failed to download the inventory CSV",
+        "noFormat": "No export format has been configured",
+        "fileName": "Inventory List",
+        "defaultFormat": "Default Format",
+        "menuTitle": "Export",
+        "formatLabel": "Format",
+        "empty": "No export formats are available"
+      }
+    },
+    "action": {
+      "detail": "Item Details"
+    }
+  },
+  "badges": {
+    "arrival": "Arrival Scheduled",
+    "waitAllocate": "Pending Allocation",
+    "stockout": "Out of Stock"
+  }
+}

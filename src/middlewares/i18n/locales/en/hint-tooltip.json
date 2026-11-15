@@ -1,0 +1,1848 @@
+{
+  "navigationMenu": {
+    "items": {
+      "title": "Item Management",
+      "description": "Manage item information in one place.\nYou can register and review item masters and set item mapping tables.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E5%95%86%E5%93%81%E7%AE%A1%E7%90%86"
+    },
+    "arrivals": {
+      "title": "Arrival Management",
+      "description": "Manage arrival schedules.\nYou can register and review arrival schedules and configure the settings required for inbound preparation.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E5%85%A5%E8%8D%B7%E7%AE%A1%E7%90%86"
+    },
+    "orders": {
+      "title": "Order Management",
+      "description": "Manage orders received from EC platforms.\nPrimarily for B2C operations, you can create and review orders and handle the actions required for shipping.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E5%8F%97%E6%B3%A8-%E5%87%BA%E8%8D%B7%E7%AE%A1%E7%90%86"
+    },
+    "deliveries": {
+      "title": "Delivery Management",
+      "description": "Manage shipments to delivery destinations.\nPrimarily for B2B operations, you can create and review delivery instructions and handle the actions required for shipping.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E5%8F%97%E6%B3%A8-%E5%87%BA%E8%8D%B7%E7%AE%A1%E7%90%86"
+    },
+    "inventory": {
+      "title": "Inventory Management",
+      "description": "Review and search inventory stored in the warehouse.\nYou can check current inventory, search past inventory, and export inventory data.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E5%9C%A8%E5%BA%AB%E7%AE%A1%E7%90%86"
+    },
+    "returns": {
+      "title": "Return Management",
+      "description": "Review and manage return data.\nYou can check the status of returned items and the actions taken after the return."
+    },
+    "billings": {
+      "title": "Billing Management",
+      "description": "Review billing details.\nYou can check invoice amounts and details, and download invoice PDFs.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E8%AB%8B%E6%B1%82%E9%96%A2%E9%80%A3"
+    },
+    "settings": {
+      "title": "Settings",
+      "description": "Manage various settings in one place.\nYou can configure the settings required for operations, such as shop settings, API integration settings, and order trigger settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E5%88%A9%E7%94%A8%E6%96%B9%E6%B3%95#%E8%A8%AD%E5%AE%9A"
+    }
+  },
+  "apiLogs": {
+    "pageTitle": {
+      "title": "API Integration Logs",
+      "description": "You can review API integration errors, their main causes, and how to resolve them.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/dashboard/api_log"
+    }
+  },
+  "itemList": {
+    "pageTitle": {
+      "title": "Item List",
+      "description": "Use search to filter, review, and manage item information. In addition to item master data for sale items, you can centrally manage flyers and packing materials as well.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/index"
+    }
+  },
+  "itemUpdate": {
+    "pageTitle": {
+      "title": "Edit Item",
+      "description": "You can edit the master information of items registered in advance.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/index"
+    }
+  },
+  "itemCreate": {
+    "pageTitle": {
+      "title": "Create Item",
+      "description": "You can register item information required for EC integration and warehouse management in advance. This includes sale items as well as flyers and packing materials.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/entry"
+    }
+  },
+  "itemImport": {
+    "pageTitle": {
+      "title": "Data Import",
+      "description": "You can bulk register and update item information using CSV files. Use this when you want to import item master data all at once.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/csvimport"
+    }
+  },
+  "itemMapList": {
+    "pageTitle": {
+      "title": "Item Mapping List",
+      "description": "You can review and manage the mapping between EC item codes and SC item codes in a list. Use this to check the status of item mapping settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/item_maps/new"
+    }
+  },
+  "itemMapCreate": {
+    "pageTitle": {
+      "title": "Create Item Mapping",
+      "description": "You can register the mapping between EC item codes and SC item codes. This is used for automatic matching during order import and for inventory sync settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/item_maps/new"
+    },
+    "custShop": {
+      "title": "Target Shop",
+      "description": "Field for specifying the shop used for item mapping.\nSelect the target shop name."
+    },
+    "ecItemNo": {
+      "title": "Item Code (EC)",
+      "description": "Field for entering the item code registered on the EC side.\nIt is used to link to the item code on the STOCKFLOW side, and is used for automatic matching during order import and inventory sync.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/item_maps/new"
+    },
+    "scItemNo": {
+      "title": "Item Code (SC)",
+      "description": "Field for entering the item code registered on the STOCKFLOW side.\nIt is used for item management and EC integration.\nOnly alphanumeric characters, hyphens, and underscores may be used.\nCommas and colons cannot be used.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/item_maps/new"
+    }
+  },
+  "arrivalsPlan": {
+    "pageTitle": {
+      "title": "Arrival Schedule List",
+      "description": "You can search for, review, and manage registered arrival schedules. Use this to check schedule status and manage them in a list.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/index"
+    }
+  },
+  "arrivalsPlanUpdate": {
+    "pageTitle": {
+      "title": "Edit Arrival Schedule",
+      "description": "You can review and edit registered arrival schedules. Use this to adjust quantities, dates, and additional work details.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/update"
+    }
+  },
+  "arrivalsCreate": {
+    "pageTitle": {
+      "title": "Create Arrival Schedule",
+      "description": "You can register item information scheduled to arrive at the warehouse. Configure the scheduled arrival date, quantity, transport information, and additional work.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/entry"
+    }
+  },
+  "arrivalsHistory": {
+    "pageTitle": {
+      "title": "Arrived List",
+      "description": "You can search for and review data whose arrival processing has been completed. Use this to check past arrival records and details.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/arrived"
+    }
+  },
+  "arrivalsImport": {
+    "pageTitle": {
+      "title": "Data Import",
+      "description": "You can bulk register arrival schedule data using CSV files. Use this when you want to import multiple arrival schedules at once.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/csvimport"
+    }
+  },
+  "orderList": {
+    "pageTitle": {
+      "title": "Order List",
+      "description": "Use search to filter and display specific order information. You can review order details, manage them in a list, and export them as CSV.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/index"
+    }
+  },
+  "orderUpdate": {
+    "pageTitle": {
+      "title": "Edit Order",
+      "description": "You can review and edit registered order information. Use this to correct destination details, item information, amount information, and various settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/update"
+    }
+  },
+  "orderCreate": {
+    "pageTitle": {
+      "title": "Create Order",
+      "description": "You can manually register order data for B2C operations. Use this for orders that do not come through EC platforms or that require individual handling.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/entry"
+    }
+  },
+  "orderImport": {
+    "pageTitle": {
+      "title": "Data Import",
+      "description": "You can bulk register order data using CSV files. Import is performed using the import formats configured in settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/csvimport"
+    },
+    "importFormatID": {
+      "title": "Format",
+      "description": "Use this field to select the CSV import format (preset format).\nYou can bulk register data by selecting a preset format configured in `Settings > Import Settings` in advance.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+    },
+    "characterEncoding": {
+      "title": "Character Encoding",
+      "description": "Specify the character encoding of the CSV file.\nNormally, select `Auto Detect (auto)`.\nIf characters are garbled, select the encoding used when the CSV was created (UTF-8 / UTF-16).",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/csvimport"
+    },
+    "ecOrderCSV": {
+      "title": "CSV File",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload a CSV file from the `Template` button and upload a file created in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/csvimport"
+    },
+    "itemCSV": {
+      "title": "Item File",
+      "description": "Use this field to select and upload the item file CSV required for certain Yahoo! Shopping formats.\nIt is shown only when you select a format that supports multiple files. Upload the `Item File` for the selected format."
+    }
+  },
+  "orderIncluding": {
+    "pageTitle": {
+      "title": "Bundled Shipment Registration",
+      "description": "You can configure settings to ship multiple orders together in one package. Use this when you want to combine orders from the same buyer into a single shipment.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/entryincluding"
+    }
+  },
+  "orderShippedList": {
+    "pageTitle": {
+      "title": "Shipped List",
+      "description": "You can search for and review order data that has already shipped. Use this to check past shipment records and delivery status.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/shipped"
+    }
+  },
+  "orderShippedDetail": {
+    "pageTitle": {
+      "title": "Shipped Details",
+      "description": "You can review detailed information about shipped orders. Use this to check destination information, item information, and shipping details."
+    }
+  },
+  "deliveryList": {
+    "pageTitle": {
+      "title": "Delivery Instruction List",
+      "description": "You can search for, review, and manage registered delivery instruction data. It is mainly used to manage B2B delivery instructions in a list.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/index"
+    }
+  },
+  "deliveryUpdate": {
+    "pageTitle": {
+      "title": "Edit Delivery Instruction",
+      "description": "You can review and edit registered delivery instruction data. Use this to correct delivery destination information, item information, and various settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/update"
+    }
+  },
+  "deliveryCreate": {
+    "pageTitle": {
+      "title": "Create Delivery Instruction",
+      "description": "You can register B2B shipping data for a registered delivery destination. Configure the destination information and item information to create a delivery instruction.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/entry"
+    }
+  },
+  "deliveryImport": {
+    "pageTitle": {
+      "title": "Data Import",
+      "description": "You can bulk register delivery instruction data using CSV files. Use this when you want to import multiple delivery instructions at once."
+    },
+    "custShop": {
+      "title": "Shop",
+      "description": "Use this field to specify the source shop for the order.\nSelect the target shop name.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/csvimport"
+    },
+    "characterEncoding": {
+      "title": "Character Encoding",
+      "description": "Specify the character encoding of the CSV file.\nNormally, select `Auto Detect (auto)`.\nIf characters are garbled, select the encoding used when the CSV was created (UTF-8 / UTF-16).",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/csvimport"
+    },
+    "ecOrderCSV": {
+      "title": "CSV File",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload a CSV file from the `Template` button and upload a file created in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/csvimport"
+    }
+  },
+  "inventoryList": {
+    "pageTitle": {
+      "title": "Inventory List",
+      "description": "Use search to filter and display specific inventory information. Use this to check current inventory and export CSV.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/index"
+    }
+  },
+  "inventorySpecificTime": {
+    "pageTitle": {
+      "title": "Inventory by Point in Time",
+      "description": "You can search for and review inventory information at a specified point in time. Use this when you want to check inventory status in the past.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/stockhistory"
+    }
+  },
+  "returnList": {
+    "pageTitle": {
+      "title": "Return List",
+      "description": "You can review returned data in a list. Use this to check return reasons and return status.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/returned"
+    }
+  },
+  "billingList": {
+    "pageTitle": {
+      "title": "Invoice List",
+      "description": "You can review monthly billing information in a list. Use this to download invoice PDFs and review billing details.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/invoice/index"
+    }
+  },
+  "billingInvoiceDetail": {
+    "pageTitle": {
+      "title": "Invoice Details (Monthly)",
+      "description": "You can review the billing items for the selected month. Use this to check the billing content and detailed breakdown for each fee category.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/invoice/show"
+    }
+  },
+  "billingFeeDetailOperationFeeB2C": {
+    "pageTitle": {
+      "description": "You can review detailed operation fees related to B2C shipments. Use this to check billing for order processing and shipping work."
+    }
+  },
+  "billingFeeDetailOperationFeeB2B": {
+    "pageTitle": {
+      "description": "You can review detailed operation fees related to B2B shipments. Use this to check billing linked to delivery instructions."
+    }
+  },
+  "billingFeeDetailStorageFee": {
+    "pageTitle": {
+      "description": "You can review billing details related to storage fees. Use this to check charges based on storage quantity and storage period."
+    }
+  },
+  "billingFeeDetailInboundFee": {
+    "pageTitle": {
+      "description": "You can review billing details related to arrivals. Use this to check costs for arrival work such as receiving and storage."
+    }
+  },
+  "billingFeeDetailOptionFee": {
+    "pageTitle": {
+      "description": "You can review billing details related to optional work. Use this to check costs for additional work and extra handling."
+    }
+  },
+  "billingFeeDetailReturnFee": {
+    "pageTitle": {
+      "description": "You can review billing details related to return handling. Use this to check costs for return processing and return shipments."
+    }
+  },
+  "billingFeeDetailOtherFee": {
+    "pageTitle": {
+      "description": "You can review billing details classified as other fees. Use this to check billing items not included above."
+    }
+  },
+  "billingOnDelivery": {
+    "pageTitle": {
+      "description": "You can review cash-on-delivery settlement information in a list. Use this to check COD amounts and settlement details."
+    }
+  },
+  "settingProfile": {
+    "pageTitle": {
+      "title": "Account Settings",
+      "description": "You can review and change the user’s basic information. It also supports settings such as invoice addressee information."
+    }
+  },
+  "settingChangePassword": {
+    "pageTitle": {
+      "title": "Change Password",
+      "description": "You can change the password used for login. Update it as needed to maintain security."
+    }
+  },
+  "settingShops": {
+    "pageTitle": {
+      "title": "Shop Settings",
+      "description": "You can review and manage registered shop information in a list. Use this to check each shop’s settings and integration status.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/setting/custshop/index"
+    }
+  },
+  "settingShopsEdit": {
+    "pageTitle": {
+      "title": "Edit Shop",
+      "description": "You can review and edit registered shop information. Use this to change shop information, delivery slip settings, and various operational settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/setting/custshop/update"
+    }
+  },
+  "settingShopCreate": {
+    "pageTitle": {
+      "title": "Create Shop",
+      "description": "You can register shop information. Use this for shop information, delivery slip settings, and various operational settings.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/setting/custshop/update"
+    }
+  },
+  "settingShopApiSettings": {
+    "pageTitle": {
+      "title": "API Integration Settings",
+      "description": "You can configure the authentication information required for each shop’s external service integrations. Use this to configure platform integrations and update authentication information.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/%E3%83%A2%E3%83%BC%E3%83%AB-ec%E3%82%B5%E3%82%A4%E3%83%88%E9%80%A3%E6%90%BA%E8%A8%AD%E5%AE%9A%E3%82%92%E3%81%99%E3%82%8B%E5%89%8D%E3%81%AB"
+    }
+  },
+  "settingDeliveries": {
+    "pageTitle": {
+      "title": "Delivery Destination Settings",
+      "description": "In delivery destination settings, you can register, review, and edit the delivery destination information used for B2B shipments. Use this to manage destination names and addresses.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/eccustomermaster/entry"
+    }
+  },
+  "settingDeliveriesEdit": {
+    "pageTitle": {
+      "title": "Edit Delivery Destination",
+      "description": "In delivery destination editing, you can edit registered delivery destination information. Use this to manage destination names and addresses.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/eccustomermaster/entry"
+    }
+  },
+  "settingBlacklists": {
+    "pageTitle": {
+      "title": "Blacklist",
+      "description": "You can register, review, and manage buyer information targeted for shipping holds. Judgments can be made based on name, address, phone number, email address, and similar data.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/setting/ecorder_blacklist/entry"
+    }
+  },
+  "settingDeliveryMethods": {
+    "pageTitle": {
+      "title": "Shipping Method Settings",
+      "description": "In shipping method settings, you can configure the mapping between EC-side shipping methods and SC-side shipping methods. Use this for shipping method conversion during order import.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/transporters/entry"
+    }
+  },
+  "settingDeliveryTimes": {
+    "pageTitle": {
+      "title": "Delivery Time Settings",
+      "description": "You can configure the mapping between EC-side delivery times and SC-side delivery times. Use this for delivery time conversion during order import.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/deliverytimes/entry"
+    }
+  },
+  "settingPaymentMethods": {
+    "pageTitle": {
+      "title": "Payment Method Settings",
+      "description": "You can configure the mapping between EC-side payment methods and SC-side payment methods. Use this for payment method conversion during order import.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/paymentmethods/entry"
+    }
+  },
+  "settingOrderTriggers": {
+    "pageTitle": {
+      "title": "Order Trigger Settings",
+      "description": "You can register and manage order trigger rules that automatically process orders based on conditions. Use this to automate actions such as appending memos, adding shipping fees, and changing shipping hold status."
+    }
+  },
+  "settingOrderTriggersEdit": {
+    "pageTitle": {
+      "title": "Edit Order Trigger",
+      "description": "You can review and edit registered order trigger settings. Use this to review conditions and processing details, and to duplicate or update triggers.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/order-triggers/new"
+    }
+  },
+  "settingImport": {
+    "pageTitle": {
+      "title": "Import Settings",
+      "description": "You can review and manage CSV import formats in a list. Use this to configure import formats for order, item, and arrival data."
+    }
+  },
+  "settingImportEdit": {
+    "pageTitle": {
+      "title": "Edit CSV Format",
+      "description": "You can review and edit detailed CSV import format settings. Use this to configure field mapping, delimiters, and header options.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+    }
+  },
+  "settingExport": {
+    "pageTitle": {
+      "title": "Export Settings",
+      "description": "Review and manage CSV export formats in a list. Use this to configure the data formats you want to export."
+    }
+  },
+  "settingExportEdit": {
+    "pageTitle": {
+      "title": "Edit CSV Format",
+      "description": "Review and edit the detailed settings of CSV export formats. Use this to configure header field names and target output fields.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import_setting/custom"
+    }
+  },
+  "orderImportResult": {
+    "pageTitle": {
+      "title": "Data Import Result",
+      "description": "Review the results of order data imports.\nYou can review success and failure results and file names in a list, and review detailed error information when a file fails.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/csvimport/result"
+    }
+  },
+  "itemNo": {
+    "title": "Item Code",
+    "description": "Field for entering the code used to uniquely identify an item.\nIt is used for item management and EC integration.\nOnly alphanumeric characters, hyphens, and underscores may be used.\nCommas and colons cannot be used.\nIt cannot be changed after registration."
+  },
+  "gtinCode": {
+    "title": "Logistics ID",
+    "description": "Field for entering the 13-digit code used to identify the item in the warehouse.\nIt is used for warehouse item identification, picking, and scanning during shipping inspection.\nIf no JAN code is registered or the field is left blank, a logistics ID (STOCKFLOW-specific 13-digit code) is assigned automatically.\nSupported code systems: JAN, EAN, UPC, and FNSKU.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/article-jancode"
+  },
+  "itemTypeCode": {
+    "title": "Item Type",
+    "description": "Field for selecting the classification used to distinguish sale items, flyers, packing materials, and other item types.\nStorage fees, operation fees, displayed content, and billed amounts change depending on the classification. Select the correct classification."
+  },
+  "idManageFlag": {
+    "title": "Lot-managed Item",
+    "description": "Use this when you manage items by lot, such as items from the same manufacturing period.\nWhen registering an arrival schedule, Lot No. input is required. Use it only for items that have lot-number barcodes.\nIf configured incorrectly, the item may become unavailable for shipping.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/lot"
+  },
+  "itemName": {
+    "title": "Item Name",
+    "description": "Field for entering the name used to identify the item easily.\nBecause it is used for search and review, enter a clear and consistent name."
+  },
+  "itemImage": {
+    "title": "Item Image (Upload)",
+    "description": "Field for uploading an item image.\nRegistering an item image is recommended because it makes item management and review easier.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/entry/itemimage"
+  },
+  "salesPageURL": {
+    "title": "Item Image URL",
+    "description": "An item image can also be registered by specifying a URL.\nIf you enter the correct item image URL from your shop, it will be applied as the item image.\nIf the URL is incorrect, the image will not be displayed.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/entry/salespageurl"
+  },
+  "itemGroupCode": {
+    "title": "Category",
+    "description": "Field for roughly classifying item types.\nSelect one option according to the kind of item handled.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/csvimport#csv%E3%82%A4%E3%83%B3%E3%83%9B%E3%82%9A%E3%83%BC%E3%83%88%E6%99%82%E3%81%AE%E6%B3%A8%E6%84%8F%E4%BA%8B%E9%A0%85"
+  },
+  "unitRetailPrice": {
+    "title": "Retail Price",
+    "description": "Field for entering the retail price shown to the buyer (excl. tax).\nEnter the price according to the EC-side listing."
+  },
+  "unitCostPrice": {
+    "title": "Cost Price",
+    "description": "Field for entering the purchase cost of the item (excl. tax).\nEnter it accurately because it is used as the basis for the insured amount applied in cases such as disasters or damage.\nInaccurate entry may affect the compensation amount.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/deliverydamage"
+  },
+  "shippingTagContentsName": {
+    "title": "Shipping Label Text",
+    "description": "Field for entering the item name printed in the `Description` field of the shipping slip.\nBecause the buyer sees this text, clear wording is recommended.\nIt is automatically converted to wide characters.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/shipping-tag-contents-name"
+  },
+  "checkDateExpirationFlag": {
+    "title": "Expiration Date Management",
+    "description": "Enable this for items that require expiration date management.\nWhen enabled, shipment of expired inventory is restricted automatically.\nInput is required when registering an arrival schedule.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster-expiry-setup/entry#%E6%9C%9F%E9%99%90%E7%AE%A1%E7%90%86%E5%95%86%E5%93%81%E3%81%AE%E7%99%BB%E9%8C%B2%E6%89%8B%E9%A0%86"
+  },
+  "daysBeforeShippingDeadline": {
+    "title": "Shipping Deadline Setting Days",
+    "description": "Field for entering the number of days used to calculate the shipping deadline automatically based on the expiration date.\nFor example, if you enter 20, shipping is restricted from 20 days before the expiration date.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster-expiry-setup/entry#%E6%9C%9F%E9%99%90%E7%AE%A1%E7%90%86%E5%95%86%E5%93%81%E3%81%AE%E7%99%BB%E9%8C%B2%E6%89%8B%E9%A0%86"
+  },
+  "foreignItemFlag": {
+    "title": "International Shipping Management",
+    "description": "Enable this for items that may be shipped internationally.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/ecorder/entry/oversea"
+  },
+  "hSCode": {
+    "title": "HS Code",
+    "description": "Field for entering the item classification code (Harmonized System Code).\nIt is used for item identification, customs duties, and regulatory checks during international shipping.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/hscode"
+  },
+  "originCountryCode": {
+    "title": "Country of Origin",
+    "description": "Field for registering the country of origin (the country where the item was manufactured).\nIt may be required for customs clearance and invoices during international shipping. Select the manufacturing country, not the purchasing country or brand location."
+  },
+  "setItems": {
+    "title": "Set Items",
+    "description": "This setting treats multiple items as a single item.\nOnly items that have already been registered can be added as components.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/setitem"
+  },
+  "setItemsQtyInSet": {
+    "title": "Component Quantity",
+    "description": "Field for entering the quantity of each component included in the set item.\nEnter the correct quantity for each component.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/setitem"
+  },
+  "syncStockFlag": {
+    "title": "Inventory Sync",
+    "description": "This setting automatically syncs warehouse inventory quantities to the EC side.\nIt is sent when inventory changes, such as on arrival or shipping. Be careful not to overwrite items managed outside the warehouse.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/qa/api/inventory/organize"
+  },
+  "itemPONo": {
+    "title": "Arrival ID",
+    "description": "This is an automatically assigned ID used by the system to uniquely identify arrival schedule data.\nIt cannot be edited or deleted."
+  },
+  "dateDelivPromise": {
+    "title": "Scheduled Arrival Date",
+    "description": "This is the reference date for arrival work. Even if goods arrive early, work starts from the scheduled date.\nBecause the record is deleted after three days if the goods have not arrived, update it if arrival is delayed.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival-rule_packing#%E5%9F%BA%E6%9C%AC%E3%83%AB%E3%83%BC%E3%83%AB"
+  },
+  "arrivalTransInvNo": {
+    "title": "Shipping Label Number",
+    "description": "Field for entering the tracking number for the arrival shipment.\nIt can be changed or added later."
+  },
+  "arrivalTransporterTypeCode": {
+    "title": "Transport Type",
+    "description": "Field for setting the transport method for arrivals.\nFor regular delivery, select `Truck Route Service`.\nFor `Container Arrival` reservations, contact the customer portal separately."
+  },
+  "qtyPOOrigin": {
+    "title": "Scheduled Arrival Quantity",
+    "description": "Field for entering the scheduled arrival quantity.\nEnter the correct quantity because it is the basis for arrival work."
+  },
+  "lotNo": {
+    "title": "Lot No.",
+    "description": "If `Lot-managed Item` is enabled when registering an item in item management, Lot No. input is required.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster/lot"
+  },
+  "packingID": {
+    "title": "Packing ID",
+    "description": "This is an automatically assigned ID used when creating arrival outer labels.\nIt is attached when the label PDF is created.\nIt cannot be edited or deleted.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/packing-label-entry"
+  },
+  "dateExpiration": {
+    "title": "Expiration Date",
+    "description": "Field for setting the expiration date of the arrival item.\nIt must be entered for items subject to expiration date management.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster-expiry-setup/entry#%E5%85%A5%E8%8D%B7%E4%BA%88%E5%AE%9A%E7%99%BB%E9%8C%B2%E6%99%82%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9"
+  },
+  "dateShippingDeadline": {
+    "title": "Shipping Deadline Date",
+    "description": "Field for setting the date after which shipment is no longer allowed.\nIt is calculated automatically based on the expiration date and the shipping deadline setting, and prevents expired inventory from being shipped.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster-expiry-setup/entry#%E5%85%A5%E8%8D%B7%E4%BA%88%E5%AE%9A%E7%99%BB%E9%8C%B2%E6%99%82%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9"
+  },
+  "processingInstructions": {
+    "title": "Distribution Processing Instruction",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing"
+  },
+  "enableMixedSorting": {
+    "title": "Arrival Inspection (Mixed Sorting)",
+    "description": "Enable this when multiple SKUs are mixed in one box and need to be sorted by SKU.\nIf each SKU is bagged separately and each bag has an outer label showing the item code (or JAN code) and quantity, this is not required.\nA separate `Arrival Inspection (Quantity Check)` operation fee will apply.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E5%85%A5%E8%8D%B7%E6%A4%9C%E5%93%81-%E6%B7%B7%E8%BC%89%E4%BB%95%E5%88%86%E3%81%91"
+  },
+  "enableQuantityInspection": {
+    "title": "Arrival Inspection (Quantity Check)",
+    "description": "Enable this when arrival quantities need to be counted.\nIf inventory discrepancies are found later when only outer inspection was performed, they are not covered by compensation.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E5%85%A5%E8%8D%B7%E6%A4%9C%E5%93%81-%E5%93%A1%E6%95%B0"
+  },
+  "enableBarcodeAttachment": {
+    "title": "Barcode Attachment",
+    "description": "Enable this when some items do not have JAN codes.\nLabel size: 30 mm x 60 mm.\nFlyers do not require JAN codes.\nA separate `Arrival Inspection (Quantity Check)` operation fee will apply.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E3%83%8F%E3%82%99%E3%83%BC%E3%82%B3%E3%83%BC%E3%83%88%E3%82%99%E8%B2%BC%E4%BB%98"
+  },
+  "enableBubbleWrap": {
+    "title": "Simple Packaging (Bubble Wrap)",
+    "description": "Enable this when bubble wrapping is required.\nIt is mainly used to protect fragile or easily breakable items.\nIf the JAN code becomes hidden, a separate `Barcode Attachment` operation will occur.\nA separate `Arrival Inspection (Quantity Check)` operation fee will apply.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E3%83%95%E3%82%9A%E3%83%81%E5%B7%BB%E3%81%8D%E3%83%BB2%E9%87%8D%E3%83%95%E3%82%9A%E3%83%81%E5%B7%BB%E3%81%8D"
+  },
+  "enableDoubleBubbleWrap": {
+    "title": "Simple Packaging (Double Bubble Wrap)",
+    "description": "Enable this when double bubble wrapping is required.\nIt is mainly used to protect fragile or easily breakable items.\nIf the JAN code becomes hidden, a separate `Barcode Attachment` operation will occur.\nA separate `Arrival Inspection (Quantity Check)` operation fee will apply.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E3%83%95%E3%82%9A%E3%83%81%E5%B7%BB%E3%81%8D%E3%83%BB2%E9%87%8D%E3%83%95%E3%82%9A%E3%83%81%E5%B7%BB%E3%81%8D"
+  },
+  "enablePutInBag": {
+    "title": "Bagging",
+    "description": "Enable this when items need to be packed in OPP bags.\nIt is mainly used for hygiene protection or to prevent parts from scattering.\nOPP bag size: 600 mm (H) x 400 mm (W) x 0.03 mm (Thickness).",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E8%A2%8B%E5%85%A5%E3%82%8C"
+  },
+  "enableFlyerPrinting": {
+    "title": "Flyer Printing",
+    "description": "Check this when bundled flyers or documents need to be printed.\nProvide the print data separately through the customer portal.\nPrinting is monochrome.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E6%9B%B8%E9%A1%9E%E5%8D%B0%E5%88%B7"
+  },
+  "enableAdvancePayment": {
+    "title": "Advance Payment",
+    "description": "Enable this when advance payment is required for customs duties or collect charges on international arrivals.\nIn some cases, the shipment cannot be received without prior registration.\nEnable this whenever customs duties are expected.\nProvide the advance payment amount separately through the customer portal.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E7%AB%8B%E6%9B%BF"
+  },
+  "enableBtoBReturn": {
+    "title": "B2B Return",
+    "description": "Enable this when goods arrive as returns from external warehouses, such as FBA or Rakuten, or from wholesale destinations.\nA separate `Arrival Inspection (Quantity Check)` operation fee will apply.",
+    "linkLabel": "View help"
+  },
+  "enableSpecialIncidentalWork": {
+    "title": "Special Additional Work",
+    "description": "Enable this when special work such as set assembly or sticker application is required.\nProvide the work details separately through the customer portal.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/arrival_processing#%E7%89%B9%E6%AE%8A%E4%BB%98%E5%B8%AF"
+  },
+  "enableCheckExpirationDate": {
+    "title": "Expiration Date Registration",
+    "description": "Enable this when an item requires expiration date management but the expiration date is unknown.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/itemmaster-expiry-setup/entry#%E5%85%A5%E8%8D%B7%E4%BA%88%E5%AE%9A%E7%99%BB%E9%8C%B2%E6%99%82%E3%81%AE%E6%B3%A8%E6%84%8F%E7%82%B9"
+  },
+  "enableRegisterItemSize": {
+    "title": "Item Size Registration",
+    "description": "Enable this for container arrivals.\nContainer arrival reservations must be made at least one week before the scheduled arrival date.\nProvide the arrival date and time separately through the customer portal."
+  },
+  "orderNo": {
+    "title": "Order Number",
+    "description": "Field for entering the number used to uniquely identify order data.\nEnter the EC-side order number, such as the order ID or slip number."
+  },
+  "mallOrderNo": {
+    "title": "Mall ID",
+    "description": "Field for entering an identification ID assigned by specific platforms.\nIt is different from the order number. Enter the platform-side mall ID."
+  },
+  "custShop": {
+    "title": "Shop",
+    "description": "Field for specifying the shop.\nSelect the target shop name."
+  },
+  "pickingNo": {
+    "title": "Shipping Control Number",
+    "description": "This is an automatically assigned ID used by the system to uniquely identify shipping data.\nIt cannot be edited or deleted."
+  },
+  "unitPrice": {
+    "title": "Unit Price",
+    "description": "Field for entering the item unit price.\nEnter it according to how the EC side displays tax-exclusive or tax-inclusive pricing."
+  },
+  "qtyOrder": {
+    "title": "Quantity",
+    "description": "Field for entering the quantity of items to ship.\nEnter the quantity according to the order details."
+  },
+  "amtPurchaseTotal": {
+    "title": "Item Total Amount",
+    "description": "Field for entering the total order amount before discounts (incl. tax).\nApply the total amount before discounts, such as coupon or points usage."
+  },
+  "amtPointUsing": {
+    "title": "Points Used",
+    "description": "Field for entering the amount used for points.\nEnter the amount to be deducted from the order total."
+  },
+  "amtCouponUsing": {
+    "title": "Coupon Amount",
+    "description": "Field for entering the coupon amount.\nEnter the amount to be deducted from the order total."
+  },
+  "amtDiscount": {
+    "title": "Discount",
+    "description": "Field for entering the discount amount.\nEnter the amount to subtract, such as coupon discounts."
+  },
+  "taxCost": {
+    "title": "Consumption Tax",
+    "description": "Field for entering the consumption tax amount.\nApply the tax amount included in the order data."
+  },
+  "amtTotal": {
+    "title": "Total Amount (Incl. Tax)",
+    "description": "Field for entering the total order amount after discounts (incl. tax).\nApply the total amount after discounts such as coupon or points usage."
+  },
+  "amtShippingCharge": {
+    "title": "Shipping Fee (Incl. Tax)",
+    "description": "Field for entering the shipping fee (incl. tax).\nApply the shipping fee included in the order data."
+  },
+  "amtCodCharge": {
+    "title": "Cash on Delivery Fee (Incl. Tax)",
+    "description": "Field for entering the cash on delivery fee (incl. tax).\nIf there is no cash on delivery, treat it as 0."
+  },
+  "amtWrappingCharge": {
+    "title": "Wrapping Fee (Incl. Tax)",
+    "description": "Field for entering the wrapping fee (incl. tax).\nApply it when there are charges such as gift wrapping."
+  },
+  "amtSundryCharge": {
+    "title": "Other Fee (Incl. Tax)",
+    "description": "Field for entering other fees (incl. tax).\nDepending on the platform, this may include payment processing fees, so apply the amount in the order data."
+  },
+  "amtPaymentTotal": {
+    "title": "Total Payment Amount",
+    "description": "Field for entering the buyer's total payment amount.\nApply the total amount including shipping fees and various charges added to the total amount (incl. tax)."
+  },
+  "cntPurchased": {
+    "title": "Purchase Count",
+    "description": "Field that displays the buyer's cumulative purchase count.\nIt reflects the purchase count information included in the platform's order data."
+  },
+  "cntSubscription": {
+    "title": "Subscription Count",
+    "description": "Field that displays the number of subscription purchases.\nIt is reflected when the platform's order data includes subscription information."
+  },
+  "isIssueReceipt": {
+    "title": "Receipt Issuance",
+    "description": "This setting enables receipt issuance.\nWhen enabled, receipts can be issued for orders.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/ecorder/receipt/entry"
+  },
+  "shippingName": {
+    "title": "Delivery Name",
+    "description": "Field for entering the shipping destination name.\nEnter it correctly according to the shipping destination."
+  },
+  "shippingNamePhonetic": {
+    "title": "Shipping Destination Name (Phonetic)",
+    "description": "Field for entering the phonetic spelling of the shipping destination name.\nBecause it may be printed on the shipping slip, enter it according to the pronunciation."
+  },
+  "shippingZipCode": {
+    "title": "Delivery Postal Code",
+    "description": "Field for entering the shipping destination postal code.\nWhen entered, the prefecture and city/town are filled in automatically."
+  },
+  "shippingPrefName": {
+    "title": "Delivery Prefecture",
+    "description": "Field for selecting the shipping destination prefecture.\nReview the automatically entered contents from the postal code and correct them if necessary."
+  },
+  "shippingAddress1": {
+    "title": "Shipping Destination Address 1",
+    "description": "Field for entering the basic shipping destination address information, such as prefecture, city/town, and town name.\nReview the automatically entered contents from the postal code and correct them if necessary."
+  },
+  "shippingAddress2": {
+    "title": "Shipping Destination Address 2",
+    "description": "Field for entering the detailed shipping destination address.\nEnter the street address, building name, room number, and similar details after Address 1."
+  },
+  "shippingPhone": {
+    "title": "Delivery Phone Number",
+    "description": "Field for entering the shipping destination phone number.\nBecause it is used for shipping slips and carrier contact, apply the number registered in the order data correctly."
+  },
+  "orderName": {
+    "title": "Orderer Name",
+    "description": "Field for entering the orderer's (buyer's) name.\nApply the contents of the order data correctly."
+  },
+  "orderNamePhonetic": {
+    "title": "Orderer Name (Phonetic)",
+    "description": "Field for entering the phonetic spelling of the orderer's (buyer's) name.\nApply the notation registered in the order data."
+  },
+  "orderZipCode": {
+    "title": "Orderer Postal Code",
+    "description": "Field for entering the orderer's (buyer's) postal code.\nWhen entered, the prefecture and city/town are filled in automatically."
+  },
+  "orderPrefName": {
+    "title": "Orderer Prefecture",
+    "description": "Field for selecting the orderer's (buyer's) prefecture.\nReview the automatically entered contents from the postal code and correct them if necessary."
+  },
+  "orderAddress1": {
+    "title": "Orderer Address 1",
+    "description": "Field for entering the basic orderer address information, such as prefecture, city/town, and town name.\nReview the automatically entered contents from the postal code and correct them if necessary."
+  },
+  "orderAddress2": {
+    "title": "Orderer Address 2",
+    "description": "Field for entering the detailed orderer address.\nEnter the street address, building name, room number, and similar details after Address 1."
+  },
+  "orderPhone": {
+    "title": "Orderer Phone Number",
+    "description": "Field for entering the orderer's phone number.\nApply the number registered in the order data correctly."
+  },
+  "orderEMail": {
+    "title": "Orderer Email Address",
+    "description": "Field for entering the orderer's email address.\nBecause it is used for order review and contact information, apply the contents of the order data correctly."
+  },
+  "transporterCode": {
+    "title": "Shipping Method",
+    "description": "Field for specifying the shipping method.\nSelect it according to the shipping method in the order data."
+  },
+  "dateDesiredDelivery": {
+    "title": "Preferred Delivery Date",
+    "description": "Field for entering the preferred delivery date.\nIf the order data includes a preferred date, apply that date."
+  },
+  "deliveryTimeCode": {
+    "title": "Preferred Delivery Time Slot",
+    "description": "Field for entering the preferred delivery time slot.\nIf the order data includes a preferred time slot, apply it."
+  },
+  "orderMemo": {
+    "title": "Buyer Memo",
+    "description": "Field for entering notes entered by the buyer when ordering.\nDepending on the platform, the name differs, such as order memo, notes, or requests to the store. Apply the contents of the order data as is."
+  },
+  "shippingTagDescription": {
+    "title": "Shipping Label Notes",
+    "description": "Field for entering the contents written in the remarks column of the shipping label.\nEnter communication regarding item receipt or instructions to the carrier.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/qa-juchuu-2"
+  },
+  "orderOptionNo": {
+    "title": "Special Packaging",
+    "description": "Field for specifying special packaging, such as gift wrapping.\nOptions are displayed only when special packaging has been configured.\nFor configuration details, contact customer support.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/special-packing"
+  },
+  "siteName": {
+    "title": "Shipping Origin (Warehouse)",
+    "description": "The warehouse site used as the shipping origin is displayed."
+  },
+  "waitForConfirmFlag": {
+    "title": "Shipping On Hold",
+    "description": "This setting places the order on shipping hold and temporarily stops shipping operations.\nUse it when you need to stop shipment due to changes or cancellations requested by the buyer.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/ecorder/shiphold"
+  },
+  "headText": {
+    "title": "Order Free Field",
+    "description": "Field where you can freely enter notes related to the order.\nIt can be used to reflect platform note information or integrated app information, or for internal memos."
+  },
+  "dateOrder": {
+    "title": "Order Date",
+    "description": "Field for entering the date the order was confirmed.\nApply the order date correctly."
+  },
+  "ecCustomer": {
+    "title": "Delivery Destination Information",
+    "description": "Enter information about the delivery destination (business partner) used for B2B shipments here.\nYou must register the business partner information in `Settings > Delivery Destination Settings` in advance."
+  },
+  "ecCustomerName": {
+    "title": "Delivery Destination Name",
+    "description": "Field for entering the delivery destination name.\nBecause it is used for delivery destination information and similar purposes, enter it correctly."
+  },
+  "companyInvoiceName": {
+    "title": "Invoice Addressee",
+    "description": "Field for entering the addressee shown on downloadable PDF invoices.\nIt can be changed to any addressee as needed.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/invoice/index"
+  },
+  "custShopCode": {
+    "title": "Shop ID",
+    "description": "This is an automatically assigned ID used by the system to uniquely identify the shop.\nIt cannot be edited or deleted."
+  },
+  "custShopName": {
+    "title": "Shop Name",
+    "description": "Field for entering the official shop name.\nBecause it is used for various settings and reviews, enter the operating shop name correctly."
+  },
+  "custShopPhonetic": {
+    "title": "Shop Name (Phonetic)",
+    "description": "Field for entering the phonetic spelling of the shop name.\nBecause it may be used for search, review, or document display, enter it according to the pronunciation."
+  },
+  "custShopNameS": {
+    "title": "Shop Name (Short)",
+    "description": "Field for entering the short shop name.\nEnter it without corporate designations such as `Inc.`."
+  },
+  "ecSiteName": {
+    "title": "Platform",
+    "description": "Field for setting the EC site, or platform, in use.\nIf none apply, select `Generic`.\nIt cannot be changed later."
+  },
+  "ecSiteManagePageURL": {
+    "title": "Admin Screen URL",
+    "description": "Field for registering the admin screen URL of the EC site, or platform, in use.\nEnter the admin screen URL because it makes shop information easier to review and reference during operations."
+  },
+  "shipperSettingTypeCode": {
+    "title": "Shipper Setting",
+    "description": "You can configure how the shipper is displayed when the buyer and recipient differ.\nSelect either `Use shop information` or `Use shop information and buyer name`.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/setting/custshop/entry#%E5%85%A5%E5%8A%9B%E9%A0%85%E7%9B%AE%E3%81%AE%E8%AA%AC%E6%98%8E"
+  },
+  "autoOrderBundleFlag": {
+    "title": "Auto Bundle Settings",
+    "description": "Enable this to automatically make orders from the same buyer candidates for bundling.\nOrders that meet the conditions are displayed as bundling candidates.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/ecorder/entryincluding"
+  },
+  "giftFlagHideMoneyFlag": {
+    "title": "Hide Amount Setting",
+    "description": "Enable this when you want to hide the delivery slip amount for gift shipments or when the buyer and recipient differ.\nAfter the setting is changed, it is applied sequentially to shipping inspection data from that point onward.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/qu-juchu_001"
+  },
+  "delivSlipIssueMethodCode": {
+    "title": "Delivery Slip Issuance Method",
+    "description": "Field for setting how delivery slips are issued.\nSelect from `Electronic delivery slip (no paper)`, `Paper delivery slip (printed and enclosed)`, or `No delivery slip`. It applies to shipping inspection target data from the time of change onward.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/qa/delivslip-setting"
+  },
+  "custShopStoreName": {
+    "title": "Shop Name Printed on Documents",
+    "description": "The shop name displayed to users and printed on delivery slips and shipping labels.\nThe default value is the shop name."
+  },
+  "apiGetOrderFlag": {
+    "title": "Import Orders",
+    "description": "Use this field to specify whether order data should be imported.\nWhen enabled, order information from the EC platform is automatically imported into orders at regular intervals.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/apialignment/onoff"
+  },
+  "apiUpdateOrderFlag": {
+    "title": "Update Orders",
+    "description": "Use this field to specify whether shipping results should be sent back to the EC platform.\nWhen enabled, the shipping status, ship date, tracking number, and shipping method are synchronized automatically.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/apialignment/onoff"
+  },
+  "apiUpdateStockFlag": {
+    "title": "Update Inventory",
+    "description": "Use this field to specify whether inventory data should be sent back to the EC platform.\nWhen enabled, inventory quantities are synchronized automatically, but item mappings must be registered in advance.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/apialignment/onoff"
+  },
+  "ecCustomerCode": {
+    "title": "Delivery Destination ID",
+    "description": "Use this field to enter the ID that uniquely identifies the delivery destination.\nIt can be set freely, but cannot be changed later."
+  },
+  "ecCustomerNamePhonetic": {
+    "title": "Delivery Destination Name (Phonetic)",
+    "description": "Use this field to enter the phonetic spelling of the delivery destination name.\nIt is used in delivery destination information and other processes, so enter it accurately."
+  },
+  "transporterNameFrom": {
+    "title": "Shipping Method (Before Conversion)",
+    "description": "Use this field to enter the shipping method configured on the EC platform.\nIt is used to convert shipping methods imported from order CSV files or APIs into values the system can process correctly.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/transporters/entry"
+  },
+  "transporterCodeTo": {
+    "title": "Shipping Method (After Conversion)",
+    "description": "Use this field to select the shipping method used on the STOCKFLOW side.\nSelect the method that corresponds to the shipping method on the EC platform.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/transporters/entry"
+  },
+  "deliveryTimeNameFrom": {
+    "title": "Delivery Time (Before Conversion)",
+    "description": "Use this field to enter the delivery time configured on the EC platform.\nIt is used to convert delivery times imported from order CSV files or APIs into values the system can process correctly.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/deliverytimes/entry"
+  },
+  "deliveryTimeCodeTo": {
+    "title": "Delivery Time (After Conversion)",
+    "description": "Use this field to select the delivery time used on the STOCKFLOW side.\nSelect the time slot that corresponds to the delivery time on the EC platform.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/deliverytimes/entry"
+  },
+  "paymentMethodNameFrom": {
+    "title": "Payment Method (Before Conversion)",
+    "description": "Use this field to enter the payment method configured on the EC platform.\nIt is used to convert payment methods imported from order CSV files or APIs into values the system can process correctly.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/paymentmethods/entry"
+  },
+  "paymentMethodCodeTo": {
+    "title": "Payment Method (After Conversion)",
+    "description": "Use this field to select the payment method used on the STOCKFLOW side.\nSelect the payment method that corresponds to the EC platform setting.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/paymentmethods/entry"
+  },
+  "triggerName": {
+    "title": "Trigger Name",
+    "description": "Use this field to enter the trigger name.\nRegister a name that makes the setting easy to understand.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/order-triggers/new"
+  },
+  "triggerComparisonConcatTypeCode": {
+    "title": "Trigger Conditions",
+    "description": "Use this field to enter the condition name for the trigger.\nRegister a name that makes the setting easy to understand.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/order-triggers/new"
+  },
+  "enableDate": {
+    "title": "Valid Period",
+    "description": "Use this field to set the period during which the trigger is enabled.\nSpecify both the start date and end date of the application period.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/order-triggers/new"
+  },
+  "subjectNameSys": {
+    "title": "Target",
+    "description": "Use this field to select the target field used for condition evaluation.\nSelect a target such as buyer information, payment information, delivery destination information, or item information.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/deliverytimes/entry"
+  },
+  "compareValue": {
+    "title": "Value",
+    "description": "Use this field to enter the value used for condition evaluation.\nEnter the value to compare against the selected target field.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/deliverytimes/entry"
+  },
+  "conditionNameSys": {
+    "title": "Condition",
+    "description": "Use this field to select how values are compared.\nChoose the condition to apply to the selected field and entered value, such as equals, greater than or equal to, less than, less than or equal to, contains, or does not contain.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/deliverytimes/entry"
+  },
+  "actionNameSys": {
+    "title": "Action",
+    "description": "Use this field to select the action to run for orders that match the condition.\nYou can choose actions such as changing the shipping method, adding shipping charges, adding a detail line, or changing the shipping hold status.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/paymentmethods/entry"
+  },
+  "updateValue": {
+    "title": "Action Details",
+    "description": "Use this field to enter the content to add or change for the selected action.\nEnter the value to apply or the updated content when the trigger runs.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shopsetting/paymentmethods/entry"
+  },
+  "systemMemo": {
+    "title": "Memo",
+    "description": "Use this field to enter a memo about the CSV format.\nYou can record the purpose, notes, and other operational details."
+  },
+  "csvSeparateType": {
+    "title": "Delimiter",
+    "description": "Use this field to select the delimiter for the CSV file.\nSelect `Comma` for CSV files and `Tab` for text files."
+  },
+  "formatSet": {
+    "title": "Field Settings",
+    "description": "Use this section to enter information about CSV field mappings.\nYou can configure mappings between CSV fields and system fields, as well as output field settings."
+  },
+  "importFormatname": {
+    "title": "Format Name",
+    "description": "Use this field to enter the name of the CSV format.\nEnter a name that is easy to identify in the list.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+  },
+  "headerColumnTextFlag": {
+    "title": "Header Record Included",
+    "description": "Use this field to specify whether the first row should be treated as a header row.\nEnable this if the first row of the CSV contains field names.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+  },
+  "sameSKUImportFlag": {
+    "title": "Import Identical SKUs",
+    "description": "Use this field to specify whether identical SKU rows within the same order should be imported as-is.\nUse this when importing a CSV file that contains multiple rows for the same SKU.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+  },
+  "dbColumnName": {
+    "title": "System Field",
+    "description": "Select the system field to output in the CSV header row (the first row).\nYou can configure which output target corresponds to each header field name.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import_setting/custom#%E5%85%A5%E5%8A%9B%E9%A0%85%E7%9B%AE%E3%81%AE%E8%AA%AC%E6%98%8E"
+  },
+  "csvColumnName": {
+    "title": "Header Field Name",
+    "description": "Use this field to enter the field name displayed in the CSV header row (the first row).\nYou can set any name you like.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import_setting/custom#%E5%85%A5%E5%8A%9B%E9%A0%85%E7%9B%AE%E3%81%AE%E8%AA%AC%E6%98%8E"
+  },
+  "exportFormatType": {
+    "title": "Type",
+    "description": "Select the data type this CSV format outputs.\nChoose the type of data to export, such as orders, arrivals, or inventory.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import_setting/custom"
+  },
+  "exportFormatName": {
+    "title": "Format Name",
+    "description": "Use this field to enter the name of the CSV format.\nEnter a name that is easy to identify in the list.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/import_setting/custom"
+  },
+  "dashboard": {
+    "qtyOrderWaitConfirm": {
+      "title": "Orders Awaiting Review",
+      "description": "The number of order items that require review. This is mainly caused by unregistered item masters or insufficient inventory."
+    },
+    "qtyOrderShipHold": {
+      "title": "Orders on Shipping Hold",
+      "description": "The number of orders currently on temporary shipping hold. Use this when the buyer may request changes or cancellation."
+    },
+    "qtyOrderBundle": {
+      "title": "Order Bundle Candidates",
+      "description": "The number of orders that require review as bundle candidates. If there are orders with matching addresses or shipping conditions, they are displayed here and cannot be shipped until you decide whether to bundle them."
+    },
+    "amtSite": {
+      "title": "Total Inventory Value",
+      "description": "The total value of inventory currently stored. It is calculated from the item cost registered in the item master and the inventory quantity."
+    },
+    "qtySite": {
+      "title": "Total Quantity",
+      "description": "The total quantity of inventory currently stored. It is calculated from the inventory quantity registered in the item master."
+    },
+    "qtyExpectedArrival": {
+      "title": "Scheduled Arrival Quantity",
+      "description": "The total quantity of items scheduled to arrive on planned arrival dates. It indicates the planned quantity subject to arrival inspection and inventory posting."
+    },
+    "qtyArrived": {
+      "title": "Actual Arrival Quantity",
+      "description": "The total quantity of items that have completed arrival processing. If there is a difference from the planned quantity, you can review it in the completed arrivals list."
+    },
+    "countExpectedShipping": {
+      "title": "Scheduled Shipment Count",
+      "description": "The number of orders scheduled for upcoming shipping work based on shipping instructions. They are processed sequentially according to the scheduled ship date."
+    },
+    "countShippedToday": {
+      "title": "Actual Shipment Count",
+      "description": "The number of orders whose shipping work has been completed and are marked as shipped in the system. Tracking numbers are registered automatically."
+    }
+  },
+  "qtySiteAllocate": {
+    "title": "Allocated Quantity",
+    "description": "Displays the allocated quantity for the item.\nYou can review the quantity currently allocated for the order.\nThis is applied automatically by the system."
+  },
+  "paymentMethodCode": {
+    "title": "Payment Method",
+    "description": "Use this field to select the payment method.\nChoose the payment method that matches the order."
+  },
+  "characterEncoding": {
+    "title": "Character Encoding",
+    "description": "Use this field to select the character encoding of the CSV file.\nNormally, select `Auto Detect (auto)`.\nIf characters are garbled, select the encoding used when the CSV was created (UTF-8 / UTF-16)."
+  },
+  "caseShippingFlag": {
+    "title": "Case-shipping Item",
+    "description": "Be sure to enable this for items that use case shipping.\nThe shipping label is attached directly to the item's outer packaging.\nOnly orders consisting of a single case are eligible.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/case-shipping"
+  },
+  "optimalTransporterExchangeFlag": {
+    "title": "Automatic Omakase-bin Conversion",
+    "description": "Enable this to apply Omakase-bin automatically.\nThe carrier is converted automatically to the optimal one based on the package size and delivery destination.",
+    "linkLabel": "View help",
+    "linkUrl": "https://knowledge.stockflow.example/help/shipping/omakase-bin"
+  },
+  "searchForm": {
+    "itemNo": {
+      "title": "Item Code",
+      "description": "You can search by the item code of registered items."
+    },
+    "gtinCode": {
+      "title": "Logistics ID",
+      "description": "You can search by the logistics ID of registered items (JAN, EAN, UPC, or FNSKU)."
+    },
+    "custShop": {
+      "title": "Shop",
+      "description": "You can search by registered shop.\nSelect the target shop name."
+    },
+    "ecItemNo": {
+      "title": "Item Code (EC)",
+      "description": "You can search by the item code registered on the EC platform.\nIt is used to link with the STOCKFLOW item code and for automatic matching during order import and inventory synchronization."
+    },
+    "scItemNo": {
+      "title": "Item Code (SC)",
+      "description": "You can search by the item code registered on the STOCKFLOW side.\nIt is used for item management and EC integration.\nOnly narrow alphanumeric characters, hyphens, and underscores can be used.\nCommas and colons cannot be used."
+    },
+    "itemPONo": {
+      "title": "Arrival ID",
+      "description": "You can search by arrival ID."
+    },
+    "dateDelivPromiseFrom": {
+      "title": "Scheduled Arrival Date (From)",
+      "description": "You can search by the start date of the scheduled arrival period.\nScheduled arrivals on or after the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/index"
+    },
+    "dateDelivPromiseTo": {
+      "title": "Scheduled Arrival Date (To)",
+      "description": "You can search by the end date of the scheduled arrival period.\nScheduled arrivals on or before the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/index"
+    },
+    "packingID": {
+      "title": "Packing ID",
+      "description": "You can search by the identification ID assigned when arrival outer labels are created.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/index"
+    },
+    "showCancelPOFlag": {
+      "description": "You can include canceled arrival data in the search.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/arrived"
+    },
+    "dateDelivFinishFrom": {
+      "title": "Actual Arrival Date (From)",
+      "description": "You can search by the start date of the completed arrival period.\nCompleted arrivals on or after the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/arrived"
+    },
+    "dateDelivFinishTo": {
+      "title": "Actual Arrival Date (To)",
+      "description": "You can search by the end date of the completed arrival period.\nCompleted arrivals on or before the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/arrived"
+    },
+    "orderNo": {
+      "title": "Order Number",
+      "description": "You can search by order number.\nNames and formats differ by platform, so enter the order number displayed on the order screen, such as the order ID or slip number."
+    },
+    "mallOrderNo": {
+      "title": "Mall ID",
+      "description": "You can search by an ID assigned by a specific platform.\nThis is different from the order number. Enter the mall ID for the applicable platform."
+    },
+    "dateOrder": {
+      "title": "Order Date (From)"
+    },
+    "dateOrderFrom": {
+      "description": "You can search by the start date of the order period.\nOrders on or after the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/index"
+    },
+    "dateOrderTo": {
+      "title": "Order Date (To)",
+      "description": "You can search by the end date of the order period.\nOrders on or before the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/index"
+    },
+    "isOrderError": {
+      "description": "Displays only orders on shipping hold due to address errors, such as postal code mismatches, address mismatches, or missing street addresses.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/qa/ecorder/addressvertificate"
+    },
+    "batchNo": {
+      "title": "Order Reception Number",
+      "description": "You can search by the processing number accepted for CSV import.\nUse this when reviewing import results or making inquiries."
+    },
+    "shippingName": {
+      "title": "Delivery Name",
+      "description": "You can search by the recipient name included in the order data."
+    },
+    "dateShippingDeadlineFrom": {
+      "title": "Shipping Deadline (From)",
+      "description": "You can search by the start date for inventory records with a configured shipping deadline.\nInventory on or after the entered date is displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/index"
+    },
+    "dateShippingDeadlineTo": {
+      "title": "Shipping Deadline (To)",
+      "description": "You can search by the end date for inventory records with a configured shipping deadline.\nInventory on or before the entered date is displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/index"
+    },
+    "showArrivalFlag": {
+      "title": "Arrival Schedule",
+      "description": "You can include items with registered arrival schedules in the search.\nQuantities in the arrival statuses Waiting for Arrival, Received, and Waiting for Storage are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/index"
+    },
+    "showQtyWaitAllocate": {
+      "title": "Waiting for Allocation",
+      "description": "You can include items with orders waiting for allocation in the search.\nThis includes items that have not yet been allocated to orders or shipping instructions due to insufficient inventory and similar reasons.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/index"
+    },
+    "showQtyZeroFlag": {
+      "title": "Out of Stock",
+      "description": "You can include items with zero inventory in the search.\nThis includes items with no quantity stored in the warehouse.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/index"
+    },
+    "dateTarget": {
+      "title": "Aggregation Date",
+      "description": "You can search by the reference date used to display inventory.\nInventory as of the selected date is displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/inventory/stockhistory"
+    },
+    "cashOnDeliveryTransInvNo": {
+      "title": "Collect Shipment Tracking Number",
+      "description": "You can search by the tracking number used for cash-on-delivery returns.\nEnter the number shown on the carrier slip.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/returned"
+    },
+    "returnReason": {
+      "title": "Return Reason",
+      "description": "You can search by return reason.\nThe reason shown on the returned slip is displayed. Contact the carrier for details.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/returned"
+    },
+    "ecCustomerNameOrCode": {
+      "title": "Delivery Destination ID or Name",
+      "description": "You can search by delivery destination ID or delivery destination name."
+    },
+    "blacklistsDataName": {
+      "title": "Data Type",
+      "description": "Use this field to select the search target, such as name, address, phone number, or email address.\nYou can search the selected field by keyword.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/setting/ecorder_blacklist/entry"
+    },
+    "blacklistsKeyword": {
+      "title": "Keyword",
+      "description": "Use this field to enter a keyword for searching the blacklist.\nMatching orders are put on shipping hold, so enter the keyword according to the registered content.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/setting/ecorder_blacklist/entry"
+    },
+    "shipId": {
+      "title": "Shipping Control Number",
+      "description": "You can search by shipping control number.\nShipped records that exactly match the entered value are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/shipped"
+    },
+    "transInvNo": {
+      "title": "Tracking Number",
+      "description": "You can search by tracking number.\nShipped records that partially match the entered value are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/shipped"
+    },
+    "dateShipFrom": {
+      "title": "Shipped Date (From)",
+      "description": "You can search by the start date of the shipped period.\nShipped records on or after the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/shipped"
+    },
+    "dateShipTo": {
+      "title": "Shipped Date (To)",
+      "description": "You can search by the end date of the shipped period.\nShipped records on or before the entered date are displayed.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/ecorder/delivery/shipped"
+    },
+    "returnNo": {
+      "title": "Return Management Number",
+      "description": "You can search by return management number.\nEnter the management number assigned during return processing, for example, R-xxxxxxxxxxxxx."
+    }
+  },
+  "import": {
+    "importFormatID": {
+      "title": "Format",
+      "description": "Use this field to select the CSV import format (preset format).\nYou can bulk register data by selecting a preset format configured in `Settings > Import Settings` in advance."
+    },
+    "characterEncoding": {
+      "title": "Character Encoding",
+      "description": "Specify the character encoding of the CSV file.\nNormally, select `Auto Detect (auto)`.\nIf characters are garbled, select the encoding used when the CSV was created (UTF-8 / UTF-16)."
+    },
+    "csvFile": {
+      "title": "CSV File",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload a CSV file from the `Template` button and upload a file created in the same format."
+    }
+  },
+  "arrivalImport": {
+    "characterEncoding": {
+      "title": "Character Encoding",
+      "description": "Specify the character encoding of the CSV file.\nNormally, select `Auto Detect (auto)`.\nIf characters are garbled, select the encoding used when the CSV was created (UTF-8 / UTF-16).",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/csvimport"
+    },
+    "csvFile": {
+      "title": "CSV File",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload a CSV file from the `Template` button and upload a file created in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/itempo/inbound/csvimport"
+    }
+  },
+  "itemMapResult": {
+    "ecItemSKUNo": {
+      "title": "Item Management ID (EC)",
+      "description": "Displays the ID used to manage SKUs on the EC platform.\nDepending on the platform, this may be the item management number or variation ID. If there is no applicable ID, leaving it blank is fine."
+    }
+  },
+  "itemMapImport": {
+    "csvFile": {
+      "title": "CSV File",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload a CSV file from the `Template` button and upload a file created in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/item_maps/new#%E7%99%BB%E9%8C%B2%E6%96%B9%E6%B3%952-csv%E3%82%A4%E3%83%B3%E3%83%9B%E3%82%9A%E3%83%BC%E3%83%88"
+    }
+  },
+  "itemMapImportRakutenLegacy": {
+    "csvFile": {
+      "title": "Item Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the product information file `item.csv` from Rakuten RMS (store management system), then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/rakuten/itemmap/new"
+    },
+    "selectCsvFile": {
+      "title": "Field Option Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the product information file `select.csv` from Rakuten RMS (store management system), then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/rakuten/itemmap/new"
+    }
+  },
+  "itemMapImportRakutenSku": {
+    "csvFile": {
+      "title": "Item Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the product information file `normal-item.csv` from Rakuten RMS (store management system), then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/rakuten/itemmap-new-csv"
+    }
+  },
+  "itemMapImportYahoo": {
+    "csvFile": {
+      "title": "Inventory Management Data",
+      "description": "Use this field to select and upload the CSV file to import.\nFrom Yahoo! JAPAN Store Creator Pro (store management tool), download the inventory item data with product names, `quantity_name****.csv`, then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/yahoo/itemmap-csv"
+    }
+  },
+  "itemMapImportShopserve": {
+    "csvFile": {
+      "title": "Item Inventory Data (with Branch Numbers)",
+      "description": "Use this field to select and upload the CSV file to import.\nFrom the Shopserve admin screen, open `Inventory Management > Bulk Register / Change Inventory`, download `stock.csv (with branch numbers)`, then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/shopserve/itemmap-csv"
+    }
+  },
+  "itemMapImportMakeshop": {
+    "csvFile": {
+      "title": "Item Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the product data file `makeshop_upload_*****.csv` from the makeshop byGMO admin screen, then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/makeshop/itemmap-csv"
+    },
+    "optionCsvFile": {
+      "title": "Option Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the option data file `makeshop_option_*****.csv` from the makeshop byGMO admin screen, then upload it in the same format.\nUse this when option settings are configured.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/makeshop/itemmap-csv"
+    }
+  },
+  "itemMapImportQoo10": {
+    "csvFile": {
+      "title": "Item Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the product data file `GoodsList.csv` from Qoo10 QSM (Qoo10 Sales Manager), then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/qoo10/itemmap"
+    },
+    "optionCsvFile": {
+      "title": "Field Option Data",
+      "description": "Use this field to select and upload the CSV file to import.\nDownload the field option data file `InventoryManagement_gridInventory.csv` from Qoo10 QSM (Qoo10 Sales Manager), then upload it in the same format.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/qoo10/itemmap"
+    }
+  },
+  "integration": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform."
+    }
+  },
+  "integrationShopify": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/shopify/setting"
+    },
+    "shopDomain": {
+      "title": "Admin Screen URL",
+      "description": "Use this field to enter the Shopify admin URL.\nEnter a URL in the format `https://*****.myshopify.com/` or `https://admin.shopify.com/store/*****`.\nEven when using a custom domain, configure it in one of the formats above.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/shopify/setting"
+    }
+  },
+  "integrationShopifyV1": {
+    "accessToken": {
+      "title": "Access Token",
+      "description": "Use this field to enter the Admin API access token.\nEnter the token obtained from the API authentication information of the app created in the Shopify admin screen.\nAfter January 1, 2026, you can no longer create new custom apps from the Shopify admin screen.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/shopify/setting"
+    },
+    "apiKey": {
+      "title": "API Key",
+      "description": "Use this field to enter the API key.\nEnter the value shown in the API authentication information of the app created in the Shopify admin screen.\nAfter January 1, 2026, you can no longer create new custom apps from the Shopify admin screen.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/shopify/setting"
+    }
+  },
+  "integrationShopifyV2": {
+    "accessToken": {
+      "title": "Client ID",
+      "description": "Use this field to enter the client ID.\nEnter the client ID of the app created in the Dev Dashboard (Shopify Partner Dashboard).\nAfter January 1, 2026, create custom apps from the Dev Dashboard.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/shopify/setting"
+    },
+    "apiKey": {
+      "title": "Secret",
+      "description": "Use this field to enter the secret.\nEnter the secret of the app created in the Dev Dashboard (Shopify Partner Dashboard).\nAfter January 1, 2026, create custom apps from the Dev Dashboard.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/shopify/setting"
+    }
+  },
+  "integrationBase": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/base/setting"
+    }
+  },
+  "integrationRakuten": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/rakuten/setting"
+    },
+    "isSkuProjectApplied": {
+      "title": "SKU Project Applied Store",
+      "description": "Enable this if the store is covered by the SKU Project.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/rakuten/sku-project"
+    },
+    "serviceSecret": {
+      "title": "serviceSecret",
+      "description": "Use this field to enter the serviceSecret.\nAfter subscribing to the WEB API service in Rakuten RMS (store management system), check the API integration information and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/rakuten/setting"
+    },
+    "licenseKey": {
+      "title": "licenseKey",
+      "description": "Use this field to enter the licenseKey.\nAfter subscribing to the WEB API service in Rakuten RMS (store management system), check the API integration information and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/rakuten/setting"
+    },
+    "shopUrl": {
+      "title": "Shop URL",
+      "description": "Use this field to enter the shop URL.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/rakuten/setting"
+    }
+  },
+  "integrationEcforce": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/ecforce/setting"
+    },
+    "shopDomain": {
+      "title": "API URL (Domain)",
+      "description": "Use this field to enter the domain of the ecforce store.\nEnter only the domain part, not the full URL.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/ecforce/setting"
+    },
+    "serviceSecret": {
+      "title": "ID (Email Address)",
+      "description": "Use this field to enter the ID (email address) required to sign in to ecforce.\nThis ID is not saved and is used only during integration.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/ecforce/setting"
+    },
+    "licenseKey": {
+      "title": "Password",
+      "description": "Use this field to enter the password required to sign in to ecforce.\nThis password is not saved and is used only during integration.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/ecforce/setting"
+    }
+  },
+  "integrationColorMe": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/colorme/setting"
+    }
+  },
+  "integrationYahoo": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/yahoo/setting"
+    },
+    "sellerId": {
+      "title": "Store Account",
+      "description": "Use this field to enter the store account.\nLog in to Yahoo! JAPAN Store Creator Pro (store management tool), check the `Store Account`, and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/yahoo/setting"
+    },
+    "publicKey": {
+      "title": "Public Key",
+      "description": "Use this field to enter the public key.\nLog in to Yahoo! JAPAN Store Creator Pro (store management tool), check the `Public Key`, and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/yahoo/setting"
+    },
+    "publicKeyVersion": {
+      "title": "Public Key Version",
+      "description": "Use this field to enter the public key version.\nLog in to Yahoo! JAPAN Store Creator Pro (store management tool), check the `Public Key Version`, and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/yahoo/setting"
+    }
+  },
+  "integrationShopserve": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/shopserve/setting"
+    },
+    "shopId": {
+      "title": "Shop ID",
+      "description": "Use this field to enter the Shop ID.\nLog in to the Shopserve admin screen, subscribe to the Shopserve API, then check and enter the `Shop ID`.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/shopserve/setting"
+    },
+    "managerAuthKey": {
+      "title": "Manager Authentication Key",
+      "description": "Use this field to enter the Manager Authentication Key.\nLog in to the Shopserve admin screen, subscribe to the Shopserve API, then check and enter the `Manager Authentication Key`.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/shopserve/setting"
+    }
+  },
+  "integrationMakeshop": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/makeshop/config"
+    },
+    "shopId": {
+      "title": "Shop ID",
+      "description": "Use this field to enter the login ID required to sign in to makeshop.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/makeshop/config"
+    },
+    "adminPass": {
+      "title": "Password",
+      "description": "Use this field to enter the password required to sign in to makeshop.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/makeshop/config"
+    },
+    "orderAuthToken": {
+      "title": "Authentication Code",
+      "description": "Use this field to enter the authentication code.\nLog in to the makeshop admin screen, check the `Order API Authentication Code`, and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/api/makeshop/config"
+    }
+  },
+  "integrationFutureShop": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/futureshop/setting"
+    }
+  },
+  "integrationEcCube": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/eccube/setting"
+    },
+    "oauth2ClientId": {
+      "title": "Client ID",
+      "description": "Use this field to enter the client ID.\nLog in to the EC-CUBE 4 admin screen, create a new OAuth client, then check and enter the `Client ID`.\nOAuth clients are valid for 2 months, so reconfigure them before expiration.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/eccube/setting"
+    },
+    "oauth2ClientSecret": {
+      "title": "Client Secret",
+      "description": "Use this field to enter the client secret.\nLog in to the EC-CUBE 4 admin screen, create a new OAuth client, then check and enter the `Client Secret`.\nOAuth clients are valid for 2 months, so reconfigure them before expiration.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/eccube/setting"
+    },
+    "authorizationEndpoint": {
+      "title": "Authentication Endpoint",
+      "description": "Use this field to enter the authorization endpoint.\nCopy and enter the Authorization Endpoint shown in `OAuth Management` on the EC-CUBE admin screen.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/eccube/setting"
+    },
+    "shopDomain": {
+      "title": "Shop Domain",
+      "description": "Displays the shop domain.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/eccube/setting"
+    },
+    "adminURL": {
+      "title": "Admin Screen URL",
+      "description": "Displays the admin screen URL.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/eccube/setting"
+    }
+  },
+  "integrationQoo10": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/qoo10/setting"
+    },
+    "userId": {
+      "title": "Login ID",
+      "description": "Use this field to enter the ID required to sign in to Qoo10.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/qoo10/setting"
+    },
+    "password": {
+      "title": "Password",
+      "description": "Use this field to enter the password required to sign in to Qoo10.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/qoo10/setting"
+    },
+    "apiKey": {
+      "title": "API Key",
+      "description": "Use this field to enter the API key.\nAfter applying to Qoo10 and receiving the issued key, check the `API Key` and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/qoo10/setting"
+    }
+  },
+  "integrationNextEngine": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/next-engine/setting"
+    },
+    "warehouseId": {
+      "title": "Inventory Sync Location",
+      "description": "Use this field to select the location used for inventory synchronization.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/next-engine/setting"
+    }
+  },
+  "integrationCrossMall": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/crossmall/setting"
+    },
+    "apiKey": {
+      "title": "Authentication Key",
+      "description": "Use this field to enter the authentication key.\nLog in to the CROSS MALL admin screen, check the `Authentication Key`, and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/crossmall/setting"
+    },
+    "account": {
+      "title": "Company Code",
+      "description": "Use this field to enter the company code.\nLog in to the CROSS MALL admin screen, check the `Company Code`, and enter it.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/crossmall/setting"
+    }
+  },
+  "integrationTemu": {
+    "apiCredentialsForm": {
+      "title": "API Authentication Information",
+      "description": "Configure API authentication information for integrating with external services.\nRequired fields vary by platform.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/temu/setting"
+    },
+    "accessToken": {
+      "title": "Access Token",
+      "description": "Log in to Temu Seller Center, check the `Access Token`, and enter it.\nThe token is valid for 1 year, so reconfigure it before expiration.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/apialignment/temu/setting"
+    }
+  },
+  "parseFile": {
+    "registrationUpload": {
+      "title": "File Upload",
+      "description": "Upload the file used for CSV field mapping settings here.\nAfter upload, the CSV field names are displayed automatically.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+    },
+    "characterEncoding": {
+      "title": "Character Encoding",
+      "description": "Specify the character encoding of the CSV file.\nNormally, select `Auto Detect (auto)`.\nIf characters are garbled, select the encoding used when the CSV was created (UTF-8 / UTF-16).",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+    },
+    "csvSeparateType": {
+      "title": "Delimiter",
+      "description": "Use this field to select the delimiter for the CSV file.\nSelect `Comma` for CSV files and `Tab` for text files.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+    },
+    "importFile": {
+      "title": "Order File",
+      "description": "Use this field to select the order file used for CSV field mapping settings.\nYou can configure mappings to system fields based on the field names in the file.",
+      "linkLabel": "View help",
+      "linkUrl": "https://knowledge.stockflow.example/help/import-setting/entry"
+    }
+  }
+}

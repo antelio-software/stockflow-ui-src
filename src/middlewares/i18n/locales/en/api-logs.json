@@ -1,0 +1,32 @@
+{
+  "title": "API Integration Logs",
+  "breadcrumb": "Home",
+  "logs": "logs",
+  "sectionTitle": "Latest API Integration Logs",
+  "filters": {
+    "all": "All",
+    "errors": "Errors Only",
+    "success": "Success Only"
+  },
+  "status": {
+    "error": "Error",
+    "success": "Success"
+  },
+  "empty": {
+    "title": "There are no API integration errors",
+    "description": "There are currently no API integration error records.\nIf an error is detected, the details will be shown here.",
+    "action": "Back",
+    "actionHome": "Back to Home"
+  },
+  "fetchLimitNotice": "Only the most recent 500 logs are displayed.",
+  "loading": "Loading logs...",
+  "error": {
+    "title": "Failed to retrieve logs",
+    "description": "Please wait a moment and try again.",
+    "retry": "Reload"
+  },
+  "logSummary": "{{count}} logs",
+  "lastUpdated": "Last updated: {{time}}",
+  "mallLabel": "{{mall}} Mall",
+  "shopLabel": "{{shop}} Shop"
+}

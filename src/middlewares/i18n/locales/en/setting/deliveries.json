@@ -1,0 +1,167 @@
+{
+  "title": "Delivery Destination Settings",
+  "breadcrumb": "Delivery Destination Settings",
+  "tabs": {
+    "list": "Delivery Destination List",
+    "new": "Create Delivery Destination",
+    "bulk": "Delivery Destination Data Import"
+  },
+  "search": {
+    "title": "Filter",
+    "ecCustomerNameOrCode": {
+      "label": "Delivery Destination ID or Name",
+      "placeholder": "Please enter"
+    },
+    "submit": "Search",
+    "validation": {
+      "maxLength": "Enter the delivery destination ID or name within 100 characters"
+    }
+  },
+  "table": {
+    "header": {
+      "ecCustomerId": "Delivery Destination ID",
+      "ecCustomer": "Delivery Destination",
+      "address": "Delivery Destination",
+      "phone": "Phone Number",
+      "email": "Email Address",
+      "memo": "Memo"
+    },
+    "toolbar": {
+      "totalCount": "{{total}} items",
+      "create": "Create New",
+      "bulk": "Bulk Register"
+    }
+  },
+  "create": {
+    "actions": {
+      "back": "List",
+      "submit": "Save"
+    },
+    "form": {
+      "ecCustomerCode": {
+        "label": "Delivery Destination ID",
+        "placeholder": "Please enter",
+        "description": "If left blank, an ID is assigned automatically. You can also enter any ID you want."
+      },
+      "name": {
+        "label": "Delivery Destination Name",
+        "placeholder": "Please enter"
+      },
+      "namePhonetic": {
+        "label": "Delivery Destination Name (Phonetic)",
+        "placeholder": "Please enter"
+      },
+      "zipCode": {
+        "label": "Postal Code",
+        "placeholder": "Please enter"
+      },
+      "prefName": {
+        "label": "Prefecture",
+        "placeholder": "Please select"
+      },
+      "address1": {
+        "label": "Address 1",
+        "placeholder": "Please enter"
+      },
+      "address2": {
+        "label": "Address 2",
+        "placeholder": "Please enter"
+      },
+      "address3": {
+        "label": "Address 3",
+        "placeholder": "Please enter"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Please enter"
+      },
+      "eMail": {
+        "label": "Email Address",
+        "placeholder": "Please enter"
+      },
+      "memo": {
+        "label": "Memo",
+        "placeholder": "Please enter"
+      }
+    },
+    "validation": {
+      "ecCustomerCode": {
+        "maxLength": "Enter the delivery destination ID within 20 characters"
+      },
+      "name": {
+        "required": "Please enter the delivery destination name",
+        "maxLength": "Enter the delivery destination name within 100 characters"
+      },
+      "namePhonetic": {
+        "maxLength": "Enter the delivery destination name (phonetic) within 100 characters",
+        "phonetic": "Enter the delivery destination name (phonetic) using letters, numbers, spaces, hyphens and apostrophes only",
+        "notBlank": "Delivery destination name (phonetic) cannot be blank"
+      },
+      "zipCode": {
+        "required": "Please enter the postal code",
+        "maxLengthNumeric": "Enter the postal code using up to 7 narrow digits and hyphens only"
+      },
+      "prefName": {
+        "required": "Please select a prefecture"
+      },
+      "address1": {
+        "required": "Please enter address 1",
+        "maxLength": "Please enter address 1 within 100 characters"
+      },
+      "address2": {
+        "maxLength": "Please enter address 2 within 100 characters"
+      },
+      "address3": {
+        "maxLength": "Please enter address 3 within 100 characters"
+      },
+      "phone": {
+        "required": "Please enter the phone number",
+        "numericHyphen": "Enter the phone number using narrow numbers and hyphens only"
+      },
+      "eMail": {
+        "format": "The email address format is invalid"
+      }
+    },
+    "toast": {
+      "success": "Saved",
+      "failed": "Failed to save"
+    }
+  },
+  "bulkForm": {
+    "file": {
+      "charset": "Character Encoding",
+      "label": "CSV File",
+      "placeholder": "Select file",
+      "button": "Browse"
+    },
+    "template": "Template",
+    "submitButton": "Upload",
+    "toast": {
+      "fileRequired": "Please select a CSV file",
+      "uploadSuccess": "Upload completed",
+      "uploadFailed": "Failed to upload"
+    },
+    "validation": {
+      "secondRowRequired": "Enter data from the second row onward"
+    },
+    "result": {
+      "title": "Import Result",
+      "header": {
+        "rowNumber": "Row Number",
+        "message": "Error Details"
+      },
+      "success": {
+        "description": "Successfully imported {{count}} records.",
+        "button": "Delivery Destination List"
+      },
+      "error": {
+        "description": "An issue occurred. Some data needs to be corrected.",
+        "rowLabel": "{{rowNumber}}",
+        "fallbackMessage": "Failed to upload"
+      }
+    }
+  },
+  "error": {
+    "loadFailed": "Failed to load data"
+  }
+}

@@ -1,0 +1,260 @@
+{
+  "title": "Order Trigger Settings",
+  "breadcrumb": "Order Trigger Settings",
+  "tabs": {
+    "list": "Order Trigger List",
+    "create": "Create Order Trigger"
+  },
+  "itemsCount": "{{count}} items",
+  "button": {
+    "create": "Create New"
+  },
+  "error": {
+    "loadFailed": "Failed to load order trigger data"
+  },
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "custShopCode": {
+      "label": "Shop (EC)",
+      "placeholder": "Please select"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "header": {
+      "triggerId": "Trigger ID",
+      "store": "Shop",
+      "triggerName": "Trigger Name",
+      "effectivePeriod": "Valid Period"
+    },
+    "status": {
+      "enabled": "Enabled",
+      "disabled": "Disabled"
+    },
+    "statusBadge": {
+      "hoverMessage": "Click to toggle enabled/disabled"
+    },
+    "action": {
+      "edit": "Edit",
+      "duplicate": "Duplicate",
+      "delete": "Delete"
+    }
+  },
+  "status": {
+    "update": {
+      "success": "Status updated",
+      "error": "Failed to update the status"
+    }
+  },
+  "createForm": {
+    "success": "Order trigger created",
+    "error": "Failed to create the order trigger"
+  },
+  "deleteConfirm": {
+    "title": "Are you sure you want to delete this?",
+    "message": "This action cannot be undone.\nDo you want to continue?",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "rowDeleteConfirm": {
+    "title": "Do you want to delete this row?",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "delete": {
+    "success": "Deleted",
+    "error": "Failed to delete"
+  },
+  "duplicate": {
+    "success": "Duplicated",
+    "error": "Failed to duplicate"
+  },
+  "editTitle": "Edit Order Trigger",
+  "edit": {
+    "success": "Order trigger updated",
+    "error": "Failed to update the order trigger",
+    "loadFailed": "Failed to load order trigger data",
+    "basicInfo": {
+      "title": "Trigger Basic Settings",
+      "custShopCode": {
+        "label": "Shop (EC)",
+        "placeholder": "Please select"
+      },
+      "triggerName": {
+        "label": "Trigger Name",
+        "placeholder": "Enter the trigger name",
+        "validation": {
+          "required": "Trigger name is required",
+          "maxLength": "Enter the trigger name within 60 characters"
+        }
+      },
+      "triggerComparisonConcatTypeCode": {
+        "label": "Trigger Conditions",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Trigger conditions are required"
+        }
+      }
+    },
+    "effectivePeriod": {
+      "title": "Valid Period",
+      "enable": {
+        "label": "Valid Period"
+      },
+      "startDate": {
+        "label": "Effective Start Date",
+        "placeholder": "Select a date",
+        "hint": "Applied from the order date including the date above"
+      },
+      "endDate": {
+        "label": "Effective End Date",
+        "placeholder": "Select a date",
+        "hint": "Applied through the order date including the date above"
+      }
+    },
+    "conditions": {
+      "title": "Matching Conditions",
+      "description": "When the following conditions match, the specified processing is performed automatically.",
+      "subject": {
+        "label": "Target",
+        "placeholder": "Please select"
+      },
+      "value": {
+        "label": "Value",
+        "placeholder": "Enter the value",
+        "deliveryMethodPlaceholder": "-- Select a shipping method --",
+        "paymentMethodPlaceholder": "Please select a payment method",
+        "ecOrderType": {
+          "120": "Order",
+          "121": "Shipping Instruction"
+        }
+      },
+      "condition": {
+        "label": "Condition",
+        "placeholder": "Please select"
+      },
+      "add": "Add Condition",
+      "delete": "Delete",
+      "validation": {
+        "min": "At least one condition is required",
+        "subject": {
+          "required": "Target is required"
+        },
+        "value": {
+          "required": "Value is required"
+        },
+        "condition": {
+          "required": "Condition is required"
+        }
+      }
+    },
+    "actions": {
+      "title": "Actions to Perform",
+      "description": "The following actions are performed automatically for orders that match all conditions.",
+      "action": {
+        "label": "Action",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Action is required"
+        }
+      },
+      "updateValue": {
+        "label": "Action Details",
+        "placeholder": "Enter the action details"
+      },
+      "detailLine": {
+        "label": "Value to Process",
+        "header": {
+          "productCode": "Item Code",
+          "productName": "Item Name",
+          "detailNote": "Detail Row Notes",
+          "quantity": "Quantity",
+          "unitPrice": "Unit Price"
+        },
+        "productCode": {
+          "placeholder": "Select an item code"
+        },
+        "productName": {
+          "placeholder": "Select an item name"
+        },
+        "add": "Add",
+        "delete": "Delete",
+        "hint": "Rows with a blank item code or a blank/zero quantity are ignored."
+      },
+      "ecOrderType": {
+        "120": "Order",
+        "121": "Shipping Instruction"
+      },
+      "delivSlipIssueMethod": {
+        "placeholder": "-- Select delivery slip settings --",
+        "options": {
+          "electronic": "Electronic Delivery Slip",
+          "paper": "Paper Delivery Slip",
+          "none": "No Delivery Slip"
+        }
+      },
+      "specialPacking": {
+        "select": "-- Select special packaging --"
+      },
+      "add": "Add Action",
+      "delete": "Delete",
+      "validation": {
+        "min": "At least one action is required"
+      }
+    }
+  },
+  "form": {
+    "basicInfo": {
+      "custShopCode": {
+        "validation": {
+          "required": "Shop(EC) is required"
+        }
+      },
+      "triggerName": {
+        "validation": {
+          "required": "Trigger name is required",
+          "maxLength": "Enter the trigger name within 60 characters"
+        }
+      },
+      "triggerComparisonConcatTypeCode": {
+        "validation": {
+          "required": "Trigger conditions are required"
+        }
+      }
+    },
+    "conditions": {
+      "validation": {
+        "min": "At least one condition is required"
+      },
+      "condition": {
+        "subject": {
+          "validation": {
+            "required": "Target is required"
+          }
+        },
+        "value": {
+          "validation": {
+            "required": "Value is required"
+          }
+        },
+        "condition": {
+          "validation": {
+            "required": "Condition is required"
+          }
+        }
+      }
+    },
+    "actions": {
+      "validation": {
+        "min": "At least one action is required"
+      },
+      "action": {
+        "validation": {
+          "required": "Action is required",
+          "updateValueRequired": "Action details are required",
+          "addLineRequired": "Enter at least one detail line with item code and quantity (not 0)"
+        }
+      }
+    }
+  }
+}

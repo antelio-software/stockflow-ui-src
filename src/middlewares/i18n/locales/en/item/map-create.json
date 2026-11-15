@@ -1,0 +1,187 @@
+{
+  "title": "Create Item Mapping",
+  "breadcrumb": "Create Item Mapping",
+  "form": {
+    "shop": {
+      "label": "Target Shop",
+      "placeholder": "Please select a shop"
+    },
+    "ecItemNo": {
+      "label": "Item Code (EC)",
+      "placeholder": "Enter code",
+      "description": "Use alphanumeric characters only / up to 100 characters",
+      "validation": {
+        "required": "EC item code is required",
+        "maxLength": "Enter the EC item code within 100 characters",
+        "alphanumeric": "Enter the EC item code using only alphanumeric characters"
+      }
+    },
+    "itemNo": {
+      "label": "Item Code (SC)",
+      "placeholder": "Enter code",
+      "description": "Use alphanumeric characters only / up to 100 characters",
+      "emptyMessage": "No matching item was found",
+      "validation": {
+        "required": "SC item code is required",
+        "maxLength": "Enter the SC item code within 100 characters",
+        "alphanumeric": "Enter the SC item code using only alphanumeric characters"
+      }
+    },
+    "syncStockFlag": {
+      "label": "Inventory Sync"
+    },
+    "csvFile": {
+      "label": "CSV File",
+      "placeholder": "Select file",
+      "buttonLabel": "Browse",
+      "validation": {
+        "required": "Please select a file",
+        "maxSize": "The file size must be 10 MB or less",
+        "fileExtension": "Unsupported file format",
+        "fileType": "Unsupported file format"
+      }
+    },
+    "optionCsvFile": {
+      "validation": {
+        "required": "Please select the option data file"
+      }
+    },
+    "submitButton": "Save",
+    "cancelButton": "Item Mapping List",
+    "error": {
+      "createFailed": "Failed to register item mapping. Please try again."
+    },
+    "itemName": {
+      "label": "Item Name (SC side)",
+      "placeholder": "Enter item name"
+    }
+  },
+  "settings": {
+    "title": "Settings"
+  },
+  "dataImport": {
+    "success": "Success",
+    "shopserveStockflowCsv": {
+      "title": "When importing mall-format CSV files",
+      "description": "Download the CSV file with frame numbers from `Bulk Register / Change Inventory` in Shopserve's inventory management screen, then upload it.",
+      "label": "Item inventory data (stock.csv) with frame numbers",
+      "shopserveLink": "shopserve"
+    },
+    "yahooStockflowCsv": {
+      "title": "When importing mall-format CSV files",
+      "description": "Download `quantity_name****.csv` from Store Creator Pro under Inventory Item Data -> Data with Item Name, then upload it.",
+      "label": "Inventory management data (quantity_name****.csv)",
+      "storeCreatorProButton": "Store Creator Pro"
+    },
+    "qoo10StockflowCsv": {
+      "title": "When importing mall-format CSV files",
+      "description": "Download both `GoodsList.csv` and the option data file `InventoryManagement_gridInventory.csv` from QSM, then upload them.",
+      "label": "Item Data (GoodsList.csv)",
+      "csvFileLabel": "Item Data (GoodsList.csv)",
+      "csvFilePlaceholder": "Select file",
+      "optionCsvFileLabel": "Option data (InventoryManagement_gridInventory.csv)",
+      "optionCsvFilePlaceholder": "Select file"
+    },
+    "makeshopStockflowCsv": {
+      "title": "When importing mall-format CSV files",
+      "description": "Download two files from the makeshop byGMO admin screen: item data `makeshop_upload_*****.csv` and option data `makeshop_option_*****.csv` (if options are configured), then upload them.",
+      "csvFileLabel": "Item data (makeshop_upload_*****.csv)",
+      "csvFilePlaceholder": "Select file",
+      "optionCsvFileLabel": "Option data (makeshop_option_*****.csv)",
+      "optionCsvFilePlaceholder": "Select file",
+      "makeshopButton": "makeshop byGMO"
+    },
+    "mallFormatCsv": {
+      "title": "When importing mall-format CSV files",
+      "description": "Download item data from each mall's management screen, then upload it.",
+      "label": "Item data (CSV)"
+    },
+    "rakuten": {
+      "skuProject": {
+        "badgeLabel": "SKU Enabled",
+        "tabLabel": "Data Import",
+        "title": "When importing mall-format CSV files",
+        "description": "Download `normal-item.csv` from Rakuten RMS, then upload it.\nAvailable only for shops with the SKU project enabled.",
+        "fileLabel": "Item data (normal-item.csv)"
+      },
+      "legacy": {
+        "badgeLabel": "SKU Disabled",
+        "tabLabel": "Data Import",
+        "title": "When importing mall-format CSV files",
+        "description": "Download both `item.csv` and `select.csv` from Rakuten RMS, then upload them together.",
+        "itemFileLabel": "Item data (item.csv)",
+        "selectFileLabel": "Option data (select.csv)",
+        "selectCsv": {
+          "validation": {
+            "required": "Please select select.csv."
+          }
+        }
+      },
+      "uploadButton": "Upload"
+    },
+    "templateButton": "Template",
+    "submit": "Register",
+    "processing": "Processing...",
+    "templateDownloading": "Downloading the template...",
+    "error": {
+      "title": "Data Retrieval Error",
+      "message": "Failed to import the CSV. Please try again."
+    },
+    "upload": "Upload",
+    "shopserveStockFlowCsv": {
+      "title": "When importing a mall-format CSV",
+      "description": "Download the CSV file (with slot numbers) from Bulk Register/Change Inventory in the Shopserve admin inventory management, and then register it.",
+      "label": "Item inventory data (stock.csv) with slot numbers",
+      "shopserveLink": "shopserve"
+    },
+    "yahooStockFlowCsv": {
+      "title": "When importing a mall-format CSV",
+      "description": "Download Inventory Item Data > Data with Item Names ‘quantity_name****.csv’ from Store Creator Pro, and then register it.",
+      "label": "Inventory management data (quantity_name****.csv)",
+      "storeCreatorProButton": "Store Creator Pro"
+    },
+    "qoo10StockFlowCsv": {
+      "title": "When importing a mall-format CSV",
+      "description": "Download the two files from QSM, item data ‘GoodsList.csv’ and item option data ‘InventoryManagement_gridInventory.csv’, and then register them.",
+      "label": "Item data (GoodsList.csv)",
+      "csvFileLabel": "Item data (GoodsList.csv)",
+      "csvFilePlaceholder": "Select file",
+      "optionCsvFileLabel": "Item option data (InventoryManagement_gridInventory.csv)",
+      "optionCsvFilePlaceholder": "Select file",
+      "qsmButton": "QSM"
+    },
+    "makeshopStockFlowCsv": {
+      "title": "When importing a mall-format CSV",
+      "description": "Download the two files from the makeshop byGMO admin screen, item data ‘makeshop_upload_*****.csv’ and option data ‘makeshop_option_*****.csv’ (if options are configured), and then register them.",
+      "csvFileLabel": "Item data (makeshop_upload_*****.csv)",
+      "csvFilePlaceholder": "Select file",
+      "optionCsvFileLabel": "Option data (makeshop_option_*****.csv)",
+      "optionCsvFilePlaceholder": "Select file",
+      "makeshopButton": "makeshop byGMO"
+    }
+  },
+  "apiImport": {
+    "error": {
+      "title": "API Integration Error",
+      "message": "Failed to retrieve items from the API. Please try again."
+    },
+    "notLinked": {
+      "message": "API connection information has not been registered for this shop yet. Once you register the API integration from Shop Settings, item data can be imported.",
+      "apiSettingsButton": "API Connection Settings"
+    }
+  },
+  "importResult": {
+    "error": {
+      "noTarget": "Please select the items to import",
+      "noMasterExist": "Please select items that exist in the item master",
+      "noItemNo": "The selected item does not have an SC item code set. Please select an item code."
+    },
+    "notExistInMaster": {
+      "title": "This item is not registered in the item master. Cannot be saved."
+    },
+    "alreadyRegistered": {
+      "title": "This item mapping has already been registered."
+    }
+  },
+  "error": "Failed to register item mapping. Please try again."
+}

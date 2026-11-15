@@ -1,0 +1,10 @@
+[
+  {
+    "code": "STANDARD",
+    "name": "Standard packing"
+  },
+  {
+    "code": "GIFT",
+    "name": "Gift wrapping"
+  }
+]

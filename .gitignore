@@ -1,0 +1,43 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+*.tsbuildinfo
+
+# Playwright artifacts
+playwright-report
+test-results
+
+# Editor directories and files
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+.env
+
+secrets/*
+!secrets/.keep
+!secrets/.env.*.example
+
+.codex/log
+.codex/sessions
+.codex/auth/
+.codex/auth.json
+.codex/history.jsonl
+.codex/version.json
+.codex/design-system/settings
+.codex/design-system/components
+.codex/tasks
+.editorconfig

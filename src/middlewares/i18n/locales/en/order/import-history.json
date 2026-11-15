@@ -1,0 +1,34 @@
+{
+  "title": "Data Import History",
+  "breadcrumb": "Data Import History",
+  "tabs": {
+    "create": "Add New",
+    "history": "History"
+  },
+  "filter": {
+    "title": "Filter",
+    "orderReceptionNo": {
+      "label": "Order Reception Number",
+      "placeholder": "Enter code"
+    },
+    "search": "Search"
+  },
+  "table": {
+    "status": "Status",
+    "batchNo": "Order Reception Number",
+    "shop": "Shop",
+    "format": "Format / File",
+    "dateTime": "Date / Time",
+    "counts": "Count",
+    "totalCount": "All {{total}} records",
+    "statusLabel": {
+      "success": "Success",
+      "failure": "Failure",
+      "processing": "Processing"
+    },
+    "actions": {
+      "detail": "Details"
+    },
+    "countsValue": "{{orderCount}} orders / {{rowCount}} rows"
+  }
+}

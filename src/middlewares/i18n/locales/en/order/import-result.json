@@ -1,0 +1,31 @@
+{
+  "title": "Import Result",
+  "breadcrumb": "Import Result",
+  "summary": {
+    "batchNo": "Order Reception Number",
+    "status": "Status",
+    "shop": "Shop",
+    "format": "Format",
+    "file": "CSV File",
+    "counts": "Count",
+    "countsValue": "{{orderCount}} orders / {{rowCount}} rows",
+    "importSettings": "Import Settings"
+  },
+  "errors": {
+    "title": "Error Log",
+    "description": "An issue occurred. Some data needs to be corrected.",
+    "empty": "No errors were detected.",
+    "fetchFailed": "Failed to retrieve the import result. Please wait a moment and try again."
+  },
+  "success": {
+    "title": "Processing Result"
+  },
+  "status": {
+    "success": "Success",
+    "failure": "Failure",
+    "processing": "Processing"
+  },
+  "actions": {
+    "back": "Back"
+  }
+}

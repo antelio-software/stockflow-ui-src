@@ -1,0 +1,92 @@
+{
+  "title": "Item Mapping List",
+  "breadcrumb": "Item Mapping List",
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "custShopCode": {
+      "label": "Shop (EC)",
+      "placeholder": "Please select a shop",
+      "emptyMessage": "No matching shop was found"
+    },
+    "ecItemNo": {
+      "label": "Item Code (EC)",
+      "placeholder": "Enter code"
+    },
+    "itemNo": {
+      "label": "Item Code (SC)",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter code"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "selectAll": "Select All",
+    "selectRow": "Select rows",
+    "header": {
+      "custShopName": "Shop Name",
+      "salesPageURL": "Items",
+      "ecItemNo": "Item Code (EC)",
+      "itemNo": "Item Code (SC)",
+      "itemName": "Item Name",
+      "ecItemSKUNo": "Management ID (EC)",
+      "insertDateTime": "Registration Date / Time"
+    },
+    "toolbar": {
+      "syncStock": {
+        "button": "Inventory Sync",
+        "noSelection": "Select at least one item to enable inventory sync.",
+        "confirm": "This action cannot be undone. Do you want to continue?"
+      },
+      "unSyncStock": {
+        "button": "Unlink",
+        "noSelection": "Select at least one item to disable inventory sync.",
+        "confirm": "This action cannot be undone. Do you want to continue?"
+      },
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "success": "Export completed",
+        "error": "Export failed. Please try again."
+      },
+      "create": "Create New",
+      "totalCount": "{{total}} items",
+      "selected": "{{selected}} selected"
+    },
+    "action": {
+      "detail": "Item Details",
+      "delete": "Delete"
+    },
+    "statusBadge": {
+      "hoverMessage": "Click to toggle inventory sync on or off",
+      "synced": "Inventory Sync",
+      "unsynced": "Unlinked"
+    }
+  },
+  "deleteConfirmDialog": {
+    "title": "Is it okay to remove this link?",
+    "message": "This action cannot be undone.\nDo you want to continue?",
+    "singleItemConfirmMessage": "This action cannot be undone.\nDo you want to continue?",
+    "cancelButton": "Cancel",
+    "confirmButton": "Unlink",
+    "successMessage": "Link removed",
+    "errorMessage": "Failed to remove the link. Please try again."
+  },
+  "updateConfirmDialog": {
+    "title": "Is it okay to update this item mapping?",
+    "message": "This action cannot be undone. Do you want to continue?",
+    "singleItemConfirmMessage": "Update {{itemNo}}? This action cannot be undone.",
+    "cancelButton": "Cancel",
+    "confirmButton": "Update",
+    "successMessage": "Updated",
+    "errorMessage": "Failed to update. Please try again."
+  },
+  "delete": {
+    "error": "Failed to delete. Please try again."
+  },
+  "update": {
+    "error": "Failed to update. Please try again."
+  }
+}

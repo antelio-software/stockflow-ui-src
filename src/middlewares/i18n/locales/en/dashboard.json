@@ -1,0 +1,37 @@
+{
+  "title": "Dashboard",
+  "breadcrumb": "Home",
+  "list": "List",
+  "header": {
+    "basicInfo": "Account",
+    "shopSettings": "Shop Settings",
+    "apiLog": "API Integration Logs"
+  },
+  "orders": {
+    "title": "Order Management",
+    "list": "List",
+    "waitConfirm": "Orders Awaiting Review",
+    "shipHold": "Orders on Shipping Hold",
+    "bundleHold": "Order Bundle Candidates"
+  },
+  "inventory": {
+    "title": "Inventory Management",
+    "totalAmount": "Total Inventory Value",
+    "totalQuantity": "Total Quantity"
+  },
+  "incoming": {
+    "title": "Arrival Management",
+    "scheduled": "Scheduled Arrival Quantity",
+    "actual": "Actual Arrival Quantity"
+  },
+  "outgoing": {
+    "title": "Shipping Management",
+    "scheduled": "Scheduled Shipment Count",
+    "actual": "Actual Shipment Count"
+  },
+  "notifications": {
+    "important": "Important Notices",
+    "updates": "Updates",
+    "noNotifications": "No notices"
+  }
+}

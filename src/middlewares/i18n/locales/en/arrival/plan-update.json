@@ -1,0 +1,42 @@
+{
+  "title": "Edit Arrival Schedule",
+  "breadcrumb": "Edit Arrival Schedule",
+  "form": {
+    "submit": "Save",
+    "delete": "Delete",
+    "success": "Arrival schedule updated",
+    "error": {
+      "default": "Failed to update the arrival schedule. Please try again.",
+      "notFound": "Arrival schedule not found"
+    },
+    "apiError": {
+      "updateFailed": "Failed to update the arrival schedule"
+    },
+    "warningDialog": {
+      "expirationRequiredTitle": "Expiration date and shipping deadline settings are required",
+      "changeFailedTitle": "Failed to apply the change.",
+      "shippingDeadlineRequiredWhenExpiration": "Because an expiration date has been entered, the shipping deadline must also be entered.",
+      "close": "OK"
+    },
+    "basicInfo": {
+      "itemPONo": {
+        "label": "Arrival ID"
+      }
+    },
+    "item": {
+      "packageId": {
+        "label": "Packing ID",
+        "placeholder": "Please enter"
+      },
+      "validation": {
+        "expirationOrShippingOrToggle": "For items that require expiration date control, enter either the expiration date or the shipping deadline, or turn on expiration date registration."
+      }
+    },
+    "expirationInfo": {
+      "title": "Expiration Information"
+    },
+    "processingInstructions": {
+      "title": "Distribution Processing Instruction"
+    }
+  }
+}

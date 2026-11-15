@@ -1,0 +1,152 @@
+{
+  "title": "Export Settings",
+  "createTitle": "Export Settings",
+  "editTitle": "Edit CSV Format",
+  "breadcrumb": "Export Settings",
+  "tabs": {
+    "list": "Export Format List",
+    "new": "Register Export Format"
+  },
+  "table": {
+    "header": {
+      "type": "Type",
+      "formatName": "Format Name",
+      "encoding": "Character Encoding",
+      "delimiter": "Delimiter",
+      "memo": "Memo"
+    },
+    "type": {
+      "order": "Order (Delivery)",
+      "itemPo": "Arrival",
+      "inventory": "Inventory",
+      "inventoryHistory": "Inventory History",
+      "deliveryInstruction": "Shipping Instruction"
+    },
+    "encoding": {
+      "utf8": "UTF-8",
+      "utf16": "UTF-16"
+    },
+    "delimiter": {
+      "comma": "Comma",
+      "tab": "Tab"
+    },
+    "toolbar": {
+      "totalCount": "{{total}} items",
+      "create": "Create New"
+    },
+    "action": {
+      "edit": "Edit",
+      "delete": "Delete"
+    },
+    "confirmDialog": {
+      "title": "Are you sure you want to delete this?",
+      "message": "This action cannot be undone.\nDo you want to continue?",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "success": "Deleted",
+      "error": "Failed to delete"
+    }
+  },
+  "create": {
+    "actions": {
+      "back": "Cancel",
+      "submit": "Save"
+    },
+    "toast": {
+      "success": "Saved",
+      "failed": "Failed to Save"
+    },
+    "form": {
+      "title": "Basic Format Settings",
+      "type": {
+        "label": "Type",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Type is required"
+        }
+      },
+      "formatName": {
+        "label": "Format Name",
+        "placeholder": "Please enter",
+        "validation": {
+          "required": "Format name is required",
+          "maxLength": "Enter the format name within 100 characters"
+        }
+      },
+      "memo": {
+        "label": "Memo",
+        "placeholder": "Please enter"
+      },
+      "characterEncoding": {
+        "label": "Character Encoding",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Character Encoding is required"
+        }
+      },
+      "delimiter": {
+        "label": "Delimiter",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Delimiter is required"
+        }
+      },
+      "formatSet": {
+        "title": "Field Settings",
+        "add": "Add Field",
+        "drag": "Reorder",
+        "delete": "Delete",
+        "confirmDialog": {
+          "title": "Delete this field?",
+          "message": "Deleted fields cannot be restored. Do you want to continue?",
+          "confirm": "Delete",
+          "cancel": "Cancel"
+        },
+        "validation": {
+          "min": "At least one field is required"
+        },
+        "csvColumnName": {
+          "label": "Header Field Name",
+          "placeholder": "Please enter",
+          "validation": {
+            "required": "Header field name is required"
+          }
+        },
+        "dbColumnName": {
+          "label": "System Field",
+          "placeholder": "Please select",
+          "validation": {
+            "required": "System field is required"
+          }
+        },
+        "fixedValue": {
+          "label": "Fixed Value",
+          "placeholder": "Please enter",
+          "validation": {
+            "required": "Fixed value is required"
+          }
+        },
+        "option": {
+          "fixedValue": "Fixed Value",
+          "empty": "blank"
+        }
+      }
+    }
+  },
+  "edit": {
+    "title": "Edit Export Settings",
+    "subtitle": "This is a mock edit screen.",
+    "placeholder": "ExportFormatID: {{exportFormatID}}",
+    "actions": {
+      "back": "Back",
+      "submit": "Save"
+    },
+    "toast": {
+      "success": "Saved",
+      "failed": "Failed to Save"
+    }
+  },
+  "error": {
+    "loadFailed": "Failed to load data"
+  }
+}

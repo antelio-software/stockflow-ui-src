@@ -1,0 +1,35 @@
+{
+  "title": "Invoice List",
+  "breadcrumb": "Invoice List",
+  "breadcrumbs": {
+    "home": "Home",
+    "billing": "Billing Management"
+  },
+  "itemsCount": "{{count}} items",
+  "toast": {
+    "downloading": "Downloading the invoice PDF..."
+  },
+  "table": {
+    "header": {
+      "invoiceMonth": "Billing Month",
+      "invoiceNumber": "Invoice Number",
+      "totalInvoiceAmount": "Total Invoice Amount",
+      "subtotalBeforeDiscountTaxable": "Subtotal Before Discount (Taxable)",
+      "discountSubtotalTaxable": "Discount Subtotal (Taxable)",
+      "consumptionTax": "Consumption Tax (10%)",
+      "subtotalNonTaxable": "Subtotal (Non-Taxable + Tax-Exempt)",
+      "issueDate": "Issue Date",
+      "paymentDueDate": "Payment Due Date",
+      "status": "Status"
+    },
+    "status": {
+      "scheduled": "Preparing Invoice",
+      "confirmed": "Invoice Finalized",
+      "cancelled": "Canceled"
+    },
+    "action": {
+      "detail": "Details",
+      "download": "Download Invoice"
+    }
+  }
+}

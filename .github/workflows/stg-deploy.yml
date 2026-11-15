@@ -1,0 +1,107 @@
+name: Azure Static Web Apps STG Deploy
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+    inputs:
+      env:
+        description: 'env to apply to'
+        required: true
+        default: 'stg'
+        type: choice
+        options:
+          - stg
+
+jobs: 
+  build_and_deploy_job:
+    # Run only on main branch pushes (not tags) or manual dispatch
+    if: (github.event_name == 'push' && startsWith(github.ref, 'refs/heads/main')) || github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    name: Build and Deploy Job
+    steps:
+      
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set environment variables
+        run: |
+          {
+            echo "ENVIRONMENT=staging"
+            echo "VITE_API_BASE_URL=${{ secrets.STG_API_URL }}"
+            echo "VITE_EC_API_BASE_CLIENT_ID=${{ secrets.STG_EC_API_BASE_CLIENT_ID }}"
+            echo "VITE_EC_API_COLOR_ME_CLIENT_ID=${{ secrets.STG_EC_API_COLOR_ME_CLIENT_ID }}"
+            echo "VITE_EC_API_NEXTENGINE_CLIENT_ID=${{ secrets.STG_EC_API_NEXTENGINE_CLIENT_ID }}"
+            echo "VITE_EC_API_YAHOO_CLIENT_ID=${{ secrets.STG_EC_API_YAHOO_CLIENT_ID }}"
+            echo "VITE_PUBLIC_ORIGIN=${{ secrets.STG_PUBLIC_ORIGIN }}"
+            echo "VITE_APP_ENV=staging"
+            echo "AZURE_TOKEN=${{ secrets.AZURE_STATIC_WEB_APPS_API_TOKEN_BLACK_STONE_02800DD00 }}"
+          } >> "$GITHUB_ENV"
+      
+      - name: Setup SSH keys
+        uses: webfactory/ssh-agent@v0.8.0
+        with:
+          ssh-private-key: ${{ secrets.ACME_SSH_KEY }}
+
+      - name: Configure Git SSH
+        run: |
+          mkdir -p ~/.ssh
+          {
+            echo "Host github.com"
+            echo "  HostName github.com"
+            echo "  User git"
+            echo "  PreferredAuthentications publickey"
+            echo "  IdentitiesOnly no"
+            echo "  TCPKeepAlive yes"
+          } >> ~/.ssh/config
+          chmod 600 ~/.ssh/config
+          ssh-keyscan github.com >> ~/.ssh/known_hosts
+      
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v4
+        with:
+          version: 9
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+      - name: Install dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Create .env file
+        run: |
+          {
+            echo "VITE_API_BASE_URL=${{ env.VITE_API_BASE_URL }}"
+            echo "VITE_EC_API_BASE_CLIENT_ID=${{ env.VITE_EC_API_BASE_CLIENT_ID }}"
+            echo "VITE_EC_API_COLOR_ME_CLIENT_ID=${{ env.VITE_EC_API_COLOR_ME_CLIENT_ID }}"
+            echo "VITE_EC_API_NEXTENGINE_CLIENT_ID=${{ env.VITE_EC_API_NEXTENGINE_CLIENT_ID }}"
+            echo "VITE_EC_API_YAHOO_CLIENT_ID=${{ env.VITE_EC_API_YAHOO_CLIENT_ID }}"
+            echo "VITE_PUBLIC_ORIGIN=${{ env.VITE_PUBLIC_ORIGIN }}"
+            echo "VITE_APP_ENV=${{ env.VITE_APP_ENV }}"
+          } > .env
+          cat .env
+              
+      - name: Build app
+        run: pnpm build
+
+      - name: Show build info
+        run: |
+          echo "Environment: ${{ env.ENVIRONMENT }}"
+          echo "API URL: ${{ env.VITE_API_BASE_URL }}"
+          cat dist/index.html
+
+      - name: Prepare staticwebapp.config.json
+        run: cp staticwebapp.config.json dist/    
+
+      - name: Deploy to Azure Static Web Apps
+        id: builddeploy
+        uses: Azure/static-web-apps-deploy@v1
+        with:
+          azure_static_web_apps_api_token: ${{ env.AZURE_TOKEN }}
+          repo_token: ${{ secrets.GITHUB_TOKEN }}
+          action: "upload"
+          app_location: "dist" 
+          api_location: "" 
+          skip_app_build: true 

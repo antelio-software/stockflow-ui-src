@@ -1,0 +1,136 @@
+{
+  "title": "Order List",
+  "breadcrumb": "Order List",
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "orderNo": {
+      "label": "Order Number",
+      "placeholder": "Enter code"
+    },
+    "orderStateCode": {
+      "label": "Order Status",
+      "placeholder": "Please select"
+    },
+    "custShopCode": {
+      "label": "Shop (EC)",
+      "placeholder": "Please select"
+    },
+    "mallOrderNo": {
+      "label": "Mall ID",
+      "placeholder": "Enter code"
+    },
+    "shippingName": {
+      "label": "Delivery Name",
+      "placeholder": "Please enter"
+    },
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter code"
+    },
+    "paymentMethodCode": {
+      "label": "Payment Method",
+      "placeholder": "Please select"
+    },
+    "transporterCode": {
+      "label": "Shipping Method",
+      "placeholder": "Please select"
+    },
+    "dateOrderFrom": {
+      "label": "Order Date (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateOrderTo": {
+      "label": "Order Date (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "isOrderError": {
+      "label": "Address Errors Only"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "selectAll": "Select All",
+    "selectRow": "Select rows",
+    "header": {
+      "dateOrder": "Order Date",
+      "dateUpdateForShipping": "Updated On",
+      "orderNo": "Order Number / Mall ID",
+      "mallOrderNo": "Mall ID",
+      "shipId": "Shipping Control Number",
+      "custShopName": "Shop",
+      "shippingName": "Delivery Destination",
+      "dateDesiredDelivery": "Preferred Delivery Date",
+      "orderItems": "Items",
+      "qtyTotal": "Total Quantity",
+      "amtPurchaseTotal": "Total Amount",
+      "amtPaymentTotal": "Total Amount",
+      "bundleNo": "Bundle ID",
+      "siteName": "Shipping Origin",
+      "paymentMethod": "Payment Method",
+      "transporterCode": "Shipping Method",
+      "waitForConfirmReason": "Shipping Hold Reason"
+    },
+    "toolbar": {
+      "bulkDelete": {
+        "button": "Delete Orders"
+      },
+      "resolvePending": {
+        "button": "Release Hold"
+      },
+      "waiteForConfirm": {
+        "button": "Hold Setting"
+      },
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "fileName": "Order List",
+        "success": "Export completed",
+        "error": "Export failed. Please try again.",
+        "menuTitle": "Export",
+        "formatLabel": "Format",
+        "empty": "No export formats are available",
+        "defaultFormat": "Default format"
+      },
+      "create": "Create New",
+      "totalCount": "{{total}} orders",
+      "selected": "{{selected}} selected"
+    },
+    "action": {
+      "update": "Edit",
+      "delete": "Delete"
+    }
+  },
+  "deleteConfirmDialog": {
+    "title": "Are you sure you want to delete this?",
+    "message": "This action cannot be undone. Do you want to continue?",
+    "singleOrderConfirmMessage": "Delete {{orderNo}}? This action cannot be undone.",
+    "cancelButton": "Cancel",
+    "confirmButton": "Delete",
+    "successMessage": "Deleted",
+    "errorMessage": "Failed to delete. Please try again."
+  },
+  "updatePendingDialog": {
+    "resolvePending": {
+      "title": "Are you sure you want to release the hold?",
+      "message": "Release the hold for all selected orders?",
+      "singleOrderConfirmMessage": "Release the hold for {{orderNo}}? This action cannot be undone.",
+      "cancelButton": "Cancel",
+      "confirmButton": "Release Hold",
+      "successMessage": "Hold released",
+      "errorMessage": "Failed to release the hold. Please try again."
+    },
+    "waiteForConfirm": {
+      "title": "Are you sure you want to set this on hold?",
+      "message": "Put all selected orders on hold?",
+      "singleOrderConfirmMessage": "Put {{orderNo}} on shipping hold? This action cannot be undone.",
+      "cancelButton": "Cancel",
+      "confirmButton": "Set Shipping Hold",
+      "successMessage": "Shipping hold set",
+      "errorMessage": "Failed to set shipping hold. Please try again."
+    }
+  }
+}

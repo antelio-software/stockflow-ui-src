@@ -1,0 +1,111 @@
+{
+  "title": "Shipped List",
+  "breadcrumb": "Shipped List",
+  "detailTitle": "Shipped Details",
+  "searchForm": {
+    "title": "Filter",
+    "shipId": {
+      "label": "Shipping Control Number",
+      "placeholder": "Enter code"
+    },
+    "transInvNo": {
+      "label": "Tracking Number",
+      "placeholder": "Please enter"
+    },
+    "orderNo": {
+      "label": "Order Number",
+      "placeholder": "Enter code"
+    },
+    "custShopCode": {
+      "label": "Shop (EC)",
+      "placeholder": "Please select"
+    },
+    "mallOrderNo": {
+      "label": "Mall ID",
+      "placeholder": "Enter code"
+    },
+    "paymentMethodCode": {
+      "label": "Payment Method",
+      "placeholder": "Please select"
+    },
+    "shippingName": {
+      "label": "Delivery Name",
+      "placeholder": "Please enter"
+    },
+    "transporterCode": {
+      "label": "Shipping Method",
+      "placeholder": "Select the shipping method"
+    },
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Please enter"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Please enter"
+    },
+    "dateShipFrom": {
+      "label": "Shipped Date (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateShipTo": {
+      "label": "Shipped Date (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "submit": "Search"
+  },
+  "table": {
+    "selectAll": "Select All",
+    "selectRow": "Select rows",
+    "header": {
+      "dateOrder": "Order Date",
+      "dateShip": "Shipped Date",
+      "shipId": "Shipping Control Number",
+      "transInvNo": "Tracking Number",
+      "orderNo": "Order Number / Mall ID",
+      "custShop": "Shop",
+      "shipping": "Delivery Destination",
+      "bundleNo": "Bundle ID",
+      "item": "Items",
+      "qtyTotal": "Total Quantity",
+      "amtPaymentTotal": "Total Amount",
+      "siteName": "Shipping Origin",
+      "transporter": "Shipping Method"
+    },
+    "cell": {
+      "empty": "-",
+      "qtyWithUnit": "{{qty}} pcs"
+    },
+    "action": {
+      "detail": "Details",
+      "downloadDelivSlip": "Download Delivery Slip"
+    },
+    "toolbar": {
+      "totalCount": "All {{total}} records",
+      "selected": "{{count}} selected",
+      "export": "Export",
+      "exportMenu": {
+        "menuTitle": "Export",
+        "formatLabel": "Format",
+        "defaultFormat": "Default Format",
+        "fileName": "Shipped List",
+        "empty": "No export format is registered. Please register one in Settings.",
+        "exporting": "Exporting...",
+        "export": "Export",
+        "success": "CSV downloaded",
+        "error": "Failed to Export"
+      }
+    }
+  },
+  "notifications": {
+    "export": {
+      "unavailable": "The export feature is under preparation"
+    }
+  },
+  "toast": {
+    "delivSlipDownloading": "Downloading the delivery slip PDF...",
+    "delivSlipDownloadSuccess": "Downloaded the delivery slip PDF",
+    "delivSlipNotFound": "The corresponding delivery slip data could not be found",
+    "delivSlipDownloadError": "Failed to download the delivery slip PDF"
+  }
+}

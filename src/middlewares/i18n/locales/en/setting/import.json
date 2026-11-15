@@ -1,0 +1,166 @@
+{
+  "title": "Import Settings",
+  "breadcrumb": "Import Settings",
+  "tabs": {
+    "list": "Import Format List",
+    "registration": "Register Import Format"
+  },
+  "itemsCount": "{{count}} items",
+  "button": {
+    "create": "Create New"
+  },
+  "error": {
+    "loadFailed": "Failed to load import settings data"
+  },
+  "table": {
+    "header": {
+      "shop": "Shop",
+      "formatName": "Format Name",
+      "delimiter": "Delimiter",
+      "options": "Options",
+      "memo": "Memo"
+    },
+    "delimiter": {
+      "comma": "Comma",
+      "tab": "Tab"
+    },
+    "options": {
+      "headerRecord": "Header Record Included",
+      "sameSKU": "Import Identical SKUs"
+    },
+    "action": {
+      "edit": "Edit",
+      "copy": "Duplicate",
+      "delete": "Delete"
+    }
+  },
+  "deleteConfirm": {
+    "title": "Are you sure you want to delete this?",
+    "message": "This action cannot be undone. Do you want to continue?",
+    "cancel": "Cancel",
+    "confirm": "Delete"
+  },
+  "delete": {
+    "success": "Deleted",
+    "error": "Failed to delete"
+  },
+  "copy": {
+    "success": "Duplicated",
+    "error": "Failed to duplicate"
+  },
+  "registrationForm": {
+    "placeholder": "New registration form (coming soon)"
+  },
+  "registration": {
+    "upload": {
+      "title": "Order File Upload",
+      "characterEncoding": {
+        "label": "Character Encoding"
+      },
+      "delimiter": {
+        "label": "Delimiter"
+      },
+      "headerRecord": {
+        "label": "Header Record Included"
+      },
+      "sameSKU": {
+        "label": "Import Identical SKUs"
+      },
+      "file": {
+        "label": "Order File",
+        "placeholder": "Select file",
+        "button": "Browse"
+      },
+      "button": "Upload",
+      "uploading": "Uploading...",
+      "fileRequired": "Please select a file",
+      "success": "File uploaded successfully",
+      "error": "Failed to upload the file"
+    },
+    "parseFileHeader": {
+      "error": "Failed to parse the file header"
+    },
+    "create": {
+      "success": "Import settings registered",
+      "error": "Failed to register import settings"
+    },
+    "form": {
+      "cancel": "Cancel",
+      "save": "Save"
+    }
+  },
+  "editTitle": "Edit CSV Format",
+  "edit": {
+    "success": "Saved",
+    "error": "Failed to Save",
+    "loadFailed": "Failed to load import settings data",
+    "formatMainSetting": {
+      "title": "Basic Format Settings",
+      "shop": {
+        "label": "Shop (EC)",
+        "placeholder": "Please select"
+      },
+      "formatName": {
+        "label": "Format Name",
+        "placeholder": "Enter format name"
+      },
+      "memo": {
+        "label": "Memo",
+        "placeholder": "Please enter"
+      },
+      "delimiter": {
+        "label": "Delimiter",
+        "placeholder": "Please select"
+      },
+      "headerRecord": {
+        "label": "Header Record Included"
+      },
+      "sameSKU": {
+        "label": "Import Identical SKUs"
+      }
+    },
+    "itemSetting": {
+      "title": "Field Settings",
+      "systemItem": {
+        "label": "System Field",
+        "placeholder": "Please select"
+      },
+      "csvItem": {
+        "label": "Mapped CSV Field",
+        "placeholder": "Please select",
+        "fixedValuePlaceholder": "<Enter fixed value>",
+        "fixedValueLabel": "Fixed Value",
+        "fixedValueInputPlaceholder": "Enter fixed value",
+        "requiredFixedValue": "Required fixed value",
+        "validation": {
+          "required": "Select the required items",
+          "fixedValueRequired": "Enter a fixed value"
+        }
+      },
+      "joinNextColumn": {
+        "label": "Join with the next column"
+      },
+      "joinText": {
+        "label": "Join Text",
+        "placeholder": "Enter join text"
+      }
+    },
+    "button": {
+      "back": "Back",
+      "save": "Save"
+    }
+  },
+  "form": {
+    "custShopCode": {
+      "validation": {
+        "required": "Shop(EC) is required"
+      }
+    },
+    "importFormatname": {
+      "validation": {
+        "required": "Format name is required",
+        "maxLength": "Enter the format name within 100 characters"
+      }
+    }
+  }
+}

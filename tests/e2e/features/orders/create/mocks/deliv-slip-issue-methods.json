@@ -1,0 +1,14 @@
+[
+  {
+    "code": "10",
+    "name": "Digital Delivery Slip"
+  },
+  {
+    "code": "11",
+    "name": "Paper Delivery Slip Issuance"
+  },
+  {
+    "code": "12",
+    "name": "No Delivery Slip"
+  }
+]

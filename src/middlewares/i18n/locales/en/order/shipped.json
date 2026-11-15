@@ -1,0 +1,490 @@
+{
+  "title": "Edit Order",
+  "breadcrumb": "Edit Order",
+  "basicInfoSection": {
+    "title": "Order Information",
+    "dateOrder": "Order Date",
+    "orderNo": "Order Number",
+    "mallOrderNo": "Mall ID",
+    "shop": "Shop",
+    "pickingNo": "Shipping Control Number"
+  },
+  "notFound": {
+    "title": "Order not found",
+    "message": "The specified order does not exist or you do not have access permission."
+  },
+  "form": {
+    "submit": "Update",
+    "downloadDelivSlip": "Download Delivery Slip",
+    "success": "Order updated",
+    "error": {
+      "title": "Failed to update the order",
+      "default": "Failed to update the order. Please try again."
+    },
+    "updateOrderItemsSection": {
+      "error": "Please check the item details",
+      "title": "Order Items",
+      "item": "Item Detail",
+      "validation": {
+        "minItems": "At least 0 items are required"
+      },
+      "itemNo": {
+        "label": "Item Code",
+        "placeholder": "Enter item code"
+      },
+      "gtinCode": {
+        "label": "Logistics ID",
+        "placeholder": "Enter logistics ID"
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "Enter item name"
+      },
+      "qtyOrder": {
+        "label": "Quantity",
+        "placeholder": "Enter quantity",
+        "validation": {
+          "required": "Quantity is required",
+          "positive": "Quantity must be 0 or greater",
+          "integer": "Quantity must be an integer"
+        }
+      },
+      "unitPrice": {
+        "label": "Unit Price",
+        "placeholder": "Enter unit price"
+      },
+      "qtySiteAllocate": {
+        "label": "Allocated Quantity"
+      },
+      "subTotal": {
+        "label": "Subtotal"
+      },
+      "setComponentBadge": "Set Component",
+      "setComponentLabel": "----- Component of Set Item -----",
+      "amtPurchaseTotal": {
+        "label": "Item Total Amount",
+        "placeholder": "Enter the item total amount"
+      },
+      "amtPointUsing": {
+        "label": "Points Used",
+        "placeholder": "Enter the points used amount"
+      },
+      "amtCouponUsing": {
+        "label": "Coupon Used",
+        "placeholder": "Enter the coupon amount"
+      },
+      "amtDiscount": {
+        "label": "Discount",
+        "placeholder": "Enter the discount amount"
+      },
+      "taxCost": {
+        "label": "Consumption Tax (10%)",
+        "placeholder": "Enter the tax amount"
+      },
+      "amtTotal": {
+        "label": "Total Amount (Incl. Tax)",
+        "placeholder": "Enter the total amount"
+      },
+      "amtShippingCharge": {
+        "label": "Shipping Fee (Incl. Tax)",
+        "placeholder": "Enter the shipping fee"
+      },
+      "amtCodCharge": {
+        "label": "Cash on Delivery Fee (Incl. Tax)",
+        "placeholder": "Enter the cash on delivery fee"
+      },
+      "amtWrappingCharge": {
+        "label": "Wrapping Fee (Incl. Tax)",
+        "placeholder": "Enter the wrapping fee"
+      },
+      "amtSundryCharge": {
+        "label": "Other Fee (Incl. Tax)",
+        "placeholder": "Enter the other fee"
+      },
+      "amtPaymentTotal": {
+        "label": "Total Payment Amount",
+        "placeholder": "Enter the total payment amount"
+      },
+      "paymentMethodCode": {
+        "label": "Payment Method",
+        "placeholder": "Please select a payment method",
+        "validation": {
+          "invalid": "The payment method is invalid",
+          "required": "Please select a payment method"
+        }
+      },
+      "cntSubscription": {
+        "label": "Subscription Count"
+      },
+      "cntPurchased": {
+        "label": "Purchase Count"
+      }
+    },
+    "paymentSection": {
+      "title": "Payment Information",
+      "paymentMethodCode": {
+        "label": "Payment Method",
+        "placeholder": "Please select a payment method",
+        "validation": {
+          "invalid": "The payment method is invalid",
+          "required": "Please select a payment method"
+        }
+      }
+    },
+    "receiptSection": {
+      "title": "Receipt Issuance",
+      "isIssueReceipt": {
+        "label": "Receipt Issuance"
+      },
+      "issueDate": {
+        "label": "Issue Date",
+        "placeholder": "Select the issue date"
+      },
+      "amtReceipt": {
+        "label": "Amount",
+        "placeholder": "Enter the amount"
+      },
+      "receiptName": {
+        "label": "Addressee",
+        "placeholder": "Enter the addressee"
+      },
+      "honorific": {
+        "label": "Honorific",
+        "placeholder": "Enter the honorific"
+      },
+      "receiptDescription": {
+        "label": "Description",
+        "placeholder": "Enter the note"
+      }
+    },
+    "customerSection": {
+      "title": "Customer Information",
+      "toggle": {
+        "domestic": "Domestic Shipping",
+        "overseas": "International Shipping"
+      },
+      "deliveryInfo": {
+        "title": "Delivery Information"
+      },
+      "ordererInfo": {
+        "title": "Orderer Information"
+      },
+      "shippingCountryCode": {
+        "label": "Country",
+        "placeholder": "Please select a country"
+      },
+      "shippingName": {
+        "label": "Name",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters",
+          "required": "Name is required"
+        }
+      },
+      "shippingNamePhonetic": {
+        "label": "Name (Phonetic)",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "shippingPhone": {
+        "label": "Phone Number",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 20 characters",
+          "required": "Phone Number is required"
+        }
+      },
+      "shippingFax": {
+        "label": "Fax Number",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 20 characters"
+        }
+      },
+      "shippingZipCode": {
+        "label": "Postal Code",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 10 characters",
+          "required": "Postal Code is required"
+        }
+      },
+      "shippingPrefName": {
+        "domestic": {
+          "label": "Prefecture",
+          "placeholder": "Please select"
+        },
+        "overseas": {
+          "label": "State / Province / Region",
+          "placeholder": "Please enter"
+        },
+        "validation": {
+          "maxLength": "Please enter up to 10 characters",
+          "required": "Prefecture is required"
+        }
+      },
+      "shippingAddress1": {
+        "label": "Address 1",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 200 characters",
+          "required": "Address 1 is required"
+        }
+      },
+      "shippingAddress2": {
+        "label": "Address 2",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 200 characters"
+        }
+      },
+      "shippingAddress3": {
+        "label": "Address 3",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 200 characters"
+        }
+      },
+      "shippingCompanyName": {
+        "label": "Company Name",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "orderName": {
+        "label": "Name",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters",
+          "required": "Name is required"
+        }
+      },
+      "orderNamePhonetic": {
+        "label": "Name (Phonetic)",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "orderZipCode": {
+        "label": "Postal Code",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters",
+          "required": "Postal Code is required"
+        }
+      },
+      "orderPrefName": {
+        "domestic": {
+          "label": "Prefecture",
+          "placeholder": "Please select"
+        },
+        "overseas": {
+          "label": "State / Province / Region",
+          "placeholder": "Please enter"
+        },
+        "validation": {
+          "maxLength": "Please enter up to 100 characters",
+          "required": "Prefecture is required"
+        }
+      },
+      "orderAddress1": {
+        "label": "Address 1",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters",
+          "required": "Address 1 is required"
+        }
+      },
+      "orderAddress2": {
+        "label": "Address 2",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "orderAddress3": {
+        "label": "Address 3",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "orderPhone": {
+        "label": "Phone Number",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters",
+          "required": "Phone Number is required"
+        }
+      },
+      "orderFax": {
+        "label": "Fax Number",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "orderEMail": {
+        "label": "Email Address",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "orderCompanyName": {
+        "label": "Company Name",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 100 characters"
+        }
+      },
+      "copyToOrderer": "Apply to Orderer Information"
+    },
+    "shippingSection": {
+      "deliveryInfo": {
+        "title": "Shipping Information",
+        "toOverseas": {
+          "label": "Destination Country",
+          "placeholder": "Please select a country"
+        },
+        "transInvNo": {
+          "label": "Tracking Number",
+          "placeholder": "Please enter",
+          "validation": {
+            "maxLength": "Please enter up to 50 characters"
+          }
+        },
+        "transporterCode": {
+          "label": "Shipping Method",
+          "placeholder": "Please select",
+          "validation": {
+            "invalid": "The shipping method is invalid",
+            "required": "Shipping Method is required"
+          }
+        },
+        "siteName": {
+          "label": "Shipping Origin (Warehouse)"
+        },
+        "dateDesiredDelivery": {
+          "label": "Preferred Delivery Date",
+          "placeholder": "YYYY/MM/DD",
+          "validation": {
+            "maxLength": "Please enter up to 10 characters"
+          }
+        },
+        "deliveryTimeCode": {
+          "label": "Preferred Delivery Time Slot",
+          "placeholder": "Please select",
+          "validation": {
+            "maxLength": "Please enter up to 50 characters"
+          }
+        },
+        "delivSlipIssueMethodCode": {
+          "label": "Delivery Slip Setting",
+          "placeholder": "Please select",
+          "options": {
+            "electronic": "Electronic Delivery Slip",
+            "paper": "Paper Delivery Slip",
+            "none": "No Delivery Slip"
+          },
+          "validation": {
+            "invalid": "The delivery slip setting is invalid"
+          }
+        }
+      },
+      "deliverySlip": {
+        "title": "Delivery Slip",
+        "delivSlipIssueMethodCode": {
+          "label": "Delivery Slip Issuance Method",
+          "placeholder": "Please select"
+        }
+      },
+      "specialNotes": {
+        "title": "Special Notes",
+        "orderMemo": {
+          "label": "Buyer Memo",
+          "placeholder": "Please enter",
+          "validation": {
+            "maxLength": "Please enter up to 500 characters"
+          }
+        },
+        "shippingTagDescription": {
+          "label": "Shipping Label Notes",
+          "placeholder": "Please enter",
+          "validation": {
+            "maxLength": "Please enter up to 100 characters"
+          },
+          "description": {
+            "yamato": "Yamato Transport: enter wide characters within 22 characters",
+            "sagawa": "Sagawa Express: enter wide characters within 16 characters"
+          }
+        },
+        "orderOptionNo": {
+          "label": "Special Packaging",
+          "placeholder": "Please select",
+          "validation": {
+            "maxLength": "Please enter up to 100 characters"
+          }
+        }
+      }
+    },
+    "waitSection": {
+      "title": "Shipping On Hold",
+      "waitForConfirmReason": {
+        "label": "Shipping Hold Reason",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 500 characters"
+        }
+      }
+    },
+    "freeSection": {
+      "title": "Free Fields",
+      "headText10": {
+        "label": "Order Free Field 1",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 250 characters"
+        }
+      },
+      "headText11": {
+        "label": "Order Free Field 2",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 250 characters"
+        }
+      },
+      "headText12": {
+        "label": "Order Free Field 3",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 250 characters"
+        }
+      },
+      "headText13": {
+        "label": "Order Free Field 4",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 250 characters"
+        }
+      },
+      "headText14": {
+        "label": "Order Free Field 5",
+        "placeholder": "Please enter",
+        "validation": {
+          "maxLength": "Please enter up to 250 characters"
+        }
+      }
+    }
+  },
+  "toast": {
+    "delivSlipDownloading": "Downloading the delivery slip PDF...",
+    "delivSlipDownloadSuccess": "Downloaded the delivery slip PDF",
+    "delivSlipNotFound": "The corresponding delivery slip data could not be found",
+    "delivSlipDownloadError": "Failed to download the delivery slip PDF"
+  }
+}

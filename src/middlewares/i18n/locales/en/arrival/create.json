@@ -1,0 +1,134 @@
+{
+  "title": "Create Arrival Schedule",
+  "breadcrumb": "Create Arrival Schedule",
+  "form": {
+    "submit": "Save",
+    "success": "Arrival schedule created",
+    "error": {
+      "default": "Failed to create the arrival schedule. Please try again."
+    },
+    "apiError": {
+      "createFailed": "Failed to create the arrival schedule"
+    },
+    "basicInfo": {
+      "title": "Arrival Information",
+      "dateDelivPromise": {
+        "label": "Scheduled Arrival Date",
+        "placeholder": "YYYY/MM/DD",
+        "validation": {
+          "required": "Scheduled arrival date is required",
+          "future": "Please specify a scheduled arrival date of tomorrow or later"
+        }
+      },
+      "arrivalTransInvNo": {
+        "label": "Shipping Label Number",
+        "placeholder": "Please enter"
+      },
+      "arrivalTransporterTypeCode": {
+        "label": "Transport Type",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Transport type is required"
+        }
+      }
+    },
+    "items": {
+      "title": "Arrival Items",
+      "error": "Please check the item details",
+      "validation": {
+        "minItems": "Please add at least one item",
+        "cannotRemoveLastItem": "At least one item detail is required. The detail row cannot be deleted.",
+        "expirationOrShippingOrToggle": "For items that require expiration date control, enter either the expiration date or the shipping deadline, or turn on expiration date registration.",
+        "expirationAndToggleExclusive": "If you enter an expiration date, you cannot turn on `Expiration Date Registration`."
+      },
+      "item": "Item Detail",
+      "addItem": "Add Item",
+      "delete": "Delete",
+      "itemNo": {
+        "label": "Item Code",
+        "placeholder": "Enter code",
+        "validation": {
+          "required": "Item Code is required"
+        }
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "Please enter"
+      },
+      "qtyPOOrigin": {
+        "label": "Scheduled Arrival Quantity",
+        "placeholder": "Enter quantity",
+        "validation": {
+          "required": "Scheduled arrival quantity is required",
+          "positive": "Scheduled arrival quantity must be a positive value"
+        }
+      },
+      "lotNo": {
+        "label": "Lot No.",
+        "placeholder": "Please enter",
+        "validation": {
+          "required": "Lot No. is required"
+        }
+      },
+      "expirationInfo": {
+        "title": "Expiration Information"
+      },
+      "processingInstructions": {
+        "title": "Distribution Processing Instruction"
+      },
+      "dateExpiration": {
+        "label": "Expiration Date",
+        "placeholder": "YYYY/MM/DD",
+        "validation": {
+          "future": "Please specify an expiration date of tomorrow or later",
+          "requiredWithShipping": "If you enter an expiration date, also enter the shipping deadline"
+        }
+      },
+      "dateShippingDeadline": {
+        "label": "Shipping Deadline",
+        "placeholder": "YYYY/MM/DD",
+        "note": "After the registered date, the item becomes unavailable for shipment.",
+        "validation": {
+          "future": "Please specify a shipping deadline of tomorrow or later",
+          "requiredWithExpiration": "If you enter a shipping deadline, also enter the expiration date"
+        }
+      },
+      "enableMixedSorting": {
+        "label": "Mixed-load Sorting"
+      },
+      "enableBarcodeAttachment": {
+        "label": "Barcode Attachment"
+      },
+      "enableQuantityInspection": {
+        "label": "Quantity Check"
+      },
+      "enableBubbleWrap": {
+        "label": "Bubble Wrap (Air Cushion Packaging)"
+      },
+      "enableDoubleBubbleWrap": {
+        "label": "Double Bubble Wrap (Air Cushion Packaging)"
+      },
+      "enablePutInBag": {
+        "label": "Bagging"
+      },
+      "enableFlyerPrinting": {
+        "label": "Flyer Printing"
+      },
+      "enableAdvancePayment": {
+        "label": "Advance Payment"
+      },
+      "enableBtoBReturn": {
+        "label": "B2B Return"
+      },
+      "enableSpecialIncidentalWork": {
+        "label": "Special Additional Work"
+      },
+      "enableCheckExpirationDate": {
+        "label": "Expiration Date Registration"
+      },
+      "enableRegisterItemSize": {
+        "label": "Item Size Registration"
+      }
+    }
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "title": "New Data Import",
+  "breadcrumb": "New Data Import",
+  "tabs": {
+    "create": "Add New",
+    "history": "History"
+  },
+  "announcement": {
+    "title": "Notice of CSV Format Changes",
+    "description": "The order CSV format changed on April 1, 2025. Please download and use the new template."
+  },
+  "form": {
+    "file": {
+      "format": "Format",
+      "charset": "Character Encoding",
+      "label": "Order File",
+      "itemLabel": "Item File",
+      "placeholder": "Select file",
+      "button": "Browse",
+      "selected": "Selected: {{fileName}}"
+    },
+    "toImportSttings": "Import Settings",
+    "template": "Template",
+    "submitButton": "Upload",
+    "uploading": "Uploading..."
+  },
+  "result": {
+    "title": "Processing Result",
+    "success": {
+      "description": "Accepted {{count}} records.",
+      "orderNo": "Order Reception Number",
+      "button": "Import History"
+    },
+    "error": {
+      "description": "An issue occurred. Some data requires correction.",
+      "rowLabel": "{{rowNumber}}",
+      "header": {
+        "rowNumber": "Row Number",
+        "message": "Error Details"
+      }
+    },
+    "status": {
+      "error": "Errors occurred in {{count}} records."
+    }
+  },
+  "footer": {
+    "cancelButton": "Back to Order List"
+  },
+  "toast": {
+    "formatRequired": "Please select an import format.",
+    "formatLoadFailed": "Failed to retrieve import formats. Please try again later.",
+    "fileRequired": "Please select a CSV file.",
+    "uploadSuccess": "Upload completed. The processing result is now displayed.",
+    "uploadFailed": "Upload failed. Please wait a moment and try again.",
+    "templateDownloadFailed": "Failed to download the template. Please try again later."
+  }
+}

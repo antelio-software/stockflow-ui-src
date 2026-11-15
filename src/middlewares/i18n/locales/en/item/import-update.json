@@ -1,0 +1,68 @@
+{
+  "title": "Bulk Data Import Update",
+  "breadcrumb": "Bulk Data Import Update",
+  "tabs": {
+    "create": "Add New",
+    "update": "Bulk Update"
+  },
+  "announcement": {
+    "title": "Notice of CSV Format Changes",
+    "description": "The CSV format changed on April 1, 2025. Please download and use the new template."
+  },
+  "caution": {
+    "title": "Notes When Entering Item Dimensions",
+    "description": "Intentionally reducing item dimensions for improper purposes may be judged by the system as fraudulent behavior."
+  },
+  "form": {
+    "allItems": "All Item Data",
+    "file": {
+      "charset": "Character Encoding",
+      "label": "CSV File",
+      "placeholder": "Select file",
+      "button": "Browse",
+      "selected": "Selected: {{fileName}}"
+    },
+    "submitButton": "Upload",
+    "uploading": "Uploading..."
+  },
+  "result": {
+    "title": "Import Result",
+    "success": {
+      "description": "Successfully imported {{count}} records.",
+      "button": "Item List"
+    },
+    "error": {
+      "description": "An issue occurred. Some data needs to be corrected.",
+      "rowLabel": "{{rowNumber}}",
+      "header": {
+        "rowNumber": "Row Number",
+        "message": "Error Details"
+      },
+      "samples": [
+        {
+          "rowNumber": 2,
+          "message": "The logistics ID cannot be changed."
+        },
+        {
+          "rowNumber": 3,
+          "message": "Enter `0` or `1` for the overseas item flag. (`1` means the item is treated as an overseas item.)"
+        },
+        {
+          "rowNumber": 3,
+          "message": "The logistics ID cannot be changed."
+        }
+      ]
+    }
+  },
+  "toast": {
+    "fileRequired": "Please select a CSV file.",
+    "uploadSuccess": "Upload completed.",
+    "uploadFailed": "Upload failed. Please wait a moment and try again.",
+    "allItemsDownloading": "Downloading item data...",
+    "downloadFailed": "Failed to download. Please wait a moment and try again.",
+    "allItemsDownloaded": "All item data has been downloaded."
+  },
+  "footer": {
+    "cancelButton": "Item List"
+  }
+}

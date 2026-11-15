@@ -1,0 +1,70 @@
+{
+  "title": "Payment Method Settings",
+  "breadcrumb": "Payment Method Settings",
+  "tabs": {
+    "list": "Payment Method List",
+    "new": "Register Payment Method"
+  },
+  "table": {
+    "header": {
+      "shopId": "Shop ID",
+      "shop": "Shop",
+      "paymentMethodFrom": "Payment Method (Before Conversion)",
+      "paymentMethodTo": "Payment Method (After Conversion)"
+    },
+    "toolbar": {
+      "totalCount": "{{total}} items",
+      "create": "Create New"
+    },
+    "action": {
+      "delete": "Delete"
+    },
+    "confirmDialog": {
+      "title": "Are you sure you want to delete this?",
+      "message": "This action cannot be undone.\nDo you want to continue?",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "success": "Deleted",
+      "error": "Failed to delete"
+    }
+  },
+  "create": {
+    "actions": {
+      "back": "Cancel",
+      "submit": "Save"
+    },
+    "form": {
+      "shop": {
+        "label": "Shop",
+        "placeholder": "Please select"
+      },
+      "paymentMethodFrom": {
+        "label": "Payment Method (Before Conversion)",
+        "placeholder": "Please enter"
+      },
+      "paymentMethodTo": {
+        "label": "Payment Method (After Conversion)",
+        "placeholder": "Please select"
+      }
+    },
+    "validation": {
+      "shop": {
+        "required": "Please select shop"
+      },
+      "paymentMethodFrom": {
+        "required": "Enter the payment method before conversion",
+        "maxLength": "Enter the payment method before conversion within 100 characters"
+      },
+      "paymentMethodTo": {
+        "required": "Select the payment method after conversion"
+      }
+    },
+    "toast": {
+      "success": "Saved",
+      "failed": "Failed to Save"
+    }
+  },
+  "error": {
+    "loadFailed": "Failed to load data"
+  }
+}

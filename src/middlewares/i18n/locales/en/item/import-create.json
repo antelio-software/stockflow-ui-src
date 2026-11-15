@@ -1,0 +1,47 @@
+{
+  "title": "New Data Import",
+  "breadcrumb": "New Data Import",
+  "tabs": {
+    "create": "Add New",
+    "update": "Bulk Update"
+  },
+  "announcement": {
+    "title": "Notice of CSV Format Changes",
+    "description": "The CSV format changed on April 1, 2025. Please download and use the new template."
+  },
+  "form": {
+    "file": {
+      "charset": "Character Encoding",
+      "label": "CSV File",
+      "placeholder": "Select file",
+      "button": "Browse",
+      "selected": "Selected: {{fileName}}"
+    },
+    "template": "Template",
+    "submitButton": "Upload",
+    "uploading": "Uploading..."
+  },
+  "result": {
+    "title": "Import Result",
+    "success": {
+      "description": "Successfully imported {{count}} records.",
+      "button": "Item List"
+    },
+    "error": {
+      "description": "An issue occurred. Some data needs to be corrected.",
+      "rowLabel": "{{rowNumber}}",
+      "header": {
+        "rowNumber": "Row Number",
+        "message": "Error Details"
+      }
+    }
+  },
+  "footer": {
+    "cancelButton": "Item List"
+  },
+  "toast": {
+    "fileRequired": "Please select a CSV file.",
+    "uploadSuccess": "Upload completed. You can review the result from the import history.",
+    "uploadFailed": "Upload failed. Please wait a moment and try again."
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "title": "Inventory by Point in Time",
+  "breadcrumb": "Inventory by Point in Time",
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "dateTarget": {
+      "label": "Aggregation Date",
+      "placeholder": "YYYY/MM/DD",
+      "validation": {
+        "dialogTitle": "Specify Aggregation Date",
+        "future": "The aggregation date must be today or earlier.",
+        "tooOld": "The aggregation date must be within the past 180 days.",
+        "dialogClose": "OK"
+      }
+    },
+    "siteCode": {
+      "label": "Warehouse",
+      "placeholder": "Please select"
+    },
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter ID"
+    },
+    "itemName": {
+      "label": "Item Name",
+      "placeholder": "Enter item name"
+    },
+    "itemTypeCode": {
+      "label": "Item Type",
+      "placeholder": "Please select"
+    },
+    "showQtyZeroFlag": {
+      "label": "Out of Stock"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "header": {
+      "item": "Items",
+      "itemNo": "Item Code / Logistics ID",
+      "itemName": "Item Name",
+      "qtyStock": "Inventory",
+      "unitCostPrice": "Cost Price",
+      "amtStockTotal": "Inventory Amount",
+      "siteName": "Warehouse"
+    },
+    "labels": {
+      "itemNo": "Item Code",
+      "gtinCode": "Logistics ID"
+    },
+    "actions": {
+      "detail": "Item Details"
+    },
+    "toolbar": {
+      "summary": "Total {{total}} records / Inventory quantity {{quantity}} pcs",
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "fileName": "Inventory by Point in Time",
+        "success": "Point-in-time inventory CSV downloaded",
+        "error": "Failed to download the point-in-time inventory CSV",
+        "noFormat": "No export format has been configured",
+        "noDate": "Select an aggregation date"
+      }
+    }
+  }
+}

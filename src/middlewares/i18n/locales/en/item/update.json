@@ -1,0 +1,263 @@
+{
+  "title": "Edit Item",
+  "breadcrumb": "Edit Item",
+  "fetchError": "Failed to fetch item information.",
+  "form": {
+    "success": "Item updated",
+    "error": {
+      "title": "Failed to update the item",
+      "default": "Failed to update the item. Please try again."
+    },
+    "itemImageSection": {
+      "title": "Item Images",
+      "itemImage": {
+        "label": "Upload Image",
+        "buttonLabel": "Browse",
+        "placeholder": "Please select a file",
+        "description": {
+          "maxFileSize": "Maximum file size: 4MB, image format: JPG/PNG",
+          "recommendedSize": "Recommended size: 000x000px"
+        },
+        "validation": {
+          "maxSize": "Image files must be 4MB or smaller",
+          "fileExtension": "Only .JPG and .PNG image files are supported"
+        }
+      },
+      "salesPageURL": {
+        "label": "Image URL",
+        "placeholder": "Enter URL",
+        "description": "If the preview image is not displayed, the link may be broken",
+        "validation": {
+          "invalid": "Please enter a valid URL",
+          "fileExtension": "Only .JPG and .PNG image files are supported",
+          "maxLength": "Please enter up to 1000 characters"
+        },
+        "error": {
+          "noImage": "No image available"
+        }
+      }
+    },
+    "itemBaseInfoSection": {
+      "title": "Basic Information",
+      "itemTypeCode": {
+        "label": "Item Type"
+      },
+      "idManageFlag": {
+        "outsideLabel": "Lot-managed Item",
+        "label": "Target Item",
+        "description": "When registering an arrival schedule, Lot No. is required"
+      },
+      "caseShippingFlag": {
+        "outsideLabel": "Case-shipping Item",
+        "label": "Target Item",
+        "description": "Check this box if this item is shipped by case"
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "e.g. StockFlow Original T-Shirt [White]",
+        "description": "Please enter up to 300 characters",
+        "validation": {
+          "required": "Item Name is required",
+          "maxLength": "Please enter up to 300 characters"
+        }
+      },
+      "itemNo": {
+        "label": "Item Code",
+        "description": "Use alphanumeric characters only / up to 100 characters"
+      },
+      "gtinCode": {
+        "label": "Logistics ID",
+        "description": "Use narrow characters and enter a JAN (13 digits), UPC (12 digits), or FNSKU (10 alphanumeric characters)."
+      },
+      "itemGroupCode": {
+        "label": "Category",
+        "placeholder": "Please select"
+      }
+    },
+    "itemPriceInfoSection": {
+      "title": "Price Information",
+      "unitRetailPrice": {
+        "label": "Retail Price (Excl. Tax)",
+        "placeholder": "e.g. 4980",
+        "validation": {
+          "positive": "Please enter a positive retail price"
+        }
+      },
+      "unitCostPrice": {
+        "label": "Cost Price (Excl. Tax)",
+        "placeholder": "e.g. 3980",
+        "validation": {
+          "positive": "Please enter a positive cost price"
+        }
+      },
+      "supplierCode": {
+        "validation": {
+          "maxLength": "Please enter up to 20 characters"
+        }
+      },
+      "qtyPOPoint": {
+        "validation": {
+          "positive": "Reorder Point must be an integer greater than or equal to 1"
+        }
+      },
+      "qtyPOLot": {
+        "validation": {
+          "positive": "Order Lot must be an integer greater than or equal to 1"
+        }
+      },
+      "itemMemo": {
+        "validation": {
+          "maxLength": "Please enter up to 50 characters"
+        }
+      }
+    },
+    "itemTransportSection": {
+      "title": "Shipping Information",
+      "shippingTagContentsName": {
+        "label": "Shipping Label Text",
+        "placeholder": "Please enter",
+        "description": "Wide characters will be converted automatically / up to 50 characters",
+        "validation": {
+          "maxLength": "Please enter up to 50 characters"
+        }
+      },
+      "sizeH": {
+        "label": "Length",
+        "placeholder": "e.g. 20",
+        "validation": {
+          "positive": "Length must be a number greater than or equal to 0"
+        }
+      },
+      "sizeW": {
+        "label": "Width",
+        "placeholder": "e.g. 2.5",
+        "validation": {
+          "positive": "Width must be a number greater than or equal to 0"
+        }
+      },
+      "sizeD": {
+        "label": "Height",
+        "placeholder": "e.g. 500",
+        "validation": {
+          "positive": "Height must be a number greater than or equal to 0"
+        }
+      },
+      "itemMemo": {
+        "label": "Notes",
+        "placeholder": "Please enter",
+        "description": "Please enter up to 50 characters"
+      }
+    },
+    "itemForeignShipSection": {
+      "title": "Overseas Shipping",
+      "hSCode": {
+        "label": "HS Code",
+        "placeholder": "Enter code",
+        "validation": {
+          "required": "HS code is required",
+          "maxLength": "Please enter up to 30 characters",
+          "numeric": "Only numbers are allowed"
+        }
+      },
+      "originCountryCode": {
+        "label": "Country of Origin",
+        "placeholder": "Please select",
+        "searchEmptyMessage": "No matches found",
+        "validation": {
+          "required": "Country of origin is required",
+          "maxLength": "Please enter up to 3 characters"
+        }
+      },
+      "productHSDescription1": {
+        "label": "Primary Category",
+        "placeholder": "e.g. Underwear",
+        "validation": {
+          "required": "Primary Category is required",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      },
+      "productHSDescription2": {
+        "label": "Secondary Category (Hazardous 여부)",
+        "placeholder": "e.g. Skin care oil(non-hazardous)",
+        "validation": {
+          "required": "Secondary Category is required",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      }
+    },
+    "itemExpirationSection": {
+      "title": "Expiration Date",
+      "daysBeforeShippingDeadline": {
+        "label": "Shipping Deadline Setting Days",
+        "placeholder": "Please enter",
+        "validation": {
+          "required": "Shipping deadline setting days is required",
+          "positive": "Shipping deadline setting days must be an integer greater than or equal to 1",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      }
+    },
+    "itemSetSection": {
+      "title": "Set Items",
+      "itemNo": {
+        "label": "Item Code",
+        "placeholder": "Select an item code",
+        "emptyMessage": "No matching item was found",
+        "validation": {
+          "required": "Item Code is required"
+        }
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "Select an item name",
+        "emptyMessage": "No matching item was found",
+        "validation": {
+          "required": "Item Name is required"
+        }
+      },
+      "quantity": {
+        "label": "Component Quantity",
+        "placeholder": "1",
+        "validation": {
+          "required": "Component quantity is required",
+          "positive": "Component quantity must be an integer greater than or equal to 1"
+        }
+      },
+      "validation": {
+        "minItems": "A set item must contain at least one item",
+        "invalidItem": "Enter a valid item code/item name. Note: set items cannot be selected",
+        "duplicateItem": "This item has already been entered. Combine identical items into a single component."
+      },
+      "addButton": "Add Item",
+      "deleteButton": "Delete"
+    },
+    "cancelButton": "Cancel",
+    "submitButton": "Save",
+    "deleteButton": "Delete"
+  },
+  "summary": {
+    "label": {
+      "itemNo": "Item Code",
+      "gtinCode": "Logistics ID",
+      "itemGroupCode": "Category",
+      "size": "Size"
+    },
+    "error": {
+      "itemNo": "Item name is not set"
+    }
+  },
+  "deleteConfirmDialog": {
+    "title": "Are you sure you want to delete this?",
+    "message": "This action cannot be undone. Do you want to continue?",
+    "cancelButton": "Cancel",
+    "confirmButton": "Delete",
+    "successMessage": "Deleted",
+    "errorMessage": "Failed to delete. Please try again."
+  },
+  "sizeChangeWarningDialog": {
+    "title": "Are you sure you want to change the item dimensions?",
+    "message": "The dimensions will be changed to a value smaller than the original setting. Do you want to continue?",
+    "cancelButton": "Cancel",
+    "continueButton": "Continue"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "title": "COD Statement List",
+  "breadcrumb": "COD Statement List",
+  "itemsCount": "{{count}} items",
+  "toast": {
+    "downloading": "Downloading the settlement statement PDF..."
+  },
+  "table": {
+    "header": {
+      "targetMonth": "Target Month",
+      "issueDate": "Issue Date",
+      "scheduledPaymentDate": "Scheduled Payment Date",
+      "totalPaymentAmount": "Total Payment Amount",
+      "codAmount": "Cash on Delivery Amount",
+      "codFee": "Cash on Delivery Fee",
+      "administrativeFee": "Administrative Fee",
+      "status": "Status"
+    },
+    "status": {
+      "issued": "Issued"
+    },
+    "action": {
+      "detail": "Details",
+      "download": "Download Settlement Statement"
+    }
+  }
+}

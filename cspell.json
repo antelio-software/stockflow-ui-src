@@ -1,0 +1,9 @@
+{
+  "version": "0.2",
+  "ignorePaths": ["**/node_modules/**", "**/package-lock.json", "**/package.json"],
+  "dictionaryDefinitions": [],
+  "dictionaries": [],
+  "words": ["acme", "stockflow", "languagedetector"],
+  "ignoreWords": [],
+  "import": []
+}

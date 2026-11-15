@@ -1,0 +1,4 @@
+ecItemNo,itemNo,syncStockFlag
+EC-001,SKU-001,true
+EC-002,SKU-002,true
+EC-003,SKU-003,true

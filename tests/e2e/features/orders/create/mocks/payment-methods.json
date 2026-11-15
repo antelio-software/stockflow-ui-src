@@ -1,0 +1,10 @@
+[
+  {
+    "code": "CR",
+    "name": "Credit Card"
+  },
+  {
+    "code": "COD",
+    "name": "Cash on Delivery"
+  }
+]

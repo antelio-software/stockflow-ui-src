@@ -1,0 +1,105 @@
+{
+  "title": "Details",
+  "breadcrumb": "Details",
+  "operationFeeB2CTitle": "Operation Fee",
+  "operationFeeB2BTitle": "Operation Fee",
+  "storageFeeTitle": "Storage Fee",
+  "inboundFeeTitle": "Inbound Fee",
+  "optionFeeTitle": "Option Fee",
+  "returnFeeTitle": "Return Fee",
+  "otherFeeTitle": "Other Fee",
+  "back": "Back",
+  "export": "Export",
+  "operationFee": {
+    "title": "Operation Fee",
+    "itemsCount": "items",
+    "totalQuantity": "Total Quantity",
+    "quantityUnit": "units"
+  },
+  "storageFee": {
+    "itemsCount": "items",
+    "totalQuantity": "Total Quantity",
+    "quantityUnit": "units",
+    "firstOfMonthStock": "Opening Inventory",
+    "storageCalculationDays": "Storage Calculation Days: {{count}}"
+  },
+  "transporterOthers": {
+    "keyword": "Other",
+    "displayName": "(Other)"
+  },
+  "inboundFee": {
+    "itemsCount": "items"
+  },
+  "optionFee": {
+    "itemsCount": "items"
+  },
+  "returnFee": {
+    "itemsCount": "items"
+  },
+  "otherFee": {
+    "itemsCount": "items"
+  },
+  "costItems": {
+    "quantityInspectionFee": "Quantity Check",
+    "mixedSortingFee": "Mixed-load Sorting",
+    "barcodeAttachmentFee": "Barcode Attachment",
+    "putInBagFee": "Bagging",
+    "flyerPrintingFee": "Flyer Printing",
+    "bubbleWrapFee": "Bubble Wrap",
+    "doubleBubbleWrapFee": "Double Bubble Wrap",
+    "bToBReturnFee": "B2B Return",
+    "specialIncidentalWorkFee": "Fragile Handling",
+    "checkExpirationDateFee": "Expiration Date",
+    "registerItemSizeFee": "Size Measurement"
+  },
+  "table": {
+    "date": "Date",
+    "dateShip": "Posting Date",
+    "dateOrder": "Slip Date",
+    "dateStock": "Date",
+    "dateDelivFinish": "Date",
+    "shipID": "Shipping Control Number",
+    "transporterName": "Shipping Method",
+    "cartonSize": "Size",
+    "qtyOrder": "Quantity",
+    "qtyInclude": "Bundled Quantity",
+    "qtyPO": "Quantity",
+    "qtyStock": "Inventory Units",
+    "qtyFlyer": "Stored Sheet Count (Flyers)",
+    "qtyMaterialBig": "Stored Sheet Count (Materials)",
+    "billingUnitPrice": "Billing Unit Price",
+    "additionalFee": "Additional Fee",
+    "amtIncludeFee": "Bundling Fee",
+    "amtCharge": "Invoice Amount",
+    "amtDelivFee": "Delivery Fee",
+    "amtOperationFee": "Operation Fee",
+    "amtInboundFee": "Invoice Amount",
+    "itemNo": "Item Code",
+    "productCode": "Item Code",
+    "target": "Target Name (Code / Name)",
+    "productSize": "Item Size",
+    "costItem": "Fee Field",
+    "quantity": "Quantity",
+    "unitPrice": "Unit Price",
+    "totalBillingAmount": "Invoice Amount",
+    "returnManagementNumber": "Return Management Number",
+    "name": "Name",
+    "returnReason": "Return Reason",
+    "departureArrival": "Departure / Arrival",
+    "cashOnDeliveryWaybillNumber": "Collect Shipment Tracking Number",
+    "cashOnDeliveryFee": "Collect Shipping Fee",
+    "returnHandlingFee": "Return Handling Fee",
+    "accountTitle": "Account Title",
+    "tableClassification": "Table Category",
+    "content": "Description",
+    "taxClassification": "Tax Category",
+    "storageStockCount": "Stored Stock",
+    "amtItemCharge": "Billed Amount (Item)",
+    "amtFlyerCharge": "Billed Amount (Flyer)",
+    "amtMaterialCharge": "Billed Amount (Material)",
+    "amtStorage": "Invoice Amount"
+  },
+  "error": {
+    "loadFailed": "Failed to load the details"
+  }
+}

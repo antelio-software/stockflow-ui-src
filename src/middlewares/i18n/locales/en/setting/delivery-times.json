@@ -1,0 +1,78 @@
+{
+  "title": "Delivery Time Settings",
+  "breadcrumb": "Delivery Time Settings",
+  "tabs": {
+    "list": "Delivery Time List",
+    "new": "Register Delivery Time"
+  },
+  "table": {
+    "header": {
+      "shopId": "Shop ID",
+      "shop": "Shop",
+      "transporter": "Shipping Method",
+      "deliveryTimeFrom": "Delivery Time (Before Conversion)",
+      "deliveryTimeTo": "Delivery Time (After Conversion)"
+    },
+    "toolbar": {
+      "totalCount": "{{total}} items",
+      "create": "Create New"
+    },
+    "action": {
+      "delete": "Delete"
+    },
+    "confirmDialog": {
+      "title": "Are you sure you want to delete this?",
+      "message": "This action cannot be undone.\nDo you want to continue?",
+      "confirm": "Delete",
+      "cancel": "Cancel",
+      "success": "Deleted",
+      "error": "Failed to delete"
+    }
+  },
+  "error": {
+    "loadFailed": "Failed to load data"
+  },
+  "create": {
+    "actions": {
+      "back": "Cancel",
+      "submit": "Save"
+    },
+    "form": {
+      "shop": {
+        "label": "Shop",
+        "placeholder": "Please select"
+      },
+      "transporter": {
+        "label": "Shipping Method",
+        "placeholder": "Please select"
+      },
+      "deliveryTimeFrom": {
+        "label": "Delivery Time (Before Conversion)",
+        "placeholder": "Please enter"
+      },
+      "deliveryTimeTo": {
+        "label": "Delivery Time (After Conversion)",
+        "placeholder": "Please select"
+      }
+    },
+    "validation": {
+      "shop": {
+        "required": "Please select shop"
+      },
+      "transporter": {
+        "required": "Please select a shipping method"
+      },
+      "deliveryTimeFrom": {
+        "required": "Enter the delivery time before conversion",
+        "maxLength": "Enter the delivery time before conversion within 100 characters"
+      },
+      "deliveryTimeTo": {
+        "required": "Select the delivery time after conversion"
+      }
+    },
+    "toast": {
+      "success": "Saved",
+      "failed": "Failed to Save"
+    }
+  }
+}

@@ -1,0 +1,268 @@
+{
+  "title": "Create Item",
+  "breadcrumb": "Create Item",
+  "form": {
+    "success": "Item has been created",
+    "error": {
+      "title": "Failed to create item",
+      "default": "Failed to create the item. Please try again."
+    },
+    "itemImageSection": {
+      "title": "Item Images",
+      "itemImage": {
+        "label": "Upload Image",
+        "buttonLabel": "Browse",
+        "placeholder": "Please select a file",
+        "description": {
+          "maxFileSize": "Maximum file size: 4MB, image format: JPG/PNG",
+          "recommendedSize": "Recommended size: 000x000px"
+        },
+        "validation": {
+          "maxSize": "Image files must be 4MB or smaller",
+          "fileExtension": "Only .JPG and .PNG image files are supported",
+          "fileType": "Only .JPG and .PNG image files are supported"
+        }
+      },
+      "salesPageURL": {
+        "label": "Image URL",
+        "placeholder": "Enter URL",
+        "description": "If the preview image is not displayed, the link may be broken",
+        "validation": {
+          "invalid": "Please enter a valid URL",
+          "fileExtension": "Only .JPG and .PNG image files are supported",
+          "maxLength": "Please enter up to 1000 characters"
+        },
+        "error": {
+          "noImage": "No image available"
+        }
+      }
+    },
+    "itemBaseInfoSection": {
+      "title": "Basic Information",
+      "itemTypeCode": {
+        "label": "Item Type",
+        "placeholder": "Select an item type"
+      },
+      "idManageFlag": {
+        "outsideLabel": "Lot-managed Item",
+        "label": "Target Item",
+        "description": "When registering an arrival schedule, Lot No. is required"
+      },
+      "caseShippingFlag": {
+        "outsideLabel": "Case-shipping Item",
+        "label": "Target Item",
+        "description": "Check this box if this item is shipped by case"
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "e.g. StockFlow Original T-Shirt [White]",
+        "description": "Please enter up to 300 characters",
+        "validation": {
+          "required": "Item Name is required",
+          "maxLength": "Please enter up to 300 characters"
+        }
+      },
+      "itemNo": {
+        "label": "Item Code",
+        "placeholder": "Enter item code",
+        "description": "Use alphanumeric characters, hyphens, and underscores / up to 100 characters",
+        "validation": {
+          "required": "Item Code is required",
+          "maxLength": "Please enter up to 100 characters",
+          "alphanumeric": "Use narrow alphanumeric characters, hyphens, and underscores"
+        }
+      },
+      "gtinCode": {
+        "label": "Logistics ID",
+        "placeholder": "Enter logistics ID",
+        "description": "Use narrow characters / enter a JAN (13 digits), UPC (12 digits), or FNSKU (10 alphanumeric characters).\nIf no JAN code is registered or the field is left blank, a logistics ID (STOCKFLOW-specific 13-digit code) is assigned automatically.",
+        "validation": {
+          "maxLength": "Please enter up to 20 characters"
+        }
+      },
+      "itemGroupCode": {
+        "label": "Category",
+        "placeholder": "Please select"
+      }
+    },
+    "itemPriceInfoSection": {
+      "title": "Price Information",
+      "unitRetailPrice": {
+        "label": "Retail Price (Excl. Tax)",
+        "placeholder": "e.g. 4980",
+        "validation": {
+          "positive": "Please enter a positive retail price"
+        }
+      },
+      "unitCostPrice": {
+        "label": "Cost Price (Excl. Tax)",
+        "placeholder": "e.g. 3980",
+        "validation": {
+          "positive": "Please enter a positive cost price"
+        }
+      },
+      "supplierCode": {
+        "validation": {
+          "maxLength": "Please enter up to 20 characters"
+        }
+      },
+      "itemMemo": {
+        "validation": {
+          "maxLength": "Please enter up to 50 characters"
+        }
+      }
+    },
+    "itemTransportSection": {
+      "title": "Shipping Information",
+      "shippingTagContentsName": {
+        "label": "Shipping Label Text",
+        "placeholder": "Please enter",
+        "description": "Wide characters will be converted automatically / up to 50 characters",
+        "validation": {
+          "required": "Shipping label text is required",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      },
+      "sizeH": {
+        "label": "Length",
+        "placeholder": "e.g. 20",
+        "validation": {
+          "positive": "Length must be a number greater than or equal to 0"
+        }
+      },
+      "sizeW": {
+        "label": "Width",
+        "placeholder": "e.g. 2.5",
+        "validation": {
+          "positive": "Width must be a number greater than or equal to 0"
+        }
+      },
+      "sizeD": {
+        "label": "Height",
+        "placeholder": "e.g. 500",
+        "validation": {
+          "positive": "Height must be a number greater than or equal to 0"
+        }
+      },
+      "itemMemo": {
+        "label": "Notes",
+        "placeholder": "Please enter",
+        "description": "Please enter up to 50 characters"
+      }
+    },
+    "itemOrderSupplierSection": {
+      "title": "Supplier / Ordering",
+      "supplierCode": {
+        "label": "Supplier Name",
+        "placeholder": "Please select",
+        "validation": {
+          "required": "Supplier Name is required",
+          "maxLength": "Please enter up to 20 characters"
+        }
+      },
+      "qtyPOPoint": {
+        "label": "Reorder Point",
+        "placeholder": "e.g. 10",
+        "validation": {
+          "required": "Reorder Point is required",
+          "positive": "Reorder Point must be an integer greater than or equal to 1",
+          "integer": "Enter the reorder point as an integer"
+        }
+      },
+      "qtyPOLot": {
+        "label": "Order Lot",
+        "placeholder": "e.g. 1",
+        "validation": {
+          "required": "Order Lot is required",
+          "positive": "Order Lot must be an integer greater than or equal to 1",
+          "integer": "Enter the order lot as an integer"
+        }
+      }
+    },
+    "itemExpirationSection": {
+      "title": "Expiration Date",
+      "daysBeforeShippingDeadline": {
+        "label": "Shipping Deadline Setting Days",
+        "placeholder": "Please enter",
+        "validation": {
+          "required": "Shipping deadline setting days is required",
+          "positive": "Shipping deadline setting days must be an integer greater than or equal to 1",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      }
+    },
+    "itemForeignShipSection": {
+      "title": "Overseas Shipping",
+      "hSCode": {
+        "label": "HS Code",
+        "placeholder": "Enter code",
+        "validation": {
+          "required": "HS code is required",
+          "maxLength": "Please enter up to 30 characters",
+          "numeric": "Only numbers are allowed"
+        }
+      },
+      "originCountryCode": {
+        "label": "Country of Origin",
+        "placeholder": "Please select",
+        "searchEmptyMessage": "No matches found",
+        "validation": {
+          "required": "Country of origin is required",
+          "maxLength": "Please enter up to 3 characters"
+        }
+      },
+      "productHSDescription1": {
+        "label": "Primary Category",
+        "placeholder": "e.g. Underwear",
+        "validation": {
+          "required": "Primary Category is required",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      },
+      "productHSDescription2": {
+        "label": "Secondary Category (Hazardous 여부)",
+        "placeholder": "e.g. Skin care oil(non-hazardous)",
+        "validation": {
+          "required": "Secondary Category is required",
+          "maxLength": "Please enter up to 50 characters"
+        }
+      }
+    },
+    "itemSetSection": {
+      "title": "Set Items",
+      "itemNo": {
+        "label": "Item Code",
+        "placeholder": "Select an item code",
+        "emptyMessage": "No matching item was found",
+        "validation": {
+          "required": "Item Code is required"
+        }
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "Select an item name",
+        "emptyMessage": "No matching item was found",
+        "validation": {
+          "required": "Item Name is required"
+        }
+      },
+      "quantity": {
+        "label": "Component Quantity",
+        "placeholder": "1",
+        "validation": {
+          "required": "Component quantity is required",
+          "positive": "Component quantity must be an integer greater than or equal to 1"
+        }
+      },
+      "validation": {
+        "minItems": "A set item must contain at least one item",
+        "invalidItem": "Enter a valid item code/item name. Note: set items cannot be selected",
+        "duplicateItem": "This item has already been entered. Combine identical items into a single component."
+      },
+      "addButton": "Add Item",
+      "deleteButton": "Delete"
+    },
+    "cancelButton": "Cancel",
+    "submitButton": "Save"
+  }
+}

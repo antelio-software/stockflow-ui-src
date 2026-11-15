@@ -1,0 +1,126 @@
+{
+  "title": "Account Settings",
+  "breadcrumb": "Account Settings",
+  "error": {
+    "loadFailed": "Failed to retrieve profile information"
+  },
+  "tabs": {
+    "accountSwitching": "Switch Account",
+    "accountInfo": "Account Information",
+    "featureSettings": "Feature Settings"
+  },
+  "form": {
+    "accountSwitching": {
+      "title": "Switch Account",
+      "currentAccount": {
+        "label": "Current Account"
+      },
+      "emptyMessage": "No matching accounts were found",
+      "successMessage": "Switched accounts",
+      "error": {
+        "noCompany": "Please select the account to switch to"
+      },
+      "button": {
+        "label": "Switch"
+      }
+    },
+    "companyInfo": {
+      "title": "Company Information"
+    },
+    "accountInfo": {
+      "title": "Account Information"
+    },
+    "featureSettings": {
+      "title": "Feature Settings",
+      "description": "When enabled, various optional features become available.",
+      "deliveryManagement": {
+        "title": "Delivery Management",
+        "description": "The `Delivery Management` feature lets you register shipping destinations mainly for B2B operations. Enabling `Delivery Management` also automatically enables `Delivery Destination Settings`."
+      }
+    },
+    "companyName": {
+      "label": "Company Name",
+      "placeholder": "Please enter the company name",
+      "validation": {
+        "required": "Company Name is required",
+        "maxLength": "Please enter company name within 100 characters"
+      }
+    },
+    "companyCode": {
+      "label": "Company Code",
+      "description": "The company code cannot be changed"
+    },
+    "companyNamePhonetic": {
+      "label": "Company Name (Phonetic)",
+      "placeholder": "Enter the company name in phonetic",
+      "validation": {
+        "required": "Company name (phonetic) is required",
+        "maxLength": "Enter the company name (phonetic) within 100 characters",
+        "phonetic": "Enter the company name (phonetic) using letters, numbers, spaces, hyphens and apostrophes only",
+        "notBlank": "Company name (phonetic) cannot be blank"
+      }
+    },
+    "billingName": {
+      "label": "Invoice Addressee",
+      "placeholder": "Enter the invoice addressee",
+      "validation": {
+        "required": "Invoice addressee is required",
+        "maxLength": "Enter the invoice addressee within 100 characters"
+      }
+    },
+    "postalCode": {
+      "label": "Postal Code",
+      "placeholder": "Please enter the postal code",
+      "validation": {
+        "required": "Postal Code is required",
+        "maxLengthNumeric": "Enter the postal code using up to 7 digits"
+      }
+    },
+    "prefecture": {
+      "label": "Prefecture",
+      "placeholder": "Please select a prefecture",
+      "validation": {
+        "required": "Prefecture is required"
+      }
+    },
+    "address1": {
+      "label": "Address 1",
+      "placeholder": "Please enter address 1",
+      "validation": {
+        "required": "Address 1 is required",
+        "maxLength": "Please enter address 1 within 100 characters"
+      }
+    },
+    "address2": {
+      "label": "Address 2",
+      "placeholder": "Please enter address 2",
+      "validation": {
+        "maxLength": "Please enter address 2 within 100 characters"
+      }
+    },
+    "phoneNumber": {
+      "label": "Phone Number",
+      "placeholder": "Please enter the phone number",
+      "validation": {
+        "required": "Phone Number is required",
+        "invalid": "Enter the phone number using only numbers and hyphens"
+      }
+    },
+    "email": {
+      "label": "Email Address",
+      "placeholder": "Please enter email address",
+      "validation": {
+        "required": "Email address is required",
+        "invalid": "Please enter a valid email address"
+      }
+    },
+    "currentPassword": {
+      "label": "Current Password",
+      "placeholder": "Enter the current password"
+    },
+    "submitButton": "Save",
+    "successMessage": "Saved",
+    "errorMessage": "Failed to save",
+    "noChanges": "There are no changes"
+  }
+}

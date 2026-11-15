@@ -1,0 +1,19 @@
+{
+  "items": [
+    {
+      "itemNo": "SKU-001",
+      "itemName": "Existing Item A",
+      "itemTypeCode": "ITEM",
+      "salesPageURL": "https://placehold.co/100x100",
+      "unitRetailPrice": 1000
+    },
+    {
+      "itemNo": "SKU-002",
+      "itemName": "Existing Item B",
+      "itemTypeCode": "SET",
+      "salesPageURL": "https://placehold.co/100x100",
+      "unitRetailPrice": 1200
+    }
+  ],
+  "totalCount": 2
+}

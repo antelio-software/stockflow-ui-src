@@ -1,0 +1,203 @@
+{
+  "title": "Create Delivery Instruction",
+  "breadcrumb": "Create Delivery Instruction",
+  "sections": {
+    "basicInfo": {
+      "tab": "Delivery Information",
+      "title": "Delivery Information",
+      "dateOrder": {
+        "label": "Order Date",
+        "placeholder": "YYYY/MM/DD"
+      },
+      "shop": {
+        "label": "Shop",
+        "placeholder": "Please select a shop"
+      }
+    },
+    "items": {
+      "tab": "Delivery Items",
+      "title": "Delivery Items",
+      "itemLabel": "Item Detail {{index}}",
+      "itemCode": {
+        "label": "Item Code",
+        "placeholder": "Enter code"
+      },
+      "gtinCode": {
+        "label": "Logistics ID",
+        "placeholder": "Enter logistics ID"
+      },
+      "itemName": {
+        "label": "Item Name",
+        "placeholder": "Please enter"
+      },
+      "unitPrice": {
+        "label": "Unit Price",
+        "placeholder": "e.g. 4980"
+      },
+      "qty": {
+        "label": "Quantity",
+        "placeholder": "e.g. 50"
+      },
+      "qtySiteAllocate": {
+        "label": "Allocated Quantity"
+      },
+      "subTotal": {
+        "label": "Subtotal"
+      },
+      "addItem": "Add Item",
+      "remove": "Delete",
+      "error": "Please check the item details"
+    },
+    "customer": {
+      "tab": "Delivery Destination Information",
+      "title": "Delivery Destination Information",
+      "description": "Business partner information must be registered in Delivery Destination Settings in advance",
+      "customerCode": {
+        "label": "Delivery Destination",
+        "placeholder": "Please select a delivery destination"
+      },
+      "name": {
+        "label": "Name",
+        "placeholder": "Please enter"
+      },
+      "namePhonetic": {
+        "label": "Name (Phonetic)",
+        "placeholder": "Please enter"
+      },
+      "zipCode": {
+        "label": "Postal Code",
+        "placeholder": "Please enter"
+      },
+      "prefecture": {
+        "label": "Prefecture",
+        "placeholder": "Please select"
+      },
+      "address1": {
+        "label": "Address 1",
+        "placeholder": "Please enter"
+      },
+      "address2": {
+        "label": "Address 2",
+        "placeholder": "Please enter"
+      },
+      "address3": {
+        "label": "Address 3",
+        "placeholder": "Please enter"
+      },
+      "phone": {
+        "label": "Phone Number",
+        "placeholder": "Please enter"
+      },
+      "email": {
+        "label": "Email Address",
+        "placeholder": "Please enter"
+      }
+    },
+    "shipping": {
+      "tab": "Shipping Information",
+      "title": "Shipping Information",
+      "specialNotes": {
+        "title": "Special Notes"
+      },
+      "transporter": {
+        "label": "Shipping Method",
+        "placeholder": "Please select"
+      },
+      "desiredDate": {
+        "label": "Preferred Delivery Date",
+        "placeholder": "YYYY/MM/DD"
+      },
+      "desiredTime": {
+        "label": "Preferred Delivery Time Slot",
+        "placeholder": "Please select"
+      },
+      "delivSlipIssueMethodCode": {
+        "label": "Delivery Slip Setting",
+        "placeholder": "Please select",
+        "options": {
+          "electronic": "Electronic Delivery Slip",
+          "paper": "Paper Delivery Slip",
+          "none": "No Delivery Slip"
+        }
+      },
+      "deliverySlip": {
+        "title": "Delivery Slip",
+        "delivSlipIssueMethodCode": {
+          "label": "Delivery Slip Issuance Method",
+          "placeholder": "Please select"
+        }
+      },
+      "paymentMethod": {
+        "label": "Payment Method",
+        "placeholder": "Please select"
+      },
+      "tagDescription": {
+        "label": "Shipping Label Notes",
+        "placeholder": "Please enter"
+      },
+      "packingOption": {
+        "label": "Special Packaging",
+        "placeholder": "Please select"
+      }
+    }
+  },
+  "form": {
+    "submit": "Save",
+    "success": "Saved",
+    "error": {
+      "default": "Failed to create the delivery instruction"
+    }
+  },
+  "validation": {
+    "dateOrder": {
+      "required": "Please enter order date"
+    },
+    "custShopCode": {
+      "required": "Please select shop"
+    },
+    "ecOrderItems": {
+      "min": "Please enter at least one item detail"
+    },
+    "ecCustomerCode": {
+      "required": "Please select a delivery destination"
+    },
+    "shippingName": {
+      "required": "Please enter the name"
+    },
+    "shippingZipCode": {
+      "required": "Please enter the postal code"
+    },
+    "shippingPrefName": {
+      "required": "Please select a prefecture"
+    },
+    "shippingAddress1": {
+      "required": "Please enter address 1"
+    },
+    "shippingPhone": {
+      "required": "Please enter the phone number"
+    },
+    "shippingEMail": {
+      "email": "The email address format is invalid"
+    },
+    "transporterCode": {
+      "required": "Please select a shipping method"
+    },
+    "delivSlipIssueMethodCode": {
+      "required": "Please select a delivery slip setting",
+      "invalid": "The delivery slip setting is invalid"
+    },
+    "item": {
+      "ecItemNo": {
+        "required": "Please enter item code",
+        "duplicate": "This item has already been entered. Please combine the same item into one detail line."
+      },
+      "qtyOrder": {
+        "required": "Please enter quantity",
+        "positive": "Enter a quantity of 1 or more"
+      },
+      "unitPrice": {
+        "numeric": "Unit price must be a number"
+      }
+    }
+  }
+}

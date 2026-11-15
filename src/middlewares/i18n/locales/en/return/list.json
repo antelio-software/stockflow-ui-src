@@ -1,0 +1,73 @@
+{
+  "title": "Return List",
+  "breadcrumb": "Return List",
+  "searchForm": {
+    "title": "Filter",
+    "returnNo": {
+      "label": "Return Management Number",
+      "placeholder": "Enter code"
+    },
+    "orderNo": {
+      "label": "Order Number",
+      "placeholder": "Enter code"
+    },
+    "cashOnDeliveryTransInvNo": {
+      "label": "Collect Shipment Tracking Number",
+      "placeholder": "Enter code"
+    },
+    "returnReason": {
+      "label": "Return Reason",
+      "placeholder": "Please enter"
+    },
+    "dateReturnFrom": {
+      "label": "Processed Date (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateReturnTo": {
+      "label": "Processed Date (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "header": {
+      "returnNo": "Return Management Number",
+      "orderNo": "Order Number",
+      "dateReturn": "Return Processed Date",
+      "returnReason": "Return Reason",
+      "cashOnDeliveryTransInvNo": "Collect Shipment Tracking Number",
+      "transPaymentMethodCode": "Departure / Arrival",
+      "cashOnDeliveryCharge": "Collect Shipping Fee",
+      "orderer": "Delivery Destination"
+    },
+    "toolbar": {
+      "totalCount": "{{total}} items / Total quantity {{quantity}} pcs",
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "fileName": "Return List",
+        "success": "Export completed",
+        "error": "Export failed. Please try again."
+      }
+    },
+    "status": {
+      "480": "Waiting for Return Confirmation",
+      "600": "Return Confirmed",
+      "unknown": "Unknown Status"
+    },
+    "transPaymentMethodCode": {
+      "10": "Prepaid",
+      "50": "Cash on Delivery",
+      "unknown": "Not Set"
+    },
+    "items": {
+      "empty": "No item information",
+      "more": "{{count}} more"
+    },
+    "orderer": {
+      "zip": "Postal {{zip}}",
+      "empty": "No address information"
+    },
+    "fetchError": "Failed to fetch the return list. Please wait a moment and try again."
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Arrived List",
+  "breadcrumb": "Arrived List",
+  "detail": {
+    "title": "Arrival Details",
+    "basicInfo": {
+      "itemPONo": "Arrival ID",
+      "dateDelivFinish": "Actual Arrival Date"
+    },
+    "itemSection": {
+      "title": "Arrival Items",
+      "itemNo": "Item Code",
+      "itemName": "Item Name",
+      "qtyPO": "Actual Arrival Quantity",
+      "qtyPOOrigin": "Scheduled Arrival Quantity",
+      "lotNo": "Lot No.",
+      "packingID": "Packing ID",
+      "siteName": "Delivery Destination"
+    }
+  },
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "itemPONo": {
+      "label": "Arrival ID",
+      "placeholder": "Please enter"
+    },
+    "dateDelivFinishFrom": {
+      "label": "Actual Arrival Date (From)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "dateDelivFinishTo": {
+      "label": "Actual Arrival Date (To)",
+      "placeholder": "YYYY/MM/DD"
+    },
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter code"
+    },
+    "itemName": {
+      "label": "Item Name",
+      "placeholder": "Enter item name"
+    },
+    "packingID": {
+      "label": "Packing ID",
+      "placeholder": "Enter the packing ID"
+    },
+    "showCancelPOFlag": {
+      "label": "Include canceled data"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "header": {
+      "itemPONo": "Arrival ID",
+      "dateDelivFinish": "Actual Arrival Date",
+      "lotNo": "Lot No.",
+      "item": "Items",
+      "itemNoGtinCode": "Item Code / Logistics ID",
+      "itemName": "Item Name",
+      "qty": "Actual / Scheduled Quantity",
+      "packingID": "Packing ID",
+      "siteName": "Delivery Destination"
+    },
+    "status": {
+      "arrived": "Arrived",
+      "quantityDifference": "Quantity Difference",
+      "cancelled": "Canceled"
+    },
+    "unit": "pcs",
+    "toolbar": {
+      "summary": "{{count}} items, total actual quantity {{quantity}} pcs",
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "success": "Downloaded the arrived CSV",
+        "error": "Failed to download the arrived CSV",
+        "fileName": "Arrived",
+        "noFormat": "No export format has been configured",
+        "menuTitle": "Export",
+        "formatLabel": "Format",
+        "defaultFormat": "Default Format",
+        "empty": "No export formats are available"
+      }
+    }
+  }
+}

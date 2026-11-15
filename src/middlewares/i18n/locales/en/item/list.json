@@ -1,0 +1,72 @@
+{
+  "title": "Item List",
+  "breadcrumb": "Item List",
+  "searchForm": {
+    "accordionTitle": "Filter",
+    "itemNo": {
+      "label": "Item Code",
+      "placeholder": "Enter code"
+    },
+    "gtinCode": {
+      "label": "Logistics ID",
+      "placeholder": "Enter code"
+    },
+    "itemName": {
+      "label": "Item Name",
+      "placeholder": "Enter item name"
+    },
+    "supplierCode": {
+      "label": "Manufacturer / Supplier",
+      "placeholder": "Please select"
+    },
+    "itemTypeCode": {
+      "label": "Item Type",
+      "placeholder": "Please select"
+    },
+    "setItemFlag": {
+      "label": "Set Items Only"
+    },
+    "button": "Search"
+  },
+  "table": {
+    "selectAll": "Select All",
+    "selectRow": "Select rows",
+    "header": {
+      "item": "Items",
+      "itemNo": "Item Code / Logistics ID",
+      "itemName": "Item Name",
+      "unitRetailPrice": "Retail Price / Cost",
+      "supplierName": "Manufacturer / Supplier"
+    },
+    "toolbar": {
+      "bulkDelete": {
+        "button": "Bulk Delete",
+        "noSelection": "Select at least one item to delete",
+        "confirm": "This action cannot be undone. Do you want to continue?"
+      },
+      "export": {
+        "export": "Export",
+        "exporting": "Exporting...",
+        "fileName": "Item List",
+        "success": "Export completed",
+        "error": "Export failed. Please try again."
+      },
+      "create": "Create New",
+      "totalCount": "{{total}} items",
+      "selected": "{{selected}} selected"
+    },
+    "action": {
+      "update": "Edit",
+      "delete": "Delete"
+    }
+  },
+  "deleteConfirmDialog": {
+    "title": "Are you sure you want to delete this?",
+    "message": "This action cannot be undone. Do you want to continue?",
+    "singleItemConfirmMessage": "Delete {{itemNo}}? This action cannot be undone.",
+    "cancelButton": "Cancel",
+    "confirmButton": "Delete",
+    "successMessage": "Deleted",
+    "errorMessage": "Failed to delete. Please try again."
+  }
+}

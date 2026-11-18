@@ -13,7 +13,8 @@ dist-ssr
 *.local
 *.tsbuildinfo
 
-# Playwright artifacts
+# Test artifacts
+coverage
 playwright-report
 test-results
 
@@ -30,14 +31,3 @@ test-results
 secrets/*
 !secrets/.keep
 !secrets/.env.*.example
-
-.codex/log
-.codex/sessions
-.codex/auth/
-.codex/auth.json
-.codex/history.jsonl
-.codex/version.json
-.codex/design-system/settings
-.codex/design-system/components
-.codex/tasks
-.editorconfig

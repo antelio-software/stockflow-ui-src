@@ -172,6 +172,30 @@ Use this structure when it adds clarity:
 
 Keep the final report proportional to the work. A one-line fix does not require a long report; a significant feature should include enough information to reproduce the result.
 
+## 10. Authoring a task for the review platform (no coding in this session)
+
+When the user asks to "make a task" for the platform, the job in this session is to **design and write the task**, not to do it. The platform's model does the implementation inside its own sandbox (`/workspace`, with `bash` and `str_replace_editor`).
+
+**Hard rule: never write, edit, or fix source code or tests of the repository in this session.** Read-only investigation is expected (reading files, running the existing tests, lint, and type-check to learn the baseline). The only files that may be edited are the skill itself and notes the user explicitly asks for. Do not leave drafts, briefs, or scratch files inside the repository, because the repository is what gets uploaded.
+
+### Choosing the task
+
+- Pick real work in the supplied repository: a multi-part feature, a reproducible bug, a focused refactor, or a test-suite improvement (see section 1).
+- Confirm the facts before writing them down: open the files, run the baseline commands, and record what passes and what already fails today.
+- Prefer a task with one objective deliverable and, where the code offers it, one judgment question that asks for the model's opinion instead of instructing a change.
+- Do not reuse a task area that was already submitted from this repository.
+
+### What to hand over
+
+Produce four pieces of text, ready to paste into the platform form:
+
+1. **Task prompt** ("Describe the task…"): what the model is asked to do, written to the model. State the goal, the constraints, and the question. Do not include the answer, the diagnosis, or step-by-step instructions.
+2. **Task description**: what the session is trying to get done, for a reviewer who was not there. Name the files and the current state of the code.
+3. **How to judge completion**: where to look (a command, a file, a feature), what to look for, and what counts as a pass.
+4. **Other notes for the reviewer** (optional): what the bundle is, which files should change, the exact commands, known baseline failures that are not the model's fault, and a way to confirm the tests can fail (a one-line mutation to apply and then revert).
+
+Every command, path, line reference, and baseline result in the brief must have been checked in this session. Report anything about the platform environment that could not be checked (for example whether dependencies are installed in the sandbox).
+
 ## Completion checklist
 
 - [ ] The change addresses a real goal in the supplied codebase.
@@ -182,3 +206,4 @@ Keep the final report proportional to the work. A one-line fix does not require 
 - [ ] Relevant commands or manual checks were run where available.
 - [ ] Results and limitations are reported accurately.
 - [ ] The final handoff explains how an independent reviewer can verify the result.
+- [ ] When authoring a platform task: no repository source or test file was changed in this session, and every fact in the brief was checked.
